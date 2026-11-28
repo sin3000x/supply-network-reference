@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/sin3000x/supply-network-reference/schema/lane.schema.json",
+  "title": "SupplyLaneList",
+  "description": "Origin-to-destination transport lanes with candidate paths referencing canonical anchors.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "origin", "destination", "modes"],
+    "additionalProperties": false,
+    "properties": {
+      "id": { "type": "string", "pattern": "^[A-Z]{2}[A-Z2-9]{3}-[A-Z]{2}[A-Z2-9]{3}$" },
+      "origin": { "type": "string", "pattern": "^origin:[A-Z0-9-]+$" },
+      "destination": { "type": "string", "pattern": "^destination:[A-Z0-9-]+$" },
+      "upstream_country": { "type": "string", "pattern": "^[A-Z]{2}$" },
+      "modes": {
+        "type": "object",
+        "minProperties": 1,
+        "additionalProperties": false,
+        "patternProperties": {
+          "^(sea|air|rail|road|local)$": {
+            "type": "object",
+            "required": ["confidence", "paths"],
+            "additionalProperties": false,
+            "properties": {
+              "confidence": { "enum": ["high", "medium", "low"] },
+              "paths": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "required": ["id", "role", "anchors"],
+                  "additionalProperties": false,
+                  "properties": {
+                    "id": { "type": "string", "minLength": 3 },
+                    "role": { "enum": ["primary", "alternate"] },
+                    "anchors": {
+                      "type": "array",
+                      "minItems": 2,
+                      "items": { "type": "string", "minLength": 3 }
+                    }
+                  }
+                }
+              },
+              "anchor_exposure": {
+                "type": "object",
+                "additionalProperties": { "enum": ["must", "main", "shared", "alt_only"] }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

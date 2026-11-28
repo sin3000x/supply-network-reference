@@ -1,0 +1,585 @@
+[
+  {
+    "id": "chokepoint:bab-el-mandeb",
+    "kind": "chokepoint",
+    "subtype": "strait",
+    "name": {
+      "en": "Bab-el-Mandeb",
+      "zh": "曼德海峡"
+    },
+    "aliases": [
+      "Bab el-Mandeb",
+      "红海南口"
+    ],
+    "countries": [
+      "YE",
+      "DJ",
+      "ER"
+    ],
+    "region": "middle-east",
+    "lon": 43.33,
+    "lat": 12.58,
+    "codes": {
+      "mrgid": 9080
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "chokepoint:bosporus",
+    "kind": "chokepoint",
+    "subtype": "strait",
+    "name": {
+      "en": "Bosphorus",
+      "zh": "博斯普鲁斯海峡"
+    },
+    "aliases": [
+      "Bosporus"
+    ],
+    "countries": [
+      "TR"
+    ],
+    "region": "europe",
+    "lon": 29.07,
+    "lat": 41.12,
+    "codes": {
+      "mrgid": 3725
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "chokepoint:cape-of-good-hope",
+    "kind": "chokepoint",
+    "subtype": "cape",
+    "name": {
+      "en": "Cape of Good Hope",
+      "zh": "好望角（绕行）"
+    },
+    "aliases": [
+      "Cape route"
+    ],
+    "countries": [
+      "ZA"
+    ],
+    "region": "southern-africa",
+    "lon": 18.47,
+    "lat": -34.36,
+    "codes": {
+      "mrgid": 14799
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "chokepoint:danish-straits",
+    "kind": "chokepoint",
+    "subtype": "strait",
+    "name": {
+      "en": "Danish Straits",
+      "zh": "丹麦海峡/波罗的海入口"
+    },
+    "aliases": [
+      "Great Belt",
+      "Øresund",
+      "Oresund"
+    ],
+    "countries": [
+      "DK",
+      "SE"
+    ],
+    "region": "europe",
+    "lon": 11,
+    "lat": 55.6,
+    "codes": {
+      "mrgid": 62630
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "chokepoint:dardanelles",
+    "kind": "chokepoint",
+    "subtype": "strait",
+    "name": {
+      "en": "Dardanelles",
+      "zh": "达达尼尔海峡"
+    },
+    "aliases": [],
+    "countries": [
+      "TR"
+    ],
+    "region": "europe",
+    "lon": 26.4,
+    "lat": 40.15,
+    "codes": {
+      "mrgid": 3721
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "chokepoint:dover-strait",
+    "kind": "chokepoint",
+    "subtype": "strait",
+    "name": {
+      "en": "Dover Strait",
+      "zh": "多佛尔海峡/英吉利海峡东口"
+    },
+    "aliases": [
+      "English Channel",
+      "Dover"
+    ],
+    "countries": [
+      "GB",
+      "FR"
+    ],
+    "region": "europe",
+    "lon": 1.45,
+    "lat": 51.05,
+    "codes": {
+      "mrgid": 2375
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "chokepoint:karimata-strait",
+    "kind": "chokepoint",
+    "subtype": "strait",
+    "name": {
+      "en": "Karimata Strait",
+      "zh": "卡里马塔海峡"
+    },
+    "aliases": [],
+    "countries": [
+      "ID"
+    ],
+    "region": "southeast-asia",
+    "lon": 108.8,
+    "lat": -2.2,
+    "basis": "reference"
+  },
+  {
+    "id": "chokepoint:korea-strait",
+    "kind": "chokepoint",
+    "subtype": "strait",
+    "name": {
+      "en": "Korea Strait",
+      "zh": "朝鲜海峡/对马海峡"
+    },
+    "aliases": [
+      "Tsushima Strait"
+    ],
+    "countries": [
+      "KR",
+      "JP"
+    ],
+    "region": "east-asia",
+    "lon": 129.5,
+    "lat": 34.5,
+    "codes": {
+      "mrgid": 4320
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "chokepoint:luzon-strait",
+    "kind": "chokepoint",
+    "subtype": "strait",
+    "name": {
+      "en": "Luzon Strait / Bashi Channel",
+      "zh": "巴士海峡/吕宋海峡"
+    },
+    "aliases": [
+      "Bashi Channel"
+    ],
+    "countries": [
+      "PH",
+      "TW"
+    ],
+    "region": "southeast-asia",
+    "lon": 121.5,
+    "lat": 20.5,
+    "codes": {
+      "mrgid": 4323
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "chokepoint:panama-canal",
+    "kind": "chokepoint",
+    "subtype": "canal",
+    "name": {
+      "en": "Panama Canal",
+      "zh": "巴拿马运河"
+    },
+    "aliases": [
+      "Panama"
+    ],
+    "countries": [
+      "PA"
+    ],
+    "region": "north-america",
+    "lon": -79.68,
+    "lat": 9.08,
+    "codes": {
+      "mrgid": 4298
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "chokepoint:singapore-strait",
+    "kind": "chokepoint",
+    "subtype": "strait",
+    "name": {
+      "en": "Singapore Strait",
+      "zh": "新加坡海峡"
+    },
+    "aliases": [],
+    "countries": [
+      "SG",
+      "MY",
+      "ID"
+    ],
+    "region": "southeast-asia",
+    "lon": 103.85,
+    "lat": 1.22,
+    "codes": {
+      "mrgid": 4336
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "chokepoint:strait-of-gibraltar",
+    "kind": "chokepoint",
+    "subtype": "strait",
+    "name": {
+      "en": "Strait of Gibraltar",
+      "zh": "直布罗陀海峡"
+    },
+    "aliases": [
+      "Gibraltar"
+    ],
+    "countries": [
+      "ES",
+      "MA",
+      "GI"
+    ],
+    "region": "europe",
+    "lon": -5.5,
+    "lat": 35.96,
+    "codes": {
+      "mrgid": 3346
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "chokepoint:strait-of-hormuz",
+    "kind": "chokepoint",
+    "subtype": "strait",
+    "name": {
+      "en": "Strait of Hormuz",
+      "zh": "霍尔木兹海峡"
+    },
+    "aliases": [
+      "Hormuz",
+      "Ormuz"
+    ],
+    "countries": [
+      "IR",
+      "OM"
+    ],
+    "region": "middle-east",
+    "lon": 56.25,
+    "lat": 26.56,
+    "codes": {
+      "mrgid": 22705
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "chokepoint:strait-of-malacca",
+    "kind": "chokepoint",
+    "subtype": "strait",
+    "name": {
+      "en": "Strait of Malacca",
+      "zh": "马六甲海峡"
+    },
+    "aliases": [
+      "Malacca"
+    ],
+    "countries": [
+      "MY",
+      "ID"
+    ],
+    "region": "southeast-asia",
+    "lon": 101.5,
+    "lat": 2.5,
+    "codes": {
+      "mrgid": 4275
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "chokepoint:suez-canal",
+    "kind": "chokepoint",
+    "subtype": "canal",
+    "name": {
+      "en": "Suez Canal",
+      "zh": "苏伊士运河"
+    },
+    "aliases": [
+      "Suez"
+    ],
+    "countries": [
+      "EG"
+    ],
+    "region": "middle-east",
+    "lon": 32.35,
+    "lat": 30.58,
+    "codes": {
+      "mrgid": 4277
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "chokepoint:sunda-strait",
+    "kind": "chokepoint",
+    "subtype": "strait",
+    "name": {
+      "en": "Sunda Strait",
+      "zh": "巽他海峡"
+    },
+    "aliases": [
+      "Sunda"
+    ],
+    "countries": [
+      "ID"
+    ],
+    "region": "southeast-asia",
+    "lon": 105.8,
+    "lat": -6,
+    "codes": {
+      "mrgid": 4337
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "chokepoint:taiwan-strait",
+    "kind": "chokepoint",
+    "subtype": "strait",
+    "name": {
+      "en": "Taiwan Strait",
+      "zh": "台湾海峡"
+    },
+    "aliases": [],
+    "countries": [
+      "CN",
+      "TW"
+    ],
+    "region": "east-asia",
+    "lon": 119.5,
+    "lat": 24.5,
+    "codes": {
+      "mrgid": 4301
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "sea:arctic-ocean",
+    "kind": "sea",
+    "name": {
+      "en": "Arctic",
+      "zh": "北冰洋"
+    },
+    "aliases": [],
+    "region": "arctic",
+    "lon": 0,
+    "lat": 75,
+    "codes": {
+      "mrgid": 1906
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "sea:baltic-sea",
+    "kind": "sea",
+    "name": {
+      "en": "Baltic Sea",
+      "zh": "波罗的海"
+    },
+    "aliases": [],
+    "countries": [
+      "SE",
+      "FI",
+      "EE",
+      "LV",
+      "LT",
+      "PL",
+      "DE",
+      "DK",
+      "RU"
+    ],
+    "region": "europe",
+    "lon": 20,
+    "lat": 58,
+    "codes": {
+      "mrgid": 2401
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "sea:black-sea",
+    "kind": "sea",
+    "name": {
+      "en": "Black Sea",
+      "zh": "黑海"
+    },
+    "aliases": [],
+    "countries": [
+      "TR",
+      "BG",
+      "RO",
+      "UA",
+      "RU",
+      "GE"
+    ],
+    "region": "europe",
+    "lon": 34,
+    "lat": 43.3,
+    "codes": {
+      "mrgid": 3319
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "sea:caspian-sea",
+    "kind": "sea",
+    "name": {
+      "en": "Caspian Sea",
+      "zh": "里海（阿克套–巴库渡运）"
+    },
+    "aliases": [
+      "Transcaspian"
+    ],
+    "countries": [
+      "RU",
+      "KZ",
+      "TM",
+      "IR",
+      "AZ"
+    ],
+    "region": "central-south-asia",
+    "lon": 50.8,
+    "lat": 41.5,
+    "codes": {
+      "mrgid": 4282
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "sea:mediterranean-sea",
+    "kind": "sea",
+    "name": {
+      "en": "Mediterranean Sea",
+      "zh": "地中海"
+    },
+    "aliases": [],
+    "region": "europe",
+    "lon": 18,
+    "lat": 35,
+    "codes": {
+      "mrgid": 1905
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "sea:north-pacific-ocean",
+    "kind": "sea",
+    "name": {
+      "en": "North Pacific Ocean (trans-Pacific)",
+      "zh": "北太平洋（跨太平洋航段）"
+    },
+    "aliases": [
+      "Pacific"
+    ],
+    "region": "western-pacific",
+    "lon": 155,
+    "lat": 22,
+    "codes": {
+      "mrgid": 1908
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "sea:pearl-river-estuary",
+    "kind": "sea",
+    "name": {
+      "en": "Pearl River Estuary",
+      "zh": "珠江口水域"
+    },
+    "aliases": [
+      "Pearl River Delta waters"
+    ],
+    "countries": [
+      "CN",
+      "HK",
+      "MO"
+    ],
+    "region": "east-asia",
+    "lon": 113.75,
+    "lat": 22.3,
+    "codes": {
+      "mrgid": 62602
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "sea:red-sea",
+    "kind": "sea",
+    "name": {
+      "en": "Red Sea",
+      "zh": "红海"
+    },
+    "aliases": [],
+    "countries": [
+      "EG",
+      "SD",
+      "ER",
+      "SA",
+      "YE",
+      "JO",
+      "IL",
+      "DJ"
+    ],
+    "region": "middle-east",
+    "lon": 38.5,
+    "lat": 20,
+    "codes": {
+      "mrgid": 4264
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "sea:south-china-sea",
+    "kind": "sea",
+    "name": {
+      "en": "South China Sea",
+      "zh": "南海"
+    },
+    "aliases": [
+      "SCS"
+    ],
+    "countries": [
+      "CN",
+      "VN",
+      "PH",
+      "MY",
+      "BN",
+      "ID",
+      "TW"
+    ],
+    "region": "southeast-asia",
+    "lon": 114,
+    "lat": 12,
+    "codes": {
+      "mrgid": 4332
+    },
+    "basis": "reference"
+  }
+]

@@ -1,0 +1,5225 @@
+[
+  {
+    "id": "country:AD",
+    "kind": "country",
+    "name": {
+      "en": "Andorra",
+      "zh": "安道尔"
+    },
+    "aliases": [],
+    "country": "AD",
+    "region": "europe",
+    "lon": 1.52,
+    "lat": 42.5,
+    "codes": {
+      "iso3166_alpha2": "AD",
+      "iso3166_alpha3": "AND",
+      "iso3166_numeric": "020",
+      "m49_subregion": "039",
+      "wikidata": "Q228"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:AE",
+    "kind": "country",
+    "name": {
+      "en": "United Arab Emirates",
+      "zh": "阿联酋"
+    },
+    "aliases": [
+      "United Arab Emirates (the)"
+    ],
+    "country": "AE",
+    "region": "middle-east",
+    "lon": 53.85,
+    "lat": 23.42,
+    "codes": {
+      "iso3166_alpha2": "AE",
+      "iso3166_alpha3": "ARE",
+      "iso3166_numeric": "784",
+      "m49_subregion": "145",
+      "wikidata": "Q878"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:AF",
+    "kind": "country",
+    "name": {
+      "en": "Afghanistan",
+      "zh": "阿富汗"
+    },
+    "aliases": [],
+    "country": "AF",
+    "region": "central-south-asia",
+    "lon": 66.02,
+    "lat": 33.87,
+    "codes": {
+      "iso3166_alpha2": "AF",
+      "iso3166_alpha3": "AFG",
+      "iso3166_numeric": "004",
+      "m49_subregion": "034",
+      "wikidata": "Q889"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:AG",
+    "kind": "country",
+    "name": {
+      "en": "Antigua & Barbuda",
+      "zh": "安提瓜和巴布达"
+    },
+    "aliases": [
+      "Antigua and Barbuda"
+    ],
+    "country": "AG",
+    "region": "north-america",
+    "codes": {
+      "iso3166_alpha2": "AG",
+      "iso3166_alpha3": "ATG",
+      "iso3166_numeric": "028",
+      "m49_subregion": "419",
+      "wikidata": "Q781"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:AI",
+    "kind": "country",
+    "name": {
+      "en": "Anguilla",
+      "zh": "安圭拉"
+    },
+    "aliases": [],
+    "country": "AI",
+    "region": "north-america",
+    "lon": -63.05,
+    "lat": 18.22,
+    "codes": {
+      "iso3166_alpha2": "AI",
+      "iso3166_alpha3": "AIA",
+      "iso3166_numeric": "660",
+      "m49_subregion": "419",
+      "wikidata": "Q25228"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:AL",
+    "kind": "country",
+    "name": {
+      "en": "Albania",
+      "zh": "阿尔巴尼亚"
+    },
+    "aliases": [],
+    "country": "AL",
+    "region": "europe",
+    "lon": 20.05,
+    "lat": 41.06,
+    "codes": {
+      "iso3166_alpha2": "AL",
+      "iso3166_alpha3": "ALB",
+      "iso3166_numeric": "008",
+      "m49_subregion": "039",
+      "wikidata": "Q222"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:AM",
+    "kind": "country",
+    "name": {
+      "en": "Armenia",
+      "zh": "亚美尼亚"
+    },
+    "aliases": [],
+    "country": "AM",
+    "region": "central-south-asia",
+    "lon": 44.95,
+    "lat": 40.27,
+    "codes": {
+      "iso3166_alpha2": "AM",
+      "iso3166_alpha3": "ARM",
+      "iso3166_numeric": "051",
+      "m49_subregion": "145",
+      "wikidata": "Q399"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:AO",
+    "kind": "country",
+    "name": {
+      "en": "Angola",
+      "zh": "安哥拉"
+    },
+    "aliases": [],
+    "country": "AO",
+    "region": "africa",
+    "lon": 17.56,
+    "lat": -12.34,
+    "codes": {
+      "iso3166_alpha2": "AO",
+      "iso3166_alpha3": "AGO",
+      "iso3166_numeric": "024",
+      "m49_subregion": "202",
+      "wikidata": "Q916"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:AQ",
+    "kind": "country",
+    "name": {
+      "en": "Antarctica",
+      "zh": "南极洲"
+    },
+    "aliases": [],
+    "country": "AQ",
+    "lon": 20.93,
+    "lat": -80.57,
+    "codes": {
+      "iso3166_alpha2": "AQ",
+      "iso3166_alpha3": "ATA",
+      "iso3166_numeric": "010",
+      "wikidata": "Q51"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:AR",
+    "kind": "country",
+    "name": {
+      "en": "Argentina",
+      "zh": "阿根廷"
+    },
+    "aliases": [],
+    "country": "AR",
+    "region": "south-america",
+    "lon": -65.15,
+    "lat": -35.17,
+    "codes": {
+      "iso3166_alpha2": "AR",
+      "iso3166_alpha3": "ARG",
+      "iso3166_numeric": "032",
+      "m49_subregion": "419",
+      "wikidata": "Q414"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:AS",
+    "kind": "country",
+    "name": {
+      "en": "American Samoa",
+      "zh": "美属萨摩亚"
+    },
+    "aliases": [],
+    "country": "AS",
+    "region": "oceania",
+    "lon": -170.7,
+    "lat": -14.27,
+    "codes": {
+      "iso3166_alpha2": "AS",
+      "iso3166_alpha3": "ASM",
+      "iso3166_numeric": "016",
+      "m49_subregion": "061",
+      "wikidata": "Q16641"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:AT",
+    "kind": "country",
+    "name": {
+      "en": "Austria",
+      "zh": "奥地利"
+    },
+    "aliases": [],
+    "country": "AT",
+    "region": "europe",
+    "lon": 14.17,
+    "lat": 47.6,
+    "codes": {
+      "iso3166_alpha2": "AT",
+      "iso3166_alpha3": "AUT",
+      "iso3166_numeric": "040",
+      "m49_subregion": "155",
+      "wikidata": "Q40"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:AU",
+    "kind": "country",
+    "name": {
+      "en": "Australia",
+      "zh": "澳大利亚"
+    },
+    "aliases": [],
+    "country": "AU",
+    "region": "oceania",
+    "lon": 134.35,
+    "lat": -25.58,
+    "codes": {
+      "iso3166_alpha2": "AU",
+      "iso3166_alpha3": "AUS",
+      "iso3166_numeric": "036",
+      "m49_subregion": "053",
+      "wikidata": "Q408"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:AW",
+    "kind": "country",
+    "name": {
+      "en": "Aruba",
+      "zh": "阿鲁巴"
+    },
+    "aliases": [],
+    "country": "AW",
+    "region": "north-america",
+    "codes": {
+      "iso3166_alpha2": "AW",
+      "iso3166_alpha3": "ABW",
+      "iso3166_numeric": "533",
+      "m49_subregion": "419",
+      "wikidata": "Q21203"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:AX",
+    "kind": "country",
+    "name": {
+      "en": "Åland Islands",
+      "zh": "奥兰群岛"
+    },
+    "aliases": [],
+    "country": "AX",
+    "region": "europe",
+    "codes": {
+      "iso3166_alpha2": "AX",
+      "iso3166_alpha3": "ALA",
+      "iso3166_numeric": "248",
+      "m49_subregion": "154",
+      "wikidata": "Q5689"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:AZ",
+    "kind": "country",
+    "name": {
+      "en": "Azerbaijan",
+      "zh": "阿塞拜疆"
+    },
+    "aliases": [],
+    "country": "AZ",
+    "region": "central-south-asia",
+    "lon": 47.58,
+    "lat": 40.14,
+    "codes": {
+      "iso3166_alpha2": "AZ",
+      "iso3166_alpha3": "AZE",
+      "iso3166_numeric": "031",
+      "m49_subregion": "145",
+      "wikidata": "Q227"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:BA",
+    "kind": "country",
+    "name": {
+      "en": "Bosnia",
+      "zh": "波斯尼亚和黑塞哥维那"
+    },
+    "aliases": [
+      "Bosnia and Herzegovina"
+    ],
+    "country": "BA",
+    "region": "europe",
+    "lon": 17.74,
+    "lat": 44.16,
+    "codes": {
+      "iso3166_alpha2": "BA",
+      "iso3166_alpha3": "BIH",
+      "iso3166_numeric": "070",
+      "m49_subregion": "039",
+      "wikidata": "Q225"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:BB",
+    "kind": "country",
+    "name": {
+      "en": "Barbados",
+      "zh": "巴巴多斯"
+    },
+    "aliases": [],
+    "country": "BB",
+    "region": "north-america",
+    "codes": {
+      "iso3166_alpha2": "BB",
+      "iso3166_alpha3": "BRB",
+      "iso3166_numeric": "052",
+      "m49_subregion": "419",
+      "wikidata": "Q244"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:BD",
+    "kind": "country",
+    "name": {
+      "en": "Bangladesh",
+      "zh": "孟加拉国"
+    },
+    "aliases": [],
+    "country": "BD",
+    "region": "central-south-asia",
+    "lon": 90.16,
+    "lat": 23.88,
+    "codes": {
+      "iso3166_alpha2": "BD",
+      "iso3166_alpha3": "BGD",
+      "iso3166_numeric": "050",
+      "m49_subregion": "034",
+      "wikidata": "Q902"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:BE",
+    "kind": "country",
+    "name": {
+      "en": "Belgium",
+      "zh": "比利时"
+    },
+    "aliases": [],
+    "country": "BE",
+    "region": "europe",
+    "lon": 4.6,
+    "lat": 50.64,
+    "codes": {
+      "iso3166_alpha2": "BE",
+      "iso3166_alpha3": "BEL",
+      "iso3166_numeric": "056",
+      "m49_subregion": "155",
+      "wikidata": "Q31"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:BF",
+    "kind": "country",
+    "name": {
+      "en": "Burkina Faso",
+      "zh": "布基纳法索"
+    },
+    "aliases": [],
+    "country": "BF",
+    "region": "africa",
+    "lon": -1.79,
+    "lat": 12.24,
+    "codes": {
+      "iso3166_alpha2": "BF",
+      "iso3166_alpha3": "BFA",
+      "iso3166_numeric": "854",
+      "m49_subregion": "202",
+      "wikidata": "Q965"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:BG",
+    "kind": "country",
+    "name": {
+      "en": "Bulgaria",
+      "zh": "保加利亚"
+    },
+    "aliases": [],
+    "country": "BG",
+    "region": "europe",
+    "lon": 25.49,
+    "lat": 42.73,
+    "codes": {
+      "iso3166_alpha2": "BG",
+      "iso3166_alpha3": "BGR",
+      "iso3166_numeric": "100",
+      "m49_subregion": "151",
+      "wikidata": "Q219"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:BH",
+    "kind": "country",
+    "name": {
+      "en": "Bahrain",
+      "zh": "巴林"
+    },
+    "aliases": [],
+    "country": "BH",
+    "region": "middle-east",
+    "codes": {
+      "iso3166_alpha2": "BH",
+      "iso3166_alpha3": "BHR",
+      "iso3166_numeric": "048",
+      "m49_subregion": "145",
+      "wikidata": "Q398"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:BI",
+    "kind": "country",
+    "name": {
+      "en": "Burundi",
+      "zh": "布隆迪"
+    },
+    "aliases": [],
+    "country": "BI",
+    "region": "africa",
+    "lon": 29.94,
+    "lat": -3.37,
+    "codes": {
+      "iso3166_alpha2": "BI",
+      "iso3166_alpha3": "BDI",
+      "iso3166_numeric": "108",
+      "m49_subregion": "202",
+      "wikidata": "Q967"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:BJ",
+    "kind": "country",
+    "name": {
+      "en": "Benin",
+      "zh": "贝宁"
+    },
+    "aliases": [],
+    "country": "BJ",
+    "region": "africa",
+    "lon": 2.34,
+    "lat": 9.65,
+    "codes": {
+      "iso3166_alpha2": "BJ",
+      "iso3166_alpha3": "BEN",
+      "iso3166_numeric": "204",
+      "m49_subregion": "202",
+      "wikidata": "Q962"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:BL",
+    "kind": "country",
+    "name": {
+      "en": "St. Barthélemy",
+      "zh": "圣巴泰勒米"
+    },
+    "aliases": [],
+    "country": "BL",
+    "region": "north-america",
+    "codes": {
+      "iso3166_alpha2": "BL",
+      "iso3166_alpha3": "BLM",
+      "iso3166_numeric": "652",
+      "m49_subregion": "419",
+      "wikidata": "Q25362"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:BM",
+    "kind": "country",
+    "name": {
+      "en": "Bermuda",
+      "zh": "百慕大"
+    },
+    "aliases": [],
+    "country": "BM",
+    "region": "north-america",
+    "codes": {
+      "iso3166_alpha2": "BM",
+      "iso3166_alpha3": "BMU",
+      "iso3166_numeric": "060",
+      "m49_subregion": "021",
+      "wikidata": "Q23635"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:BN",
+    "kind": "country",
+    "name": {
+      "en": "Brunei",
+      "zh": "文莱"
+    },
+    "aliases": [
+      "Brunei Darussalam"
+    ],
+    "country": "BN",
+    "region": "southeast-asia",
+    "lon": 114.52,
+    "lat": 4.5,
+    "codes": {
+      "iso3166_alpha2": "BN",
+      "iso3166_alpha3": "BRN",
+      "iso3166_numeric": "096",
+      "m49_subregion": "035",
+      "wikidata": "Q921"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:BO",
+    "kind": "country",
+    "name": {
+      "en": "Bolivia",
+      "zh": "玻利维亚"
+    },
+    "aliases": [
+      "Bolivia (Plurinational State of)"
+    ],
+    "country": "BO",
+    "region": "south-america",
+    "lon": -64.68,
+    "lat": -16.71,
+    "codes": {
+      "iso3166_alpha2": "BO",
+      "iso3166_alpha3": "BOL",
+      "iso3166_numeric": "068",
+      "m49_subregion": "419",
+      "wikidata": "Q750"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:BQ",
+    "kind": "country",
+    "name": {
+      "en": "Caribbean Netherlands",
+      "zh": "荷属加勒比区"
+    },
+    "aliases": [],
+    "country": "BQ",
+    "region": "north-america",
+    "codes": {
+      "iso3166_alpha2": "BQ",
+      "iso3166_alpha3": "BES",
+      "iso3166_numeric": "535",
+      "m49_subregion": "419",
+      "wikidata": "Q27561"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:BR",
+    "kind": "country",
+    "name": {
+      "en": "Brazil",
+      "zh": "巴西"
+    },
+    "aliases": [],
+    "country": "BR",
+    "region": "south-america",
+    "lon": -51.93,
+    "lat": -14.24,
+    "codes": {
+      "iso3166_alpha2": "BR",
+      "iso3166_alpha3": "BRA",
+      "iso3166_numeric": "076",
+      "m49_subregion": "419",
+      "wikidata": "Q155"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:BS",
+    "kind": "country",
+    "name": {
+      "en": "Bahamas",
+      "zh": "巴哈马"
+    },
+    "aliases": [
+      "Bahamas (the)"
+    ],
+    "country": "BS",
+    "region": "north-america",
+    "lon": -77.35,
+    "lat": 25.08,
+    "codes": {
+      "iso3166_alpha2": "BS",
+      "iso3166_alpha3": "BHS",
+      "iso3166_numeric": "044",
+      "m49_subregion": "419",
+      "wikidata": "Q778"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:BT",
+    "kind": "country",
+    "name": {
+      "en": "Bhutan",
+      "zh": "不丹"
+    },
+    "aliases": [],
+    "country": "BT",
+    "region": "central-south-asia",
+    "lon": 90.41,
+    "lat": 27.42,
+    "codes": {
+      "iso3166_alpha2": "BT",
+      "iso3166_alpha3": "BTN",
+      "iso3166_numeric": "064",
+      "m49_subregion": "034",
+      "wikidata": "Q917"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:BV",
+    "kind": "country",
+    "name": {
+      "en": "Bouvet Island",
+      "zh": "布韦岛"
+    },
+    "aliases": [],
+    "country": "BV",
+    "region": "south-america",
+    "codes": {
+      "iso3166_alpha2": "BV",
+      "iso3166_alpha3": "BVT",
+      "iso3166_numeric": "074",
+      "m49_subregion": "419",
+      "wikidata": "Q23408"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:BW",
+    "kind": "country",
+    "name": {
+      "en": "Botswana",
+      "zh": "博茨瓦纳"
+    },
+    "aliases": [],
+    "country": "BW",
+    "region": "southern-africa",
+    "lon": 23.8,
+    "lat": -22.16,
+    "codes": {
+      "iso3166_alpha2": "BW",
+      "iso3166_alpha3": "BWA",
+      "iso3166_numeric": "072",
+      "m49_subregion": "202",
+      "wikidata": "Q963"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:BY",
+    "kind": "country",
+    "name": {
+      "en": "Belarus",
+      "zh": "白俄罗斯"
+    },
+    "aliases": [],
+    "country": "BY",
+    "region": "europe",
+    "lon": 27.95,
+    "lat": 53.71,
+    "codes": {
+      "iso3166_alpha2": "BY",
+      "iso3166_alpha3": "BLR",
+      "iso3166_numeric": "112",
+      "m49_subregion": "151",
+      "wikidata": "Q184"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:BZ",
+    "kind": "country",
+    "name": {
+      "en": "Belize",
+      "zh": "伯利兹"
+    },
+    "aliases": [],
+    "country": "BZ",
+    "region": "north-america",
+    "lon": -88.7,
+    "lat": 17.21,
+    "codes": {
+      "iso3166_alpha2": "BZ",
+      "iso3166_alpha3": "BLZ",
+      "iso3166_numeric": "084",
+      "m49_subregion": "419",
+      "wikidata": "Q242"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:CA",
+    "kind": "country",
+    "name": {
+      "en": "Canada",
+      "zh": "加拿大"
+    },
+    "aliases": [],
+    "country": "CA",
+    "region": "north-america",
+    "lon": -102.38,
+    "lat": 57.96,
+    "codes": {
+      "iso3166_alpha2": "CA",
+      "iso3166_alpha3": "CAN",
+      "iso3166_numeric": "124",
+      "m49_subregion": "021",
+      "wikidata": "Q16"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:CC",
+    "kind": "country",
+    "name": {
+      "en": "Cocos Islands",
+      "zh": "科科斯（基林）群岛"
+    },
+    "aliases": [],
+    "country": "CC",
+    "region": "oceania",
+    "codes": {
+      "iso3166_alpha2": "CC",
+      "iso3166_alpha3": "CCK",
+      "iso3166_numeric": "166",
+      "m49_subregion": "053",
+      "wikidata": "Q36004"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:CD",
+    "kind": "country",
+    "name": {
+      "en": "DR Congo",
+      "zh": "刚果（金）"
+    },
+    "aliases": [
+      "Democratic Republic of the Congo (the)"
+    ],
+    "country": "CD",
+    "region": "africa",
+    "lon": 23.64,
+    "lat": -2.87,
+    "codes": {
+      "iso3166_alpha2": "CD",
+      "iso3166_alpha3": "COD",
+      "iso3166_numeric": "180",
+      "m49_subregion": "202",
+      "wikidata": "Q974"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:CF",
+    "kind": "country",
+    "name": {
+      "en": "Central African Republic",
+      "zh": "中非共和国"
+    },
+    "aliases": [
+      "Central African Republic (the)"
+    ],
+    "country": "CF",
+    "region": "africa",
+    "lon": 20.49,
+    "lat": 6.56,
+    "codes": {
+      "iso3166_alpha2": "CF",
+      "iso3166_alpha3": "CAF",
+      "iso3166_numeric": "140",
+      "m49_subregion": "202",
+      "wikidata": "Q929"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:CG",
+    "kind": "country",
+    "name": {
+      "en": "Congo",
+      "zh": "刚果（布）"
+    },
+    "aliases": [
+      "Congo (the)"
+    ],
+    "country": "CG",
+    "region": "africa",
+    "lon": 15.2,
+    "lat": -0.84,
+    "codes": {
+      "iso3166_alpha2": "CG",
+      "iso3166_alpha3": "COG",
+      "iso3166_numeric": "178",
+      "m49_subregion": "202",
+      "wikidata": "Q971"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:CH",
+    "kind": "country",
+    "name": {
+      "en": "Switzerland",
+      "zh": "瑞士"
+    },
+    "aliases": [],
+    "country": "CH",
+    "region": "europe",
+    "lon": 8.26,
+    "lat": 46.83,
+    "codes": {
+      "iso3166_alpha2": "CH",
+      "iso3166_alpha3": "CHE",
+      "iso3166_numeric": "756",
+      "m49_subregion": "155",
+      "wikidata": "Q39"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:CI",
+    "kind": "country",
+    "name": {
+      "en": "Côte d’Ivoire",
+      "zh": "科特迪瓦"
+    },
+    "aliases": [],
+    "country": "CI",
+    "region": "africa",
+    "lon": -5.56,
+    "lat": 7.62,
+    "codes": {
+      "iso3166_alpha2": "CI",
+      "iso3166_alpha3": "CIV",
+      "iso3166_numeric": "384",
+      "m49_subregion": "202",
+      "wikidata": "Q1008"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:CK",
+    "kind": "country",
+    "name": {
+      "en": "Cook Islands",
+      "zh": "库克群岛 **"
+    },
+    "aliases": [
+      "Cook Islands (the) **"
+    ],
+    "country": "CK",
+    "region": "oceania",
+    "lon": -159.77,
+    "lat": -21.18,
+    "codes": {
+      "iso3166_alpha2": "CK",
+      "iso3166_alpha3": "COK",
+      "iso3166_numeric": "184",
+      "m49_subregion": "061",
+      "wikidata": "Q26988"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:CL",
+    "kind": "country",
+    "name": {
+      "en": "Chile",
+      "zh": "智利"
+    },
+    "aliases": [],
+    "country": "CL",
+    "region": "south-america",
+    "lon": -71.54,
+    "lat": -35.68,
+    "codes": {
+      "iso3166_alpha2": "CL",
+      "iso3166_alpha3": "CHL",
+      "iso3166_numeric": "152",
+      "m49_subregion": "419",
+      "wikidata": "Q298"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:CM",
+    "kind": "country",
+    "name": {
+      "en": "Cameroon",
+      "zh": "喀麦隆"
+    },
+    "aliases": [],
+    "country": "CM",
+    "region": "africa",
+    "lon": 12.7,
+    "lat": 5.7,
+    "codes": {
+      "iso3166_alpha2": "CM",
+      "iso3166_alpha3": "CMR",
+      "iso3166_numeric": "120",
+      "m49_subregion": "202",
+      "wikidata": "Q1009"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:CN",
+    "kind": "country",
+    "name": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "aliases": [],
+    "country": "CN",
+    "region": "east-asia",
+    "lon": 104.2,
+    "lat": 35.86,
+    "codes": {
+      "iso3166_alpha2": "CN",
+      "iso3166_alpha3": "CHN",
+      "iso3166_numeric": "156",
+      "m49_subregion": "030",
+      "wikidata": "Q148"
+    },
+    "basis": "verified",
+    "note": "ISO 3166-1 CN; Hong Kong (HK), Macao (MO) and Taiwan (TW) carry their own ISO 3166-1 codes."
+  },
+  {
+    "id": "country:CO",
+    "kind": "country",
+    "name": {
+      "en": "Colombia",
+      "zh": "哥伦比亚"
+    },
+    "aliases": [],
+    "country": "CO",
+    "region": "south-america",
+    "lon": -74.3,
+    "lat": 4.57,
+    "codes": {
+      "iso3166_alpha2": "CO",
+      "iso3166_alpha3": "COL",
+      "iso3166_numeric": "170",
+      "m49_subregion": "419",
+      "wikidata": "Q739"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:CR",
+    "kind": "country",
+    "name": {
+      "en": "Costa Rica",
+      "zh": "哥斯达黎加"
+    },
+    "aliases": [],
+    "country": "CR",
+    "region": "north-america",
+    "lon": -84.08,
+    "lat": 9.89,
+    "codes": {
+      "iso3166_alpha2": "CR",
+      "iso3166_alpha3": "CRI",
+      "iso3166_numeric": "188",
+      "m49_subregion": "419",
+      "wikidata": "Q800"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:CU",
+    "kind": "country",
+    "name": {
+      "en": "Cuba",
+      "zh": "古巴"
+    },
+    "aliases": [],
+    "country": "CU",
+    "region": "north-america",
+    "lon": -78.83,
+    "lat": 21.62,
+    "codes": {
+      "iso3166_alpha2": "CU",
+      "iso3166_alpha3": "CUB",
+      "iso3166_numeric": "192",
+      "m49_subregion": "419",
+      "wikidata": "Q241"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:CV",
+    "kind": "country",
+    "name": {
+      "en": "Cape Verde",
+      "zh": "佛得角"
+    },
+    "aliases": [
+      "Cabo Verde"
+    ],
+    "country": "CV",
+    "region": "africa",
+    "codes": {
+      "iso3166_alpha2": "CV",
+      "iso3166_alpha3": "CPV",
+      "iso3166_numeric": "132",
+      "m49_subregion": "202",
+      "wikidata": "Q1011"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:CW",
+    "kind": "country",
+    "name": {
+      "en": "Curaçao",
+      "zh": "库拉索"
+    },
+    "aliases": [],
+    "country": "CW",
+    "region": "north-america",
+    "codes": {
+      "iso3166_alpha2": "CW",
+      "iso3166_alpha3": "CUW",
+      "iso3166_numeric": "531",
+      "m49_subregion": "419",
+      "wikidata": "Q25279"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:CX",
+    "kind": "country",
+    "name": {
+      "en": "Christmas Island",
+      "zh": "圣诞岛"
+    },
+    "aliases": [],
+    "country": "CX",
+    "region": "oceania",
+    "lon": 105.72,
+    "lat": -10.42,
+    "codes": {
+      "iso3166_alpha2": "CX",
+      "iso3166_alpha3": "CXR",
+      "iso3166_numeric": "162",
+      "m49_subregion": "053",
+      "wikidata": "Q31063"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:CY",
+    "kind": "country",
+    "name": {
+      "en": "Cyprus",
+      "zh": "塞浦路斯"
+    },
+    "aliases": [],
+    "country": "CY",
+    "region": "europe",
+    "lon": 33.04,
+    "lat": 34.92,
+    "codes": {
+      "iso3166_alpha2": "CY",
+      "iso3166_alpha3": "CYP",
+      "iso3166_numeric": "196",
+      "m49_subregion": "145",
+      "wikidata": "Q229"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:CZ",
+    "kind": "country",
+    "name": {
+      "en": "Czechia",
+      "zh": "捷克"
+    },
+    "aliases": [],
+    "country": "CZ",
+    "region": "europe",
+    "lon": 15.33,
+    "lat": 49.72,
+    "codes": {
+      "iso3166_alpha2": "CZ",
+      "iso3166_alpha3": "CZE",
+      "iso3166_numeric": "203",
+      "m49_subregion": "151",
+      "wikidata": "Q213"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:DE",
+    "kind": "country",
+    "name": {
+      "en": "Germany",
+      "zh": "德国"
+    },
+    "aliases": [],
+    "country": "DE",
+    "region": "europe",
+    "lon": 10.45,
+    "lat": 51.17,
+    "codes": {
+      "iso3166_alpha2": "DE",
+      "iso3166_alpha3": "DEU",
+      "iso3166_numeric": "276",
+      "m49_subregion": "155",
+      "wikidata": "Q183"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:DJ",
+    "kind": "country",
+    "name": {
+      "en": "Djibouti",
+      "zh": "吉布提"
+    },
+    "aliases": [],
+    "country": "DJ",
+    "region": "africa",
+    "lon": 42.59,
+    "lat": 11.83,
+    "codes": {
+      "iso3166_alpha2": "DJ",
+      "iso3166_alpha3": "DJI",
+      "iso3166_numeric": "262",
+      "m49_subregion": "202",
+      "wikidata": "Q977"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:DK",
+    "kind": "country",
+    "name": {
+      "en": "Denmark",
+      "zh": "丹麦"
+    },
+    "aliases": [],
+    "country": "DK",
+    "region": "europe",
+    "lon": 9.3,
+    "lat": 56.07,
+    "codes": {
+      "iso3166_alpha2": "DK",
+      "iso3166_alpha3": "DNK",
+      "iso3166_numeric": "208",
+      "m49_subregion": "154",
+      "wikidata": "Q35"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:DM",
+    "kind": "country",
+    "name": {
+      "en": "Dominica",
+      "zh": "多米尼克"
+    },
+    "aliases": [],
+    "country": "DM",
+    "region": "north-america",
+    "codes": {
+      "iso3166_alpha2": "DM",
+      "iso3166_alpha3": "DMA",
+      "iso3166_numeric": "212",
+      "m49_subregion": "419",
+      "wikidata": "Q784"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:DO",
+    "kind": "country",
+    "name": {
+      "en": "Dominican Republic",
+      "zh": "多米尼加"
+    },
+    "aliases": [
+      "Dominican Republic (the)"
+    ],
+    "country": "DO",
+    "region": "north-america",
+    "lon": -70.58,
+    "lat": 18.93,
+    "codes": {
+      "iso3166_alpha2": "DO",
+      "iso3166_alpha3": "DOM",
+      "iso3166_numeric": "214",
+      "m49_subregion": "419",
+      "wikidata": "Q786"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:DZ",
+    "kind": "country",
+    "name": {
+      "en": "Algeria",
+      "zh": "阿尔及利亚"
+    },
+    "aliases": [],
+    "country": "DZ",
+    "region": "africa",
+    "lon": 2.66,
+    "lat": 28.17,
+    "codes": {
+      "iso3166_alpha2": "DZ",
+      "iso3166_alpha3": "DZA",
+      "iso3166_numeric": "012",
+      "m49_subregion": "015",
+      "wikidata": "Q262"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:EC",
+    "kind": "country",
+    "name": {
+      "en": "Ecuador",
+      "zh": "厄瓜多尔"
+    },
+    "aliases": [],
+    "country": "EC",
+    "region": "south-america",
+    "lon": -78.38,
+    "lat": -1.44,
+    "codes": {
+      "iso3166_alpha2": "EC",
+      "iso3166_alpha3": "ECU",
+      "iso3166_numeric": "218",
+      "m49_subregion": "419",
+      "wikidata": "Q736"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:EE",
+    "kind": "country",
+    "name": {
+      "en": "Estonia",
+      "zh": "爱沙尼亚"
+    },
+    "aliases": [],
+    "country": "EE",
+    "region": "europe",
+    "lon": 25.81,
+    "lat": 58.66,
+    "codes": {
+      "iso3166_alpha2": "EE",
+      "iso3166_alpha3": "EST",
+      "iso3166_numeric": "233",
+      "m49_subregion": "154",
+      "wikidata": "Q191"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:EG",
+    "kind": "country",
+    "name": {
+      "en": "Egypt",
+      "zh": "埃及"
+    },
+    "aliases": [],
+    "country": "EG",
+    "region": "middle-east",
+    "lon": 30.8,
+    "lat": 26.82,
+    "codes": {
+      "iso3166_alpha2": "EG",
+      "iso3166_alpha3": "EGY",
+      "iso3166_numeric": "818",
+      "m49_subregion": "015",
+      "wikidata": "Q79"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:EH",
+    "kind": "country",
+    "name": {
+      "en": "Western Sahara",
+      "zh": "西撒哈拉"
+    },
+    "aliases": [],
+    "country": "EH",
+    "region": "africa",
+    "lon": -12.22,
+    "lat": 24.17,
+    "codes": {
+      "iso3166_alpha2": "EH",
+      "iso3166_alpha3": "ESH",
+      "iso3166_numeric": "732",
+      "m49_subregion": "015",
+      "wikidata": "Q40362"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:ER",
+    "kind": "country",
+    "name": {
+      "en": "Eritrea",
+      "zh": "厄立特里亚"
+    },
+    "aliases": [],
+    "country": "ER",
+    "region": "africa",
+    "lon": 38.82,
+    "lat": 15.33,
+    "codes": {
+      "iso3166_alpha2": "ER",
+      "iso3166_alpha3": "ERI",
+      "iso3166_numeric": "232",
+      "m49_subregion": "202",
+      "wikidata": "Q986"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:ES",
+    "kind": "country",
+    "name": {
+      "en": "Spain",
+      "zh": "西班牙"
+    },
+    "aliases": [],
+    "country": "ES",
+    "region": "europe",
+    "lon": -3.75,
+    "lat": 40.46,
+    "codes": {
+      "iso3166_alpha2": "ES",
+      "iso3166_alpha3": "ESP",
+      "iso3166_numeric": "724",
+      "m49_subregion": "039",
+      "wikidata": "Q29"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:ET",
+    "kind": "country",
+    "name": {
+      "en": "Ethiopia",
+      "zh": "埃塞俄比亚"
+    },
+    "aliases": [],
+    "country": "ET",
+    "region": "africa",
+    "lon": 40.49,
+    "lat": 9.15,
+    "codes": {
+      "iso3166_alpha2": "ET",
+      "iso3166_alpha3": "ETH",
+      "iso3166_numeric": "231",
+      "m49_subregion": "202",
+      "wikidata": "Q115"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:FI",
+    "kind": "country",
+    "name": {
+      "en": "Finland",
+      "zh": "芬兰"
+    },
+    "aliases": [],
+    "country": "FI",
+    "region": "europe",
+    "lon": 26.32,
+    "lat": 64.49,
+    "codes": {
+      "iso3166_alpha2": "FI",
+      "iso3166_alpha3": "FIN",
+      "iso3166_numeric": "246",
+      "m49_subregion": "154",
+      "wikidata": "Q33"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:FJ",
+    "kind": "country",
+    "name": {
+      "en": "Fiji",
+      "zh": "斐济"
+    },
+    "aliases": [],
+    "country": "FJ",
+    "region": "oceania",
+    "lon": 177.99,
+    "lat": -17.84,
+    "codes": {
+      "iso3166_alpha2": "FJ",
+      "iso3166_alpha3": "FJI",
+      "iso3166_numeric": "242",
+      "m49_subregion": "054",
+      "wikidata": "Q712"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:FK",
+    "kind": "country",
+    "name": {
+      "en": "Falkland Islands",
+      "zh": "福克兰群岛"
+    },
+    "aliases": [],
+    "country": "FK",
+    "region": "south-america",
+    "codes": {
+      "iso3166_alpha2": "FK",
+      "iso3166_alpha3": "FLK",
+      "iso3166_numeric": "238",
+      "m49_subregion": "419",
+      "wikidata": "Q9648"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:FM",
+    "kind": "country",
+    "name": {
+      "en": "Micronesia",
+      "zh": "密克罗尼西亚联邦"
+    },
+    "aliases": [
+      "Micronesia (Federated States of)"
+    ],
+    "country": "FM",
+    "region": "oceania",
+    "codes": {
+      "iso3166_alpha2": "FM",
+      "iso3166_alpha3": "FSM",
+      "iso3166_numeric": "583",
+      "m49_subregion": "057",
+      "wikidata": "Q702"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:FO",
+    "kind": "country",
+    "name": {
+      "en": "Faroe Islands",
+      "zh": "法罗群岛"
+    },
+    "aliases": [],
+    "country": "FO",
+    "region": "europe",
+    "lon": -65,
+    "lat": 62.17,
+    "codes": {
+      "iso3166_alpha2": "FO",
+      "iso3166_alpha3": "FRO",
+      "iso3166_numeric": "234",
+      "m49_subregion": "154",
+      "wikidata": "Q4628"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:FR",
+    "kind": "country",
+    "name": {
+      "en": "France",
+      "zh": "法国"
+    },
+    "aliases": [],
+    "country": "FR",
+    "region": "europe",
+    "lon": 2.49,
+    "lat": 46.61,
+    "codes": {
+      "iso3166_alpha2": "FR",
+      "iso3166_alpha3": "FRA",
+      "iso3166_numeric": "250",
+      "m49_subregion": "155",
+      "wikidata": "Q142"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:GA",
+    "kind": "country",
+    "name": {
+      "en": "Gabon",
+      "zh": "加蓬"
+    },
+    "aliases": [],
+    "country": "GA",
+    "region": "africa",
+    "lon": 11.79,
+    "lat": -0.62,
+    "codes": {
+      "iso3166_alpha2": "GA",
+      "iso3166_alpha3": "GAB",
+      "iso3166_numeric": "266",
+      "m49_subregion": "202",
+      "wikidata": "Q1000"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:GB",
+    "kind": "country",
+    "name": {
+      "en": "United Kingdom",
+      "zh": "英国"
+    },
+    "aliases": [
+      "UK",
+      "Britain",
+      "United Kingdom of Great Britain and Northern Ireland (the)"
+    ],
+    "country": "GB",
+    "region": "europe",
+    "lon": -3.44,
+    "lat": 55.38,
+    "codes": {
+      "iso3166_alpha2": "GB",
+      "iso3166_alpha3": "GBR",
+      "iso3166_numeric": "826",
+      "m49_subregion": "154",
+      "wikidata": "Q145"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:GD",
+    "kind": "country",
+    "name": {
+      "en": "Grenada",
+      "zh": "格林纳达"
+    },
+    "aliases": [],
+    "country": "GD",
+    "region": "north-america",
+    "codes": {
+      "iso3166_alpha2": "GD",
+      "iso3166_alpha3": "GRD",
+      "iso3166_numeric": "308",
+      "m49_subregion": "419",
+      "wikidata": "Q769"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:GE",
+    "kind": "country",
+    "name": {
+      "en": "Georgia",
+      "zh": "格鲁吉亚"
+    },
+    "aliases": [],
+    "country": "GE",
+    "region": "central-south-asia",
+    "lon": 43.36,
+    "lat": 42.32,
+    "codes": {
+      "iso3166_alpha2": "GE",
+      "iso3166_alpha3": "GEO",
+      "iso3166_numeric": "268",
+      "m49_subregion": "145",
+      "wikidata": "Q230"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:GF",
+    "kind": "country",
+    "name": {
+      "en": "French Guiana",
+      "zh": "法属圭亚那"
+    },
+    "aliases": [],
+    "country": "GF",
+    "region": "south-america",
+    "lon": -52.33,
+    "lat": 4.93,
+    "codes": {
+      "iso3166_alpha2": "GF",
+      "iso3166_alpha3": "GUF",
+      "iso3166_numeric": "254",
+      "m49_subregion": "419",
+      "wikidata": "Q3769"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:GG",
+    "kind": "country",
+    "name": {
+      "en": "Guernsey",
+      "zh": "根西岛"
+    },
+    "aliases": [],
+    "country": "GG",
+    "region": "europe",
+    "codes": {
+      "iso3166_alpha2": "GG",
+      "iso3166_alpha3": "GGY",
+      "iso3166_numeric": "831",
+      "m49_subregion": "154",
+      "wikidata": "Q25230"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:GH",
+    "kind": "country",
+    "name": {
+      "en": "Ghana",
+      "zh": "加纳"
+    },
+    "aliases": [],
+    "country": "GH",
+    "region": "africa",
+    "lon": -1.24,
+    "lat": 7.91,
+    "codes": {
+      "iso3166_alpha2": "GH",
+      "iso3166_alpha3": "GHA",
+      "iso3166_numeric": "288",
+      "m49_subregion": "202",
+      "wikidata": "Q117"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:GI",
+    "kind": "country",
+    "name": {
+      "en": "Gibraltar",
+      "zh": "直布罗陀"
+    },
+    "aliases": [],
+    "country": "GI",
+    "region": "europe",
+    "codes": {
+      "iso3166_alpha2": "GI",
+      "iso3166_alpha3": "GIB",
+      "iso3166_numeric": "292",
+      "m49_subregion": "039",
+      "wikidata": "Q1410"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:GL",
+    "kind": "country",
+    "name": {
+      "en": "Greenland",
+      "zh": "格陵兰"
+    },
+    "aliases": [],
+    "country": "GL",
+    "region": "north-america",
+    "lon": -41.34,
+    "lat": 74.8,
+    "codes": {
+      "iso3166_alpha2": "GL",
+      "iso3166_alpha3": "GRL",
+      "iso3166_numeric": "304",
+      "m49_subregion": "021",
+      "wikidata": "Q223"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:GM",
+    "kind": "country",
+    "name": {
+      "en": "Gambia",
+      "zh": "冈比亚"
+    },
+    "aliases": [
+      "Gambia (the)"
+    ],
+    "country": "GM",
+    "region": "africa",
+    "codes": {
+      "iso3166_alpha2": "GM",
+      "iso3166_alpha3": "GMB",
+      "iso3166_numeric": "270",
+      "m49_subregion": "202",
+      "wikidata": "Q1005"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:GN",
+    "kind": "country",
+    "name": {
+      "en": "Guinea",
+      "zh": "几内亚"
+    },
+    "aliases": [],
+    "country": "GN",
+    "region": "africa",
+    "lon": -10.93,
+    "lat": 10.4,
+    "codes": {
+      "iso3166_alpha2": "GN",
+      "iso3166_alpha3": "GIN",
+      "iso3166_numeric": "324",
+      "m49_subregion": "202",
+      "wikidata": "Q1006"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:GP",
+    "kind": "country",
+    "name": {
+      "en": "Guadeloupe",
+      "zh": "瓜德罗普"
+    },
+    "aliases": [],
+    "country": "GP",
+    "region": "north-america",
+    "lon": -61.72,
+    "lat": 16,
+    "codes": {
+      "iso3166_alpha2": "GP",
+      "iso3166_alpha3": "GLP",
+      "iso3166_numeric": "312",
+      "m49_subregion": "419",
+      "wikidata": "Q17012"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:GQ",
+    "kind": "country",
+    "name": {
+      "en": "Equatorial Guinea",
+      "zh": "赤道几内亚"
+    },
+    "aliases": [],
+    "country": "GQ",
+    "region": "africa",
+    "lon": 10.44,
+    "lat": 1.58,
+    "codes": {
+      "iso3166_alpha2": "GQ",
+      "iso3166_alpha3": "GNQ",
+      "iso3166_numeric": "226",
+      "m49_subregion": "202",
+      "wikidata": "Q983"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:GR",
+    "kind": "country",
+    "name": {
+      "en": "Greece",
+      "zh": "希腊"
+    },
+    "aliases": [],
+    "country": "GR",
+    "region": "europe",
+    "lon": 21.82,
+    "lat": 39.07,
+    "codes": {
+      "iso3166_alpha2": "GR",
+      "iso3166_alpha3": "GRC",
+      "iso3166_numeric": "300",
+      "m49_subregion": "039",
+      "wikidata": "Q41"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:GS",
+    "kind": "country",
+    "name": {
+      "en": "South Georgia & South Sandwich Islands",
+      "zh": "南乔治亚和南桑威奇群岛"
+    },
+    "aliases": [],
+    "country": "GS",
+    "region": "south-america",
+    "lon": -36.5,
+    "lat": -54.27,
+    "codes": {
+      "iso3166_alpha2": "GS",
+      "iso3166_alpha3": "SGS",
+      "iso3166_numeric": "239",
+      "m49_subregion": "419",
+      "wikidata": "Q35086"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:GT",
+    "kind": "country",
+    "name": {
+      "en": "Guatemala",
+      "zh": "危地马拉"
+    },
+    "aliases": [],
+    "country": "GT",
+    "region": "north-america",
+    "lon": -90.37,
+    "lat": 15.67,
+    "codes": {
+      "iso3166_alpha2": "GT",
+      "iso3166_alpha3": "GTM",
+      "iso3166_numeric": "320",
+      "m49_subregion": "419",
+      "wikidata": "Q774"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:GU",
+    "kind": "country",
+    "name": {
+      "en": "Guam",
+      "zh": "关岛"
+    },
+    "aliases": [],
+    "country": "GU",
+    "region": "oceania",
+    "lon": 144.73,
+    "lat": 13.47,
+    "codes": {
+      "iso3166_alpha2": "GU",
+      "iso3166_alpha3": "GUM",
+      "iso3166_numeric": "316",
+      "m49_subregion": "057",
+      "wikidata": "Q16635"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:GW",
+    "kind": "country",
+    "name": {
+      "en": "Guinea-Bissau",
+      "zh": "几内亚比绍"
+    },
+    "aliases": [],
+    "country": "GW",
+    "region": "africa",
+    "lon": -14.98,
+    "lat": 12.03,
+    "codes": {
+      "iso3166_alpha2": "GW",
+      "iso3166_alpha3": "GNB",
+      "iso3166_numeric": "624",
+      "m49_subregion": "202",
+      "wikidata": "Q1007"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:GY",
+    "kind": "country",
+    "name": {
+      "en": "Guyana",
+      "zh": "圭亚那"
+    },
+    "aliases": [],
+    "country": "GY",
+    "region": "south-america",
+    "lon": -59.01,
+    "lat": 4.82,
+    "codes": {
+      "iso3166_alpha2": "GY",
+      "iso3166_alpha3": "GUY",
+      "iso3166_numeric": "328",
+      "m49_subregion": "419",
+      "wikidata": "Q734"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:HK",
+    "kind": "country",
+    "name": {
+      "en": "Hong Kong",
+      "zh": "中国香港"
+    },
+    "aliases": [],
+    "country": "HK",
+    "region": "east-asia",
+    "lon": 114.17,
+    "lat": 22.32,
+    "codes": {
+      "iso3166_alpha2": "HK",
+      "iso3166_alpha3": "HKG",
+      "iso3166_numeric": "344",
+      "m49_subregion": "030",
+      "wikidata": "Q8646"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:HM",
+    "kind": "country",
+    "name": {
+      "en": "Heard & McDonald Islands",
+      "zh": "赫德岛和麦克唐纳群岛"
+    },
+    "aliases": [],
+    "country": "HM",
+    "region": "oceania",
+    "codes": {
+      "iso3166_alpha2": "HM",
+      "iso3166_alpha3": "HMD",
+      "iso3166_numeric": "334",
+      "m49_subregion": "053",
+      "wikidata": "Q131198"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:HN",
+    "kind": "country",
+    "name": {
+      "en": "Honduras",
+      "zh": "洪都拉斯"
+    },
+    "aliases": [],
+    "country": "HN",
+    "region": "north-america",
+    "lon": -86.68,
+    "lat": 14.78,
+    "codes": {
+      "iso3166_alpha2": "HN",
+      "iso3166_alpha3": "HND",
+      "iso3166_numeric": "340",
+      "m49_subregion": "419",
+      "wikidata": "Q783"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:HR",
+    "kind": "country",
+    "name": {
+      "en": "Croatia",
+      "zh": "克罗地亚"
+    },
+    "aliases": [],
+    "country": "HR",
+    "region": "europe",
+    "lon": 16.48,
+    "lat": 45.16,
+    "codes": {
+      "iso3166_alpha2": "HR",
+      "iso3166_alpha3": "HRV",
+      "iso3166_numeric": "191",
+      "m49_subregion": "039",
+      "wikidata": "Q224"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:HT",
+    "kind": "country",
+    "name": {
+      "en": "Haiti",
+      "zh": "海地"
+    },
+    "aliases": [],
+    "country": "HT",
+    "region": "north-america",
+    "lon": -72.27,
+    "lat": 19,
+    "codes": {
+      "iso3166_alpha2": "HT",
+      "iso3166_alpha3": "HTI",
+      "iso3166_numeric": "332",
+      "m49_subregion": "419",
+      "wikidata": "Q790"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:HU",
+    "kind": "country",
+    "name": {
+      "en": "Hungary",
+      "zh": "匈牙利"
+    },
+    "aliases": [],
+    "country": "HU",
+    "region": "europe",
+    "lon": 19.5,
+    "lat": 47.16,
+    "codes": {
+      "iso3166_alpha2": "HU",
+      "iso3166_alpha3": "HUN",
+      "iso3166_numeric": "348",
+      "m49_subregion": "151",
+      "wikidata": "Q28"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:ID",
+    "kind": "country",
+    "name": {
+      "en": "Indonesia",
+      "zh": "印度尼西亚"
+    },
+    "aliases": [],
+    "country": "ID",
+    "region": "southeast-asia",
+    "lon": 113.92,
+    "lat": -0.79,
+    "codes": {
+      "iso3166_alpha2": "ID",
+      "iso3166_alpha3": "IDN",
+      "iso3166_numeric": "360",
+      "m49_subregion": "035",
+      "wikidata": "Q252"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:IE",
+    "kind": "country",
+    "name": {
+      "en": "Ireland",
+      "zh": "爱尔兰"
+    },
+    "aliases": [],
+    "country": "IE",
+    "region": "europe",
+    "lon": -8.13,
+    "lat": 53.14,
+    "codes": {
+      "iso3166_alpha2": "IE",
+      "iso3166_alpha3": "IRL",
+      "iso3166_numeric": "372",
+      "m49_subregion": "154",
+      "wikidata": "Q27"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:IL",
+    "kind": "country",
+    "name": {
+      "en": "Israel",
+      "zh": "以色列"
+    },
+    "aliases": [],
+    "country": "IL",
+    "region": "middle-east",
+    "lon": 35,
+    "lat": 31.52,
+    "codes": {
+      "iso3166_alpha2": "IL",
+      "iso3166_alpha3": "ISR",
+      "iso3166_numeric": "376",
+      "m49_subregion": "145",
+      "wikidata": "Q801"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:IM",
+    "kind": "country",
+    "name": {
+      "en": "Isle of Man",
+      "zh": "马恩岛"
+    },
+    "aliases": [],
+    "country": "IM",
+    "region": "europe",
+    "lon": -4.48,
+    "lat": 54.17,
+    "codes": {
+      "iso3166_alpha2": "IM",
+      "iso3166_alpha3": "IMN",
+      "iso3166_numeric": "833",
+      "m49_subregion": "154",
+      "wikidata": "Q9676"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:IN",
+    "kind": "country",
+    "name": {
+      "en": "India",
+      "zh": "印度"
+    },
+    "aliases": [],
+    "country": "IN",
+    "region": "central-south-asia",
+    "lon": 79.55,
+    "lat": 22.93,
+    "codes": {
+      "iso3166_alpha2": "IN",
+      "iso3166_alpha3": "IND",
+      "iso3166_numeric": "356",
+      "m49_subregion": "034",
+      "wikidata": "Q668"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:IO",
+    "kind": "country",
+    "name": {
+      "en": "British Indian Ocean Territory",
+      "zh": "英属印度洋领地"
+    },
+    "aliases": [],
+    "country": "IO",
+    "region": "africa",
+    "codes": {
+      "iso3166_alpha2": "IO",
+      "iso3166_alpha3": "IOT",
+      "iso3166_numeric": "086",
+      "m49_subregion": "202",
+      "wikidata": "Q43448"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:IQ",
+    "kind": "country",
+    "name": {
+      "en": "Iraq",
+      "zh": "伊拉克"
+    },
+    "aliases": [],
+    "country": "IQ",
+    "region": "middle-east",
+    "lon": 43.73,
+    "lat": 33.05,
+    "codes": {
+      "iso3166_alpha2": "IQ",
+      "iso3166_alpha3": "IRQ",
+      "iso3166_numeric": "368",
+      "m49_subregion": "145",
+      "wikidata": "Q796"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:IR",
+    "kind": "country",
+    "name": {
+      "en": "Iran",
+      "zh": "伊朗"
+    },
+    "aliases": [
+      "Iran (Islamic Republic of)"
+    ],
+    "country": "IR",
+    "region": "middle-east",
+    "lon": 54.22,
+    "lat": 32.59,
+    "codes": {
+      "iso3166_alpha2": "IR",
+      "iso3166_alpha3": "IRN",
+      "iso3166_numeric": "364",
+      "m49_subregion": "034",
+      "wikidata": "Q794"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:IS",
+    "kind": "country",
+    "name": {
+      "en": "Iceland",
+      "zh": "冰岛"
+    },
+    "aliases": [],
+    "country": "IS",
+    "region": "europe",
+    "lon": -18.67,
+    "lat": 65.03,
+    "codes": {
+      "iso3166_alpha2": "IS",
+      "iso3166_alpha3": "ISL",
+      "iso3166_numeric": "352",
+      "m49_subregion": "154",
+      "wikidata": "Q189"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:IT",
+    "kind": "country",
+    "name": {
+      "en": "Italy",
+      "zh": "意大利"
+    },
+    "aliases": [],
+    "country": "IT",
+    "region": "europe",
+    "lon": 12.57,
+    "lat": 41.87,
+    "codes": {
+      "iso3166_alpha2": "IT",
+      "iso3166_alpha3": "ITA",
+      "iso3166_numeric": "380",
+      "m49_subregion": "039",
+      "wikidata": "Q38"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:JE",
+    "kind": "country",
+    "name": {
+      "en": "Jersey",
+      "zh": "泽西岛"
+    },
+    "aliases": [],
+    "country": "JE",
+    "region": "europe",
+    "lon": -2.1,
+    "lat": 49.18,
+    "codes": {
+      "iso3166_alpha2": "JE",
+      "iso3166_alpha3": "JEY",
+      "iso3166_numeric": "832",
+      "m49_subregion": "154",
+      "wikidata": "Q785"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:JM",
+    "kind": "country",
+    "name": {
+      "en": "Jamaica",
+      "zh": "牙买加"
+    },
+    "aliases": [],
+    "country": "JM",
+    "region": "north-america",
+    "lon": -77.24,
+    "lat": 18.14,
+    "codes": {
+      "iso3166_alpha2": "JM",
+      "iso3166_alpha3": "JAM",
+      "iso3166_numeric": "388",
+      "m49_subregion": "419",
+      "wikidata": "Q766"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:JO",
+    "kind": "country",
+    "name": {
+      "en": "Jordan",
+      "zh": "约旦"
+    },
+    "aliases": [],
+    "country": "JO",
+    "region": "middle-east",
+    "lon": 36.24,
+    "lat": 30.59,
+    "codes": {
+      "iso3166_alpha2": "JO",
+      "iso3166_alpha3": "JOR",
+      "iso3166_numeric": "400",
+      "m49_subregion": "145",
+      "wikidata": "Q810"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:JP",
+    "kind": "country",
+    "name": {
+      "en": "Japan",
+      "zh": "日本"
+    },
+    "aliases": [],
+    "country": "JP",
+    "region": "east-asia",
+    "lon": 138.25,
+    "lat": 36.2,
+    "codes": {
+      "iso3166_alpha2": "JP",
+      "iso3166_alpha3": "JPN",
+      "iso3166_numeric": "392",
+      "m49_subregion": "030",
+      "wikidata": "Q17"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:KE",
+    "kind": "country",
+    "name": {
+      "en": "Kenya",
+      "zh": "肯尼亚"
+    },
+    "aliases": [],
+    "country": "KE",
+    "region": "africa",
+    "lon": 37.81,
+    "lat": 0.56,
+    "codes": {
+      "iso3166_alpha2": "KE",
+      "iso3166_alpha3": "KEN",
+      "iso3166_numeric": "404",
+      "m49_subregion": "202",
+      "wikidata": "Q114"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:KG",
+    "kind": "country",
+    "name": {
+      "en": "Kyrgyzstan",
+      "zh": "吉尔吉斯斯坦"
+    },
+    "aliases": [],
+    "country": "KG",
+    "region": "central-south-asia",
+    "lon": 74.5,
+    "lat": 41.45,
+    "codes": {
+      "iso3166_alpha2": "KG",
+      "iso3166_alpha3": "KGZ",
+      "iso3166_numeric": "417",
+      "m49_subregion": "143",
+      "wikidata": "Q813"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:KH",
+    "kind": "country",
+    "name": {
+      "en": "Cambodia",
+      "zh": "柬埔寨"
+    },
+    "aliases": [],
+    "country": "KH",
+    "region": "southeast-asia",
+    "lon": 104.91,
+    "lat": 12.71,
+    "codes": {
+      "iso3166_alpha2": "KH",
+      "iso3166_alpha3": "KHM",
+      "iso3166_numeric": "116",
+      "m49_subregion": "035",
+      "wikidata": "Q424"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:KI",
+    "kind": "country",
+    "name": {
+      "en": "Kiribati",
+      "zh": "基里巴斯"
+    },
+    "aliases": [],
+    "country": "KI",
+    "region": "oceania",
+    "codes": {
+      "iso3166_alpha2": "KI",
+      "iso3166_alpha3": "KIR",
+      "iso3166_numeric": "296",
+      "m49_subregion": "057",
+      "wikidata": "Q710"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:KM",
+    "kind": "country",
+    "name": {
+      "en": "Comoros",
+      "zh": "科摩罗"
+    },
+    "aliases": [
+      "Comoros (the)"
+    ],
+    "country": "KM",
+    "region": "africa",
+    "codes": {
+      "iso3166_alpha2": "KM",
+      "iso3166_alpha3": "COM",
+      "iso3166_numeric": "174",
+      "m49_subregion": "202",
+      "wikidata": "Q970"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:KN",
+    "kind": "country",
+    "name": {
+      "en": "St. Kitts & Nevis",
+      "zh": "圣基茨和尼维斯"
+    },
+    "aliases": [
+      "Saint Kitts and Nevis"
+    ],
+    "country": "KN",
+    "region": "north-america",
+    "codes": {
+      "iso3166_alpha2": "KN",
+      "iso3166_alpha3": "KNA",
+      "iso3166_numeric": "659",
+      "m49_subregion": "419",
+      "wikidata": "Q763"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:KP",
+    "kind": "country",
+    "name": {
+      "en": "North Korea",
+      "zh": "朝鲜"
+    },
+    "aliases": [
+      "Democratic People's Republic of Korea (the)"
+    ],
+    "country": "KP",
+    "region": "east-asia",
+    "lon": 127.18,
+    "lat": 40.09,
+    "codes": {
+      "iso3166_alpha2": "KP",
+      "iso3166_alpha3": "PRK",
+      "iso3166_numeric": "408",
+      "m49_subregion": "030",
+      "wikidata": "Q423"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:KR",
+    "kind": "country",
+    "name": {
+      "en": "South Korea",
+      "zh": "韩国"
+    },
+    "aliases": [
+      "Republic of Korea (the)"
+    ],
+    "country": "KR",
+    "region": "east-asia",
+    "lon": 127.88,
+    "lat": 36.46,
+    "codes": {
+      "iso3166_alpha2": "KR",
+      "iso3166_alpha3": "KOR",
+      "iso3166_numeric": "410",
+      "m49_subregion": "030",
+      "wikidata": "Q884"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:KW",
+    "kind": "country",
+    "name": {
+      "en": "Kuwait",
+      "zh": "科威特"
+    },
+    "aliases": [],
+    "country": "KW",
+    "region": "middle-east",
+    "lon": 47.48,
+    "lat": 29.31,
+    "codes": {
+      "iso3166_alpha2": "KW",
+      "iso3166_alpha3": "KWT",
+      "iso3166_numeric": "414",
+      "m49_subregion": "145",
+      "wikidata": "Q817"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:KY",
+    "kind": "country",
+    "name": {
+      "en": "Cayman Islands",
+      "zh": "开曼群岛"
+    },
+    "aliases": [],
+    "country": "KY",
+    "region": "north-america",
+    "codes": {
+      "iso3166_alpha2": "KY",
+      "iso3166_alpha3": "CYM",
+      "iso3166_numeric": "136",
+      "m49_subregion": "419",
+      "wikidata": "Q5785"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:KZ",
+    "kind": "country",
+    "name": {
+      "en": "Kazakhstan",
+      "zh": "哈萨克斯坦"
+    },
+    "aliases": [],
+    "country": "KZ",
+    "region": "central-south-asia",
+    "lon": 66.92,
+    "lat": 48.02,
+    "codes": {
+      "iso3166_alpha2": "KZ",
+      "iso3166_alpha3": "KAZ",
+      "iso3166_numeric": "398",
+      "m49_subregion": "143",
+      "wikidata": "Q232"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:LA",
+    "kind": "country",
+    "name": {
+      "en": "Laos",
+      "zh": "老挝"
+    },
+    "aliases": [
+      "Lao People's Democratic Republic (the)"
+    ],
+    "country": "LA",
+    "region": "southeast-asia",
+    "lon": 103.64,
+    "lat": 18.65,
+    "codes": {
+      "iso3166_alpha2": "LA",
+      "iso3166_alpha3": "LAO",
+      "iso3166_numeric": "418",
+      "m49_subregion": "035",
+      "wikidata": "Q819"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:LB",
+    "kind": "country",
+    "name": {
+      "en": "Lebanon",
+      "zh": "黎巴嫩"
+    },
+    "aliases": [],
+    "country": "LB",
+    "region": "middle-east",
+    "lon": 35.88,
+    "lat": 33.9,
+    "codes": {
+      "iso3166_alpha2": "LB",
+      "iso3166_alpha3": "LBN",
+      "iso3166_numeric": "422",
+      "m49_subregion": "145",
+      "wikidata": "Q822"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:LC",
+    "kind": "country",
+    "name": {
+      "en": "St. Lucia",
+      "zh": "圣卢西亚"
+    },
+    "aliases": [
+      "Saint Lucia"
+    ],
+    "country": "LC",
+    "region": "north-america",
+    "lon": -60.97,
+    "lat": 14.02,
+    "codes": {
+      "iso3166_alpha2": "LC",
+      "iso3166_alpha3": "LCA",
+      "iso3166_numeric": "662",
+      "m49_subregion": "419",
+      "wikidata": "Q760"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:LI",
+    "kind": "country",
+    "name": {
+      "en": "Liechtenstein",
+      "zh": "列支敦士登"
+    },
+    "aliases": [],
+    "country": "LI",
+    "region": "europe",
+    "lon": 9.53,
+    "lat": 47.15,
+    "codes": {
+      "iso3166_alpha2": "LI",
+      "iso3166_alpha3": "LIE",
+      "iso3166_numeric": "438",
+      "m49_subregion": "155",
+      "wikidata": "Q347"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:LK",
+    "kind": "country",
+    "name": {
+      "en": "Sri Lanka",
+      "zh": "斯里兰卡"
+    },
+    "aliases": [],
+    "country": "LK",
+    "region": "central-south-asia",
+    "lon": 80.69,
+    "lat": 7.6,
+    "codes": {
+      "iso3166_alpha2": "LK",
+      "iso3166_alpha3": "LKA",
+      "iso3166_numeric": "144",
+      "m49_subregion": "034",
+      "wikidata": "Q854"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:LR",
+    "kind": "country",
+    "name": {
+      "en": "Liberia",
+      "zh": "利比里亚"
+    },
+    "aliases": [],
+    "country": "LR",
+    "region": "africa",
+    "lon": -9.29,
+    "lat": 6.4,
+    "codes": {
+      "iso3166_alpha2": "LR",
+      "iso3166_alpha3": "LBR",
+      "iso3166_numeric": "430",
+      "m49_subregion": "202",
+      "wikidata": "Q1014"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:LS",
+    "kind": "country",
+    "name": {
+      "en": "Lesotho",
+      "zh": "莱索托"
+    },
+    "aliases": [],
+    "country": "LS",
+    "region": "southern-africa",
+    "lon": 28.2,
+    "lat": -29.57,
+    "codes": {
+      "iso3166_alpha2": "LS",
+      "iso3166_alpha3": "LSO",
+      "iso3166_numeric": "426",
+      "m49_subregion": "202",
+      "wikidata": "Q1013"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:LT",
+    "kind": "country",
+    "name": {
+      "en": "Lithuania",
+      "zh": "立陶宛"
+    },
+    "aliases": [],
+    "country": "LT",
+    "region": "europe",
+    "lon": 23.86,
+    "lat": 55.31,
+    "codes": {
+      "iso3166_alpha2": "LT",
+      "iso3166_alpha3": "LTU",
+      "iso3166_numeric": "440",
+      "m49_subregion": "154",
+      "wikidata": "Q37"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:LU",
+    "kind": "country",
+    "name": {
+      "en": "Luxembourg",
+      "zh": "卢森堡"
+    },
+    "aliases": [],
+    "country": "LU",
+    "region": "europe",
+    "lon": 6.08,
+    "lat": 49.7,
+    "codes": {
+      "iso3166_alpha2": "LU",
+      "iso3166_alpha3": "LUX",
+      "iso3166_numeric": "442",
+      "m49_subregion": "155",
+      "wikidata": "Q32"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:LV",
+    "kind": "country",
+    "name": {
+      "en": "Latvia",
+      "zh": "拉脱维亚"
+    },
+    "aliases": [],
+    "country": "LV",
+    "region": "europe",
+    "lon": 24.79,
+    "lat": 56.85,
+    "codes": {
+      "iso3166_alpha2": "LV",
+      "iso3166_alpha3": "LVA",
+      "iso3166_numeric": "428",
+      "m49_subregion": "154",
+      "wikidata": "Q211"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:LY",
+    "kind": "country",
+    "name": {
+      "en": "Libya",
+      "zh": "利比亚"
+    },
+    "aliases": [],
+    "country": "LY",
+    "region": "africa",
+    "lon": 18.01,
+    "lat": 27.03,
+    "codes": {
+      "iso3166_alpha2": "LY",
+      "iso3166_alpha3": "LBY",
+      "iso3166_numeric": "434",
+      "m49_subregion": "015",
+      "wikidata": "Q1016"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:MA",
+    "kind": "country",
+    "name": {
+      "en": "Morocco",
+      "zh": "摩洛哥"
+    },
+    "aliases": [],
+    "country": "MA",
+    "region": "africa",
+    "lon": -8.38,
+    "lat": 29.87,
+    "codes": {
+      "iso3166_alpha2": "MA",
+      "iso3166_alpha3": "MAR",
+      "iso3166_numeric": "504",
+      "m49_subregion": "015",
+      "wikidata": "Q1028"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:MC",
+    "kind": "country",
+    "name": {
+      "en": "Monaco",
+      "zh": "摩纳哥"
+    },
+    "aliases": [],
+    "country": "MC",
+    "region": "europe",
+    "codes": {
+      "iso3166_alpha2": "MC",
+      "iso3166_alpha3": "MCO",
+      "iso3166_numeric": "492",
+      "m49_subregion": "155",
+      "wikidata": "Q235"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:MD",
+    "kind": "country",
+    "name": {
+      "en": "Moldova",
+      "zh": "摩尔多瓦"
+    },
+    "aliases": [
+      "Republic of Moldova (the)"
+    ],
+    "country": "MD",
+    "region": "europe",
+    "lon": 28.45,
+    "lat": 47.2,
+    "codes": {
+      "iso3166_alpha2": "MD",
+      "iso3166_alpha3": "MDA",
+      "iso3166_numeric": "498",
+      "m49_subregion": "151",
+      "wikidata": "Q217"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:ME",
+    "kind": "country",
+    "name": {
+      "en": "Montenegro",
+      "zh": "黑山"
+    },
+    "aliases": [],
+    "country": "ME",
+    "region": "europe",
+    "lon": 19.28,
+    "lat": 42.72,
+    "codes": {
+      "iso3166_alpha2": "ME",
+      "iso3166_alpha3": "MNE",
+      "iso3166_numeric": "499",
+      "m49_subregion": "039",
+      "wikidata": "Q236"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:MF",
+    "kind": "country",
+    "name": {
+      "en": "St. Martin",
+      "zh": "法属圣马丁"
+    },
+    "aliases": [],
+    "country": "MF",
+    "region": "north-america",
+    "lon": -63.08,
+    "lat": 18.07,
+    "codes": {
+      "iso3166_alpha2": "MF",
+      "iso3166_alpha3": "MAF",
+      "iso3166_numeric": "663",
+      "m49_subregion": "419",
+      "wikidata": "Q126125"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:MG",
+    "kind": "country",
+    "name": {
+      "en": "Madagascar",
+      "zh": "马达加斯加"
+    },
+    "aliases": [],
+    "country": "MG",
+    "region": "africa",
+    "lon": 46.72,
+    "lat": -19.38,
+    "codes": {
+      "iso3166_alpha2": "MG",
+      "iso3166_alpha3": "MDG",
+      "iso3166_numeric": "450",
+      "m49_subregion": "202",
+      "wikidata": "Q1019"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:MH",
+    "kind": "country",
+    "name": {
+      "en": "Marshall Islands",
+      "zh": "马绍尔群岛"
+    },
+    "aliases": [
+      "Marshall Islands (the)"
+    ],
+    "country": "MH",
+    "region": "oceania",
+    "lon": 171.38,
+    "lat": 7.1,
+    "codes": {
+      "iso3166_alpha2": "MH",
+      "iso3166_alpha3": "MHL",
+      "iso3166_numeric": "584",
+      "m49_subregion": "057",
+      "wikidata": "Q709"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:MK",
+    "kind": "country",
+    "name": {
+      "en": "North Macedonia",
+      "zh": "北马其顿"
+    },
+    "aliases": [],
+    "country": "MK",
+    "region": "europe",
+    "lon": 21.75,
+    "lat": 41.61,
+    "codes": {
+      "iso3166_alpha2": "MK",
+      "iso3166_alpha3": "MKD",
+      "iso3166_numeric": "807",
+      "m49_subregion": "039",
+      "wikidata": "Q221"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:ML",
+    "kind": "country",
+    "name": {
+      "en": "Mali",
+      "zh": "马里"
+    },
+    "aliases": [],
+    "country": "ML",
+    "region": "africa",
+    "lon": -3.55,
+    "lat": 17.32,
+    "codes": {
+      "iso3166_alpha2": "ML",
+      "iso3166_alpha3": "MLI",
+      "iso3166_numeric": "466",
+      "m49_subregion": "202",
+      "wikidata": "Q912"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:MM",
+    "kind": "country",
+    "name": {
+      "en": "Myanmar",
+      "zh": "缅甸"
+    },
+    "aliases": [],
+    "country": "MM",
+    "region": "southeast-asia",
+    "lon": 96.51,
+    "lat": 21.29,
+    "codes": {
+      "iso3166_alpha2": "MM",
+      "iso3166_alpha3": "MMR",
+      "iso3166_numeric": "104",
+      "m49_subregion": "035",
+      "wikidata": "Q836"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:MN",
+    "kind": "country",
+    "name": {
+      "en": "Mongolia",
+      "zh": "蒙古"
+    },
+    "aliases": [],
+    "country": "MN",
+    "region": "east-asia",
+    "lon": 103.02,
+    "lat": 46.82,
+    "codes": {
+      "iso3166_alpha2": "MN",
+      "iso3166_alpha3": "MNG",
+      "iso3166_numeric": "496",
+      "m49_subregion": "030",
+      "wikidata": "Q711"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:MO",
+    "kind": "country",
+    "name": {
+      "en": "Macao",
+      "zh": "中国澳门"
+    },
+    "aliases": [],
+    "country": "MO",
+    "region": "east-asia",
+    "codes": {
+      "iso3166_alpha2": "MO",
+      "iso3166_alpha3": "MAC",
+      "iso3166_numeric": "446",
+      "m49_subregion": "030",
+      "wikidata": "Q14773"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:MP",
+    "kind": "country",
+    "name": {
+      "en": "Northern Mariana Islands",
+      "zh": "北马里亚纳群岛"
+    },
+    "aliases": [],
+    "country": "MP",
+    "region": "oceania",
+    "codes": {
+      "iso3166_alpha2": "MP",
+      "iso3166_alpha3": "MNP",
+      "iso3166_numeric": "580",
+      "m49_subregion": "057",
+      "wikidata": "Q16644"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:MQ",
+    "kind": "country",
+    "name": {
+      "en": "Martinique",
+      "zh": "马提尼克"
+    },
+    "aliases": [],
+    "country": "MQ",
+    "region": "north-america",
+    "lon": -61.05,
+    "lat": 14.6,
+    "codes": {
+      "iso3166_alpha2": "MQ",
+      "iso3166_alpha3": "MTQ",
+      "iso3166_numeric": "474",
+      "m49_subregion": "419",
+      "wikidata": "Q17054"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:MR",
+    "kind": "country",
+    "name": {
+      "en": "Mauritania",
+      "zh": "毛里塔尼亚"
+    },
+    "aliases": [],
+    "country": "MR",
+    "region": "africa",
+    "lon": -10.36,
+    "lat": 20.25,
+    "codes": {
+      "iso3166_alpha2": "MR",
+      "iso3166_alpha3": "MRT",
+      "iso3166_numeric": "478",
+      "m49_subregion": "202",
+      "wikidata": "Q1025"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:MS",
+    "kind": "country",
+    "name": {
+      "en": "Montserrat",
+      "zh": "蒙特塞拉特"
+    },
+    "aliases": [],
+    "country": "MS",
+    "region": "north-america",
+    "codes": {
+      "iso3166_alpha2": "MS",
+      "iso3166_alpha3": "MSR",
+      "iso3166_numeric": "500",
+      "m49_subregion": "419",
+      "wikidata": "Q13353"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:MT",
+    "kind": "country",
+    "name": {
+      "en": "Malta",
+      "zh": "马耳他"
+    },
+    "aliases": [],
+    "country": "MT",
+    "region": "europe",
+    "lon": 14.5,
+    "lat": 35.88,
+    "codes": {
+      "iso3166_alpha2": "MT",
+      "iso3166_alpha3": "MLT",
+      "iso3166_numeric": "470",
+      "m49_subregion": "039",
+      "wikidata": "Q233"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:MU",
+    "kind": "country",
+    "name": {
+      "en": "Mauritius",
+      "zh": "毛里求斯"
+    },
+    "aliases": [],
+    "country": "MU",
+    "region": "africa",
+    "codes": {
+      "iso3166_alpha2": "MU",
+      "iso3166_alpha3": "MUS",
+      "iso3166_numeric": "480",
+      "m49_subregion": "202",
+      "wikidata": "Q1027"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:MV",
+    "kind": "country",
+    "name": {
+      "en": "Maldives",
+      "zh": "马尔代夫"
+    },
+    "aliases": [],
+    "country": "MV",
+    "region": "central-south-asia",
+    "lon": 73.5,
+    "lat": 4.17,
+    "codes": {
+      "iso3166_alpha2": "MV",
+      "iso3166_alpha3": "MDV",
+      "iso3166_numeric": "462",
+      "m49_subregion": "034",
+      "wikidata": "Q826"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:MW",
+    "kind": "country",
+    "name": {
+      "en": "Malawi",
+      "zh": "马拉维"
+    },
+    "aliases": [],
+    "country": "MW",
+    "region": "africa",
+    "lon": 34.26,
+    "lat": -13.08,
+    "codes": {
+      "iso3166_alpha2": "MW",
+      "iso3166_alpha3": "MWI",
+      "iso3166_numeric": "454",
+      "m49_subregion": "202",
+      "wikidata": "Q1020"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:MX",
+    "kind": "country",
+    "name": {
+      "en": "Mexico",
+      "zh": "墨西哥"
+    },
+    "aliases": [],
+    "country": "MX",
+    "region": "north-america",
+    "lon": -102.55,
+    "lat": 23.63,
+    "codes": {
+      "iso3166_alpha2": "MX",
+      "iso3166_alpha3": "MEX",
+      "iso3166_numeric": "484",
+      "m49_subregion": "419",
+      "wikidata": "Q96"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:MY",
+    "kind": "country",
+    "name": {
+      "en": "Malaysia",
+      "zh": "马来西亚"
+    },
+    "aliases": [],
+    "country": "MY",
+    "region": "southeast-asia",
+    "lon": 101.98,
+    "lat": 4.21,
+    "codes": {
+      "iso3166_alpha2": "MY",
+      "iso3166_alpha3": "MYS",
+      "iso3166_numeric": "458",
+      "m49_subregion": "035",
+      "wikidata": "Q833"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:MZ",
+    "kind": "country",
+    "name": {
+      "en": "Mozambique",
+      "zh": "莫桑比克"
+    },
+    "aliases": [],
+    "country": "MZ",
+    "region": "southern-africa",
+    "lon": 35.52,
+    "lat": -17.31,
+    "codes": {
+      "iso3166_alpha2": "MZ",
+      "iso3166_alpha3": "MOZ",
+      "iso3166_numeric": "508",
+      "m49_subregion": "202",
+      "wikidata": "Q1029"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:NA",
+    "kind": "country",
+    "name": {
+      "en": "Namibia",
+      "zh": "纳米比亚"
+    },
+    "aliases": [],
+    "country": "NA",
+    "region": "southern-africa",
+    "lon": 17.21,
+    "lat": -22.15,
+    "codes": {
+      "iso3166_alpha2": "NA",
+      "iso3166_alpha3": "NAM",
+      "iso3166_numeric": "516",
+      "m49_subregion": "202"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:NC",
+    "kind": "country",
+    "name": {
+      "en": "New Caledonia",
+      "zh": "新喀里多尼亚"
+    },
+    "aliases": [],
+    "country": "NC",
+    "region": "oceania",
+    "lon": 165.54,
+    "lat": -21.39,
+    "codes": {
+      "iso3166_alpha2": "NC",
+      "iso3166_alpha3": "NCL",
+      "iso3166_numeric": "540",
+      "m49_subregion": "054",
+      "wikidata": "Q33788"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:NE",
+    "kind": "country",
+    "name": {
+      "en": "Niger",
+      "zh": "尼日尔"
+    },
+    "aliases": [
+      "Niger (the)"
+    ],
+    "country": "NE",
+    "region": "africa",
+    "lon": 9.36,
+    "lat": 17.4,
+    "codes": {
+      "iso3166_alpha2": "NE",
+      "iso3166_alpha3": "NER",
+      "iso3166_numeric": "562",
+      "m49_subregion": "202",
+      "wikidata": "Q1032"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:NF",
+    "kind": "country",
+    "name": {
+      "en": "Norfolk Island",
+      "zh": "诺福克岛"
+    },
+    "aliases": [],
+    "country": "NF",
+    "region": "oceania",
+    "codes": {
+      "iso3166_alpha2": "NF",
+      "iso3166_alpha3": "NFK",
+      "iso3166_numeric": "574",
+      "m49_subregion": "053",
+      "wikidata": "Q31057"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:NG",
+    "kind": "country",
+    "name": {
+      "en": "Nigeria",
+      "zh": "尼日利亚"
+    },
+    "aliases": [],
+    "country": "NG",
+    "region": "africa",
+    "lon": 8.06,
+    "lat": 9.59,
+    "codes": {
+      "iso3166_alpha2": "NG",
+      "iso3166_alpha3": "NGA",
+      "iso3166_numeric": "566",
+      "m49_subregion": "202",
+      "wikidata": "Q1033"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:NI",
+    "kind": "country",
+    "name": {
+      "en": "Nicaragua",
+      "zh": "尼加拉瓜"
+    },
+    "aliases": [],
+    "country": "NI",
+    "region": "north-america",
+    "lon": -84.99,
+    "lat": 12.83,
+    "codes": {
+      "iso3166_alpha2": "NI",
+      "iso3166_alpha3": "NIC",
+      "iso3166_numeric": "558",
+      "m49_subregion": "419",
+      "wikidata": "Q811"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:NL",
+    "kind": "country",
+    "name": {
+      "en": "Netherlands",
+      "zh": "荷兰"
+    },
+    "aliases": [
+      "Netherlands (the)"
+    ],
+    "country": "NL",
+    "region": "europe",
+    "lon": 5.29,
+    "lat": 52.13,
+    "codes": {
+      "iso3166_alpha2": "NL",
+      "iso3166_alpha3": "NLD",
+      "iso3166_numeric": "528",
+      "m49_subregion": "155",
+      "wikidata": "Q55"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:NO",
+    "kind": "country",
+    "name": {
+      "en": "Norway",
+      "zh": "挪威"
+    },
+    "aliases": [],
+    "country": "NO",
+    "region": "europe",
+    "lon": 14.31,
+    "lat": 64.41,
+    "codes": {
+      "iso3166_alpha2": "NO",
+      "iso3166_alpha3": "NOR",
+      "iso3166_numeric": "578",
+      "m49_subregion": "154",
+      "wikidata": "Q20"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:NP",
+    "kind": "country",
+    "name": {
+      "en": "Nepal",
+      "zh": "尼泊尔"
+    },
+    "aliases": [],
+    "country": "NP",
+    "region": "central-south-asia",
+    "lon": 83.95,
+    "lat": 28.21,
+    "codes": {
+      "iso3166_alpha2": "NP",
+      "iso3166_alpha3": "NPL",
+      "iso3166_numeric": "524",
+      "m49_subregion": "034",
+      "wikidata": "Q837"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:NR",
+    "kind": "country",
+    "name": {
+      "en": "Nauru",
+      "zh": "瑙鲁"
+    },
+    "aliases": [],
+    "country": "NR",
+    "region": "oceania",
+    "lon": 166.92,
+    "lat": -0.53,
+    "codes": {
+      "iso3166_alpha2": "NR",
+      "iso3166_alpha3": "NRU",
+      "iso3166_numeric": "520",
+      "m49_subregion": "057",
+      "wikidata": "Q697"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:NU",
+    "kind": "country",
+    "name": {
+      "en": "Niue",
+      "zh": "纽埃 **"
+    },
+    "aliases": [
+      "Niue **"
+    ],
+    "country": "NU",
+    "region": "oceania",
+    "lon": -169.92,
+    "lat": -19.05,
+    "codes": {
+      "iso3166_alpha2": "NU",
+      "iso3166_alpha3": "NIU",
+      "iso3166_numeric": "570",
+      "m49_subregion": "061",
+      "wikidata": "Q34020"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:NZ",
+    "kind": "country",
+    "name": {
+      "en": "New Zealand",
+      "zh": "新西兰"
+    },
+    "aliases": [],
+    "country": "NZ",
+    "region": "oceania",
+    "lon": 170.46,
+    "lat": -44.02,
+    "codes": {
+      "iso3166_alpha2": "NZ",
+      "iso3166_alpha3": "NZL",
+      "iso3166_numeric": "554",
+      "m49_subregion": "053",
+      "wikidata": "Q664"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:OM",
+    "kind": "country",
+    "name": {
+      "en": "Oman",
+      "zh": "阿曼"
+    },
+    "aliases": [],
+    "country": "OM",
+    "region": "middle-east",
+    "lon": 55.98,
+    "lat": 21.47,
+    "codes": {
+      "iso3166_alpha2": "OM",
+      "iso3166_alpha3": "OMN",
+      "iso3166_numeric": "512",
+      "m49_subregion": "145",
+      "wikidata": "Q842"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:PA",
+    "kind": "country",
+    "name": {
+      "en": "Panama",
+      "zh": "巴拿马"
+    },
+    "aliases": [],
+    "country": "PA",
+    "region": "north-america",
+    "lon": -79.95,
+    "lat": 8.5,
+    "codes": {
+      "iso3166_alpha2": "PA",
+      "iso3166_alpha3": "PAN",
+      "iso3166_numeric": "591",
+      "m49_subregion": "419",
+      "wikidata": "Q804"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:PE",
+    "kind": "country",
+    "name": {
+      "en": "Peru",
+      "zh": "秘鲁"
+    },
+    "aliases": [],
+    "country": "PE",
+    "region": "south-america",
+    "lon": -75.02,
+    "lat": -9.19,
+    "codes": {
+      "iso3166_alpha2": "PE",
+      "iso3166_alpha3": "PER",
+      "iso3166_numeric": "604",
+      "m49_subregion": "419",
+      "wikidata": "Q419"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:PF",
+    "kind": "country",
+    "name": {
+      "en": "French Polynesia",
+      "zh": "法属波利尼西亚"
+    },
+    "aliases": [],
+    "country": "PF",
+    "region": "oceania",
+    "lon": -149.57,
+    "lat": -17.53,
+    "codes": {
+      "iso3166_alpha2": "PF",
+      "iso3166_alpha3": "PYF",
+      "iso3166_numeric": "258",
+      "m49_subregion": "061",
+      "wikidata": "Q30971"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:PG",
+    "kind": "country",
+    "name": {
+      "en": "Papua New Guinea",
+      "zh": "巴布亚新几内亚"
+    },
+    "aliases": [],
+    "country": "PG",
+    "region": "oceania",
+    "lon": 144.15,
+    "lat": -6.56,
+    "codes": {
+      "iso3166_alpha2": "PG",
+      "iso3166_alpha3": "PNG",
+      "iso3166_numeric": "598",
+      "m49_subregion": "054",
+      "wikidata": "Q691"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:PH",
+    "kind": "country",
+    "name": {
+      "en": "Philippines",
+      "zh": "菲律宾"
+    },
+    "aliases": [
+      "Philippines (the)"
+    ],
+    "country": "PH",
+    "region": "southeast-asia",
+    "lon": 121.77,
+    "lat": 12.88,
+    "codes": {
+      "iso3166_alpha2": "PH",
+      "iso3166_alpha3": "PHL",
+      "iso3166_numeric": "608",
+      "m49_subregion": "035",
+      "wikidata": "Q928"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:PK",
+    "kind": "country",
+    "name": {
+      "en": "Pakistan",
+      "zh": "巴基斯坦"
+    },
+    "aliases": [],
+    "country": "PK",
+    "region": "central-south-asia",
+    "lon": 69.28,
+    "lat": 29.94,
+    "codes": {
+      "iso3166_alpha2": "PK",
+      "iso3166_alpha3": "PAK",
+      "iso3166_numeric": "586",
+      "m49_subregion": "034",
+      "wikidata": "Q843"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:PL",
+    "kind": "country",
+    "name": {
+      "en": "Poland",
+      "zh": "波兰"
+    },
+    "aliases": [],
+    "country": "PL",
+    "region": "europe",
+    "lon": 19.15,
+    "lat": 51.92,
+    "codes": {
+      "iso3166_alpha2": "PL",
+      "iso3166_alpha3": "POL",
+      "iso3166_numeric": "616",
+      "m49_subregion": "151",
+      "wikidata": "Q36"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:PM",
+    "kind": "country",
+    "name": {
+      "en": "St. Pierre & Miquelon",
+      "zh": "圣皮埃尔和密克隆群岛"
+    },
+    "aliases": [],
+    "country": "PM",
+    "region": "north-america",
+    "lon": -56.17,
+    "lat": 46.77,
+    "codes": {
+      "iso3166_alpha2": "PM",
+      "iso3166_alpha3": "SPM",
+      "iso3166_numeric": "666",
+      "m49_subregion": "021",
+      "wikidata": "Q34617"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:PN",
+    "kind": "country",
+    "name": {
+      "en": "Pitcairn",
+      "zh": "皮特凯恩群岛"
+    },
+    "aliases": [],
+    "country": "PN",
+    "region": "oceania",
+    "codes": {
+      "iso3166_alpha2": "PN",
+      "iso3166_alpha3": "PCN",
+      "iso3166_numeric": "612",
+      "m49_subregion": "061",
+      "wikidata": "Q35672"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:PR",
+    "kind": "country",
+    "name": {
+      "en": "Puerto Rico",
+      "zh": "波多黎各"
+    },
+    "aliases": [],
+    "country": "PR",
+    "region": "north-america",
+    "lon": -66.55,
+    "lat": 18.19,
+    "codes": {
+      "iso3166_alpha2": "PR",
+      "iso3166_alpha3": "PRI",
+      "iso3166_numeric": "630",
+      "m49_subregion": "419",
+      "wikidata": "Q1183"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:PS",
+    "kind": "country",
+    "name": {
+      "en": "Palestine",
+      "zh": "巴勒斯坦"
+    },
+    "aliases": [
+      "State of Palestine (the) *"
+    ],
+    "country": "PS",
+    "region": "middle-east",
+    "lon": 35.22,
+    "lat": 31.87,
+    "codes": {
+      "iso3166_alpha2": "PS",
+      "iso3166_alpha3": "PSE",
+      "iso3166_numeric": "275",
+      "m49_subregion": "145",
+      "wikidata": "Q219060"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:PT",
+    "kind": "country",
+    "name": {
+      "en": "Portugal",
+      "zh": "葡萄牙"
+    },
+    "aliases": [],
+    "country": "PT",
+    "region": "europe",
+    "lon": -7.98,
+    "lat": 39.73,
+    "codes": {
+      "iso3166_alpha2": "PT",
+      "iso3166_alpha3": "PRT",
+      "iso3166_numeric": "620",
+      "m49_subregion": "039",
+      "wikidata": "Q45"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:PW",
+    "kind": "country",
+    "name": {
+      "en": "Palau",
+      "zh": "帕劳"
+    },
+    "aliases": [],
+    "country": "PW",
+    "region": "oceania",
+    "lon": 134.63,
+    "lat": 7.48,
+    "codes": {
+      "iso3166_alpha2": "PW",
+      "iso3166_alpha3": "PLW",
+      "iso3166_numeric": "585",
+      "m49_subregion": "057",
+      "wikidata": "Q695"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:PY",
+    "kind": "country",
+    "name": {
+      "en": "Paraguay",
+      "zh": "巴拉圭"
+    },
+    "aliases": [],
+    "country": "PY",
+    "region": "south-america",
+    "lon": -58.45,
+    "lat": -23.19,
+    "codes": {
+      "iso3166_alpha2": "PY",
+      "iso3166_alpha3": "PRY",
+      "iso3166_numeric": "600",
+      "m49_subregion": "419",
+      "wikidata": "Q733"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:QA",
+    "kind": "country",
+    "name": {
+      "en": "Qatar",
+      "zh": "卡塔尔"
+    },
+    "aliases": [],
+    "country": "QA",
+    "region": "middle-east",
+    "lon": 51.18,
+    "lat": 25.35,
+    "codes": {
+      "iso3166_alpha2": "QA",
+      "iso3166_alpha3": "QAT",
+      "iso3166_numeric": "634",
+      "m49_subregion": "145",
+      "wikidata": "Q846"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:RE",
+    "kind": "country",
+    "name": {
+      "en": "Réunion",
+      "zh": "留尼汪"
+    },
+    "aliases": [],
+    "country": "RE",
+    "region": "africa",
+    "lon": 55.52,
+    "lat": -20.9,
+    "codes": {
+      "iso3166_alpha2": "RE",
+      "iso3166_alpha3": "REU",
+      "iso3166_numeric": "638",
+      "m49_subregion": "202",
+      "wikidata": "Q17070"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:RO",
+    "kind": "country",
+    "name": {
+      "en": "Romania",
+      "zh": "罗马尼亚"
+    },
+    "aliases": [],
+    "country": "RO",
+    "region": "europe",
+    "lon": 24.96,
+    "lat": 45.86,
+    "codes": {
+      "iso3166_alpha2": "RO",
+      "iso3166_alpha3": "ROU",
+      "iso3166_numeric": "642",
+      "m49_subregion": "151",
+      "wikidata": "Q218"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:RS",
+    "kind": "country",
+    "name": {
+      "en": "Serbia",
+      "zh": "塞尔维亚"
+    },
+    "aliases": [],
+    "country": "RS",
+    "region": "europe",
+    "lon": 21.01,
+    "lat": 44.02,
+    "codes": {
+      "iso3166_alpha2": "RS",
+      "iso3166_alpha3": "SRB",
+      "iso3166_numeric": "688",
+      "m49_subregion": "039",
+      "wikidata": "Q403"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:RU",
+    "kind": "country",
+    "name": {
+      "en": "Russia",
+      "zh": "俄罗斯"
+    },
+    "aliases": [
+      "Russian Federation (the)"
+    ],
+    "country": "RU",
+    "region": "europe",
+    "lon": 44,
+    "lat": 56.5,
+    "codes": {
+      "iso3166_alpha2": "RU",
+      "iso3166_alpha3": "RUS",
+      "iso3166_numeric": "643",
+      "m49_subregion": "151",
+      "wikidata": "Q159"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:RW",
+    "kind": "country",
+    "name": {
+      "en": "Rwanda",
+      "zh": "卢旺达"
+    },
+    "aliases": [],
+    "country": "RW",
+    "region": "africa",
+    "lon": 29.9,
+    "lat": -2,
+    "codes": {
+      "iso3166_alpha2": "RW",
+      "iso3166_alpha3": "RWA",
+      "iso3166_numeric": "646",
+      "m49_subregion": "202",
+      "wikidata": "Q1037"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:SA",
+    "kind": "country",
+    "name": {
+      "en": "Saudi Arabia",
+      "zh": "沙特阿拉伯"
+    },
+    "aliases": [
+      "Saudi"
+    ],
+    "country": "SA",
+    "region": "middle-east",
+    "lon": 45.08,
+    "lat": 23.89,
+    "codes": {
+      "iso3166_alpha2": "SA",
+      "iso3166_alpha3": "SAU",
+      "iso3166_numeric": "682",
+      "m49_subregion": "145",
+      "wikidata": "Q851"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:SB",
+    "kind": "country",
+    "name": {
+      "en": "Solomon Islands",
+      "zh": "所罗门群岛"
+    },
+    "aliases": [],
+    "country": "SB",
+    "region": "oceania",
+    "codes": {
+      "iso3166_alpha2": "SB",
+      "iso3166_alpha3": "SLB",
+      "iso3166_numeric": "090",
+      "m49_subregion": "054",
+      "wikidata": "Q685"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:SC",
+    "kind": "country",
+    "name": {
+      "en": "Seychelles",
+      "zh": "塞舌尔"
+    },
+    "aliases": [],
+    "country": "SC",
+    "region": "africa",
+    "lon": 55.45,
+    "lat": -4.62,
+    "codes": {
+      "iso3166_alpha2": "SC",
+      "iso3166_alpha3": "SYC",
+      "iso3166_numeric": "690",
+      "m49_subregion": "202",
+      "wikidata": "Q1042"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:SD",
+    "kind": "country",
+    "name": {
+      "en": "Sudan",
+      "zh": "苏丹"
+    },
+    "aliases": [
+      "Sudan (the)"
+    ],
+    "country": "SD",
+    "region": "africa",
+    "lon": 29.94,
+    "lat": 15.97,
+    "codes": {
+      "iso3166_alpha2": "SD",
+      "iso3166_alpha3": "SDN",
+      "iso3166_numeric": "729",
+      "m49_subregion": "015",
+      "wikidata": "Q1049"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:SE",
+    "kind": "country",
+    "name": {
+      "en": "Sweden",
+      "zh": "瑞典"
+    },
+    "aliases": [],
+    "country": "SE",
+    "region": "europe",
+    "lon": 16.72,
+    "lat": 62.84,
+    "codes": {
+      "iso3166_alpha2": "SE",
+      "iso3166_alpha3": "SWE",
+      "iso3166_numeric": "752",
+      "m49_subregion": "154",
+      "wikidata": "Q34"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:SG",
+    "kind": "country",
+    "name": {
+      "en": "Singapore",
+      "zh": "新加坡"
+    },
+    "aliases": [],
+    "country": "SG",
+    "region": "southeast-asia",
+    "lon": 103.82,
+    "lat": 1.35,
+    "codes": {
+      "iso3166_alpha2": "SG",
+      "iso3166_alpha3": "SGP",
+      "iso3166_numeric": "702",
+      "m49_subregion": "035",
+      "wikidata": "Q334"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:SH",
+    "kind": "country",
+    "name": {
+      "en": "St. Helena",
+      "zh": "圣赫勒拿"
+    },
+    "aliases": [],
+    "country": "SH",
+    "region": "africa",
+    "codes": {
+      "iso3166_alpha2": "SH",
+      "iso3166_alpha3": "SHN",
+      "iso3166_numeric": "654",
+      "m49_subregion": "202",
+      "wikidata": "Q192184"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:SI",
+    "kind": "country",
+    "name": {
+      "en": "Slovenia",
+      "zh": "斯洛文尼亚"
+    },
+    "aliases": [],
+    "country": "SI",
+    "region": "europe",
+    "lon": 15,
+    "lat": 46.15,
+    "codes": {
+      "iso3166_alpha2": "SI",
+      "iso3166_alpha3": "SVN",
+      "iso3166_numeric": "705",
+      "m49_subregion": "039",
+      "wikidata": "Q215"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:SJ",
+    "kind": "country",
+    "name": {
+      "en": "Svalbard & Jan Mayen",
+      "zh": "斯瓦尔巴和扬马延"
+    },
+    "aliases": [],
+    "country": "SJ",
+    "region": "europe",
+    "lon": 15.63,
+    "lat": 78.22,
+    "codes": {
+      "iso3166_alpha2": "SJ",
+      "iso3166_alpha3": "SJM",
+      "iso3166_numeric": "744",
+      "m49_subregion": "154",
+      "wikidata": "Q842829"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:SK",
+    "kind": "country",
+    "name": {
+      "en": "Slovakia",
+      "zh": "斯洛伐克"
+    },
+    "aliases": [],
+    "country": "SK",
+    "region": "europe",
+    "lon": 19.7,
+    "lat": 48.67,
+    "codes": {
+      "iso3166_alpha2": "SK",
+      "iso3166_alpha3": "SVK",
+      "iso3166_numeric": "703",
+      "m49_subregion": "151",
+      "wikidata": "Q214"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:SL",
+    "kind": "country",
+    "name": {
+      "en": "Sierra Leone",
+      "zh": "塞拉利昂"
+    },
+    "aliases": [],
+    "country": "SL",
+    "region": "africa",
+    "lon": -11.79,
+    "lat": 8.54,
+    "codes": {
+      "iso3166_alpha2": "SL",
+      "iso3166_alpha3": "SLE",
+      "iso3166_numeric": "694",
+      "m49_subregion": "202",
+      "wikidata": "Q1044"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:SM",
+    "kind": "country",
+    "name": {
+      "en": "San Marino",
+      "zh": "圣马力诺"
+    },
+    "aliases": [],
+    "country": "SM",
+    "region": "europe",
+    "codes": {
+      "iso3166_alpha2": "SM",
+      "iso3166_alpha3": "SMR",
+      "iso3166_numeric": "674",
+      "m49_subregion": "039",
+      "wikidata": "Q238"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:SN",
+    "kind": "country",
+    "name": {
+      "en": "Senegal",
+      "zh": "塞内加尔"
+    },
+    "aliases": [],
+    "country": "SN",
+    "region": "africa",
+    "lon": -14.53,
+    "lat": 14.3,
+    "codes": {
+      "iso3166_alpha2": "SN",
+      "iso3166_alpha3": "SEN",
+      "iso3166_numeric": "686",
+      "m49_subregion": "202",
+      "wikidata": "Q1041"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:SO",
+    "kind": "country",
+    "name": {
+      "en": "Somalia",
+      "zh": "索马里"
+    },
+    "aliases": [
+      "Somaliland"
+    ],
+    "country": "SO",
+    "region": "africa",
+    "lon": 46.2,
+    "lat": 5.15,
+    "codes": {
+      "iso3166_alpha2": "SO",
+      "iso3166_alpha3": "SOM",
+      "iso3166_numeric": "706",
+      "m49_subregion": "202",
+      "wikidata": "Q1045"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:SR",
+    "kind": "country",
+    "name": {
+      "en": "Suriname",
+      "zh": "苏里南"
+    },
+    "aliases": [],
+    "country": "SR",
+    "region": "south-america",
+    "lon": -55.93,
+    "lat": 4.17,
+    "codes": {
+      "iso3166_alpha2": "SR",
+      "iso3166_alpha3": "SUR",
+      "iso3166_numeric": "740",
+      "m49_subregion": "419",
+      "wikidata": "Q730"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:SS",
+    "kind": "country",
+    "name": {
+      "en": "South Sudan",
+      "zh": "南苏丹"
+    },
+    "aliases": [],
+    "country": "SS",
+    "region": "africa",
+    "lon": 30.3,
+    "lat": 7.24,
+    "codes": {
+      "iso3166_alpha2": "SS",
+      "iso3166_alpha3": "SSD",
+      "iso3166_numeric": "728",
+      "m49_subregion": "202",
+      "wikidata": "Q958"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:ST",
+    "kind": "country",
+    "name": {
+      "en": "São Tomé & Príncipe",
+      "zh": "圣多美和普林西比"
+    },
+    "aliases": [
+      "Sao Tome and Principe"
+    ],
+    "country": "ST",
+    "region": "africa",
+    "codes": {
+      "iso3166_alpha2": "ST",
+      "iso3166_alpha3": "STP",
+      "iso3166_numeric": "678",
+      "m49_subregion": "202",
+      "wikidata": "Q1039"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:SV",
+    "kind": "country",
+    "name": {
+      "en": "El Salvador",
+      "zh": "萨尔瓦多"
+    },
+    "aliases": [],
+    "country": "SV",
+    "region": "north-america",
+    "lon": -89.04,
+    "lat": 13.74,
+    "codes": {
+      "iso3166_alpha2": "SV",
+      "iso3166_alpha3": "SLV",
+      "iso3166_numeric": "222",
+      "m49_subregion": "419",
+      "wikidata": "Q792"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:SX",
+    "kind": "country",
+    "name": {
+      "en": "Sint Maarten",
+      "zh": "荷属圣马丁"
+    },
+    "aliases": [],
+    "country": "SX",
+    "region": "north-america",
+    "lon": -63.03,
+    "lat": 18.02,
+    "codes": {
+      "iso3166_alpha2": "SX",
+      "iso3166_alpha3": "SXM",
+      "iso3166_numeric": "534",
+      "m49_subregion": "419",
+      "wikidata": "Q26273"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:SY",
+    "kind": "country",
+    "name": {
+      "en": "Syria",
+      "zh": "叙利亚"
+    },
+    "aliases": [
+      "Syrian Arab Republic (the)"
+    ],
+    "country": "SY",
+    "region": "middle-east",
+    "lon": 38.5,
+    "lat": 35.01,
+    "codes": {
+      "iso3166_alpha2": "SY",
+      "iso3166_alpha3": "SYR",
+      "iso3166_numeric": "760",
+      "m49_subregion": "145",
+      "wikidata": "Q858"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:SZ",
+    "kind": "country",
+    "name": {
+      "en": "Eswatini",
+      "zh": "斯威士兰"
+    },
+    "aliases": [],
+    "country": "SZ",
+    "region": "southern-africa",
+    "lon": 31.5,
+    "lat": -26.61,
+    "codes": {
+      "iso3166_alpha2": "SZ",
+      "iso3166_alpha3": "SWZ",
+      "iso3166_numeric": "748",
+      "m49_subregion": "202",
+      "wikidata": "Q1050"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:TC",
+    "kind": "country",
+    "name": {
+      "en": "Turks & Caicos Islands",
+      "zh": "特克斯和凯科斯群岛"
+    },
+    "aliases": [],
+    "country": "TC",
+    "region": "north-america",
+    "codes": {
+      "iso3166_alpha2": "TC",
+      "iso3166_alpha3": "TCA",
+      "iso3166_numeric": "796",
+      "m49_subregion": "419",
+      "wikidata": "Q18221"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:TD",
+    "kind": "country",
+    "name": {
+      "en": "Chad",
+      "zh": "乍得"
+    },
+    "aliases": [],
+    "country": "TD",
+    "region": "africa",
+    "lon": 18.64,
+    "lat": 15.32,
+    "codes": {
+      "iso3166_alpha2": "TD",
+      "iso3166_alpha3": "TCD",
+      "iso3166_numeric": "148",
+      "m49_subregion": "202",
+      "wikidata": "Q657"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:TF",
+    "kind": "country",
+    "name": {
+      "en": "French Southern Territories",
+      "zh": "法属南部领地"
+    },
+    "aliases": [],
+    "country": "TF",
+    "region": "africa",
+    "lon": 70.22,
+    "lat": -49.33,
+    "codes": {
+      "iso3166_alpha2": "TF",
+      "iso3166_alpha3": "ATF",
+      "iso3166_numeric": "260",
+      "m49_subregion": "202",
+      "wikidata": "Q129003"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:TG",
+    "kind": "country",
+    "name": {
+      "en": "Togo",
+      "zh": "多哥"
+    },
+    "aliases": [],
+    "country": "TG",
+    "region": "africa",
+    "lon": 0.94,
+    "lat": 8.61,
+    "codes": {
+      "iso3166_alpha2": "TG",
+      "iso3166_alpha3": "TGO",
+      "iso3166_numeric": "768",
+      "m49_subregion": "202",
+      "wikidata": "Q945"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:TH",
+    "kind": "country",
+    "name": {
+      "en": "Thailand",
+      "zh": "泰国"
+    },
+    "aliases": [],
+    "country": "TH",
+    "region": "southeast-asia",
+    "lon": 100.99,
+    "lat": 15.87,
+    "codes": {
+      "iso3166_alpha2": "TH",
+      "iso3166_alpha3": "THA",
+      "iso3166_numeric": "764",
+      "m49_subregion": "035",
+      "wikidata": "Q869"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:TJ",
+    "kind": "country",
+    "name": {
+      "en": "Tajikistan",
+      "zh": "塔吉克斯坦"
+    },
+    "aliases": [],
+    "country": "TJ",
+    "region": "central-south-asia",
+    "lon": 71.14,
+    "lat": 38.58,
+    "codes": {
+      "iso3166_alpha2": "TJ",
+      "iso3166_alpha3": "TJK",
+      "iso3166_numeric": "762",
+      "m49_subregion": "143",
+      "wikidata": "Q863"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:TK",
+    "kind": "country",
+    "name": {
+      "en": "Tokelau",
+      "zh": "托克劳"
+    },
+    "aliases": [],
+    "country": "TK",
+    "region": "oceania",
+    "codes": {
+      "iso3166_alpha2": "TK",
+      "iso3166_alpha3": "TKL",
+      "iso3166_numeric": "772",
+      "m49_subregion": "061",
+      "wikidata": "Q36823"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:TL",
+    "kind": "country",
+    "name": {
+      "en": "Timor-Leste",
+      "zh": "东帝汶"
+    },
+    "aliases": [],
+    "country": "TL",
+    "region": "southeast-asia",
+    "lon": 125.87,
+    "lat": -8.83,
+    "codes": {
+      "iso3166_alpha2": "TL",
+      "iso3166_alpha3": "TLS",
+      "iso3166_numeric": "626",
+      "m49_subregion": "035",
+      "wikidata": "Q574"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:TM",
+    "kind": "country",
+    "name": {
+      "en": "Turkmenistan",
+      "zh": "土库曼斯坦"
+    },
+    "aliases": [],
+    "country": "TM",
+    "region": "central-south-asia",
+    "lon": 59.39,
+    "lat": 39.12,
+    "codes": {
+      "iso3166_alpha2": "TM",
+      "iso3166_alpha3": "TKM",
+      "iso3166_numeric": "795",
+      "m49_subregion": "143",
+      "wikidata": "Q874"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:TN",
+    "kind": "country",
+    "name": {
+      "en": "Tunisia",
+      "zh": "突尼斯"
+    },
+    "aliases": [],
+    "country": "TN",
+    "region": "africa",
+    "lon": 9.54,
+    "lat": 34.11,
+    "codes": {
+      "iso3166_alpha2": "TN",
+      "iso3166_alpha3": "TUN",
+      "iso3166_numeric": "788",
+      "m49_subregion": "015",
+      "wikidata": "Q948"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:TO",
+    "kind": "country",
+    "name": {
+      "en": "Tonga",
+      "zh": "汤加"
+    },
+    "aliases": [],
+    "country": "TO",
+    "region": "oceania",
+    "lon": -175.2,
+    "lat": -21.13,
+    "codes": {
+      "iso3166_alpha2": "TO",
+      "iso3166_alpha3": "TON",
+      "iso3166_numeric": "776",
+      "m49_subregion": "061",
+      "wikidata": "Q678"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:TR",
+    "kind": "country",
+    "name": {
+      "en": "Türkiye",
+      "zh": "土耳其"
+    },
+    "aliases": [
+      "Turkey"
+    ],
+    "country": "TR",
+    "region": "middle-east",
+    "lon": 35.24,
+    "lat": 38.96,
+    "codes": {
+      "iso3166_alpha2": "TR",
+      "iso3166_alpha3": "TUR",
+      "iso3166_numeric": "792",
+      "m49_subregion": "145",
+      "wikidata": "Q43"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:TT",
+    "kind": "country",
+    "name": {
+      "en": "Trinidad & Tobago",
+      "zh": "特立尼达和多巴哥"
+    },
+    "aliases": [
+      "Trinidad and Tobago"
+    ],
+    "country": "TT",
+    "region": "north-america",
+    "codes": {
+      "iso3166_alpha2": "TT",
+      "iso3166_alpha3": "TTO",
+      "iso3166_numeric": "780",
+      "m49_subregion": "419",
+      "wikidata": "Q754"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:TV",
+    "kind": "country",
+    "name": {
+      "en": "Tuvalu",
+      "zh": "图瓦卢"
+    },
+    "aliases": [],
+    "country": "TV",
+    "region": "oceania",
+    "codes": {
+      "iso3166_alpha2": "TV",
+      "iso3166_alpha3": "TUV",
+      "iso3166_numeric": "798",
+      "m49_subregion": "061",
+      "wikidata": "Q672"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:TW",
+    "kind": "country",
+    "name": {
+      "en": "Taiwan",
+      "zh": "中国台湾"
+    },
+    "aliases": [],
+    "country": "TW",
+    "region": "east-asia",
+    "lon": 120.95,
+    "lat": 23.77,
+    "codes": {
+      "iso3166_alpha2": "TW",
+      "iso3166_alpha3": "TWN",
+      "iso3166_numeric": "158",
+      "m49_subregion": "030",
+      "wikidata": "Q865"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:TZ",
+    "kind": "country",
+    "name": {
+      "en": "Tanzania",
+      "zh": "坦桑尼亚"
+    },
+    "aliases": [
+      "United Republic of Tanzania (the)"
+    ],
+    "country": "TZ",
+    "region": "africa",
+    "lon": 34.81,
+    "lat": -6.29,
+    "codes": {
+      "iso3166_alpha2": "TZ",
+      "iso3166_alpha3": "TZA",
+      "iso3166_numeric": "834",
+      "m49_subregion": "202",
+      "wikidata": "Q924"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:UA",
+    "kind": "country",
+    "name": {
+      "en": "Ukraine",
+      "zh": "乌克兰"
+    },
+    "aliases": [],
+    "country": "UA",
+    "region": "europe",
+    "lon": 31.38,
+    "lat": 49.03,
+    "codes": {
+      "iso3166_alpha2": "UA",
+      "iso3166_alpha3": "UKR",
+      "iso3166_numeric": "804",
+      "m49_subregion": "151",
+      "wikidata": "Q212"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:UG",
+    "kind": "country",
+    "name": {
+      "en": "Uganda",
+      "zh": "乌干达"
+    },
+    "aliases": [],
+    "country": "UG",
+    "region": "africa",
+    "lon": 32.36,
+    "lat": 1.29,
+    "codes": {
+      "iso3166_alpha2": "UG",
+      "iso3166_alpha3": "UGA",
+      "iso3166_numeric": "800",
+      "m49_subregion": "202",
+      "wikidata": "Q1036"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:UM",
+    "kind": "country",
+    "name": {
+      "en": "U.S. Outlying Islands",
+      "zh": "美国本土外小岛屿"
+    },
+    "aliases": [],
+    "country": "UM",
+    "region": "oceania",
+    "codes": {
+      "iso3166_alpha2": "UM",
+      "iso3166_alpha3": "UMI",
+      "iso3166_numeric": "581",
+      "m49_subregion": "057",
+      "wikidata": "Q16645"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:US",
+    "kind": "country",
+    "name": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "aliases": [
+      "United States of America (the)"
+    ],
+    "country": "US",
+    "region": "north-america",
+    "lon": -99.12,
+    "lat": 39.51,
+    "codes": {
+      "iso3166_alpha2": "US",
+      "iso3166_alpha3": "USA",
+      "iso3166_numeric": "840",
+      "m49_subregion": "021",
+      "wikidata": "Q30"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:UY",
+    "kind": "country",
+    "name": {
+      "en": "Uruguay",
+      "zh": "乌拉圭"
+    },
+    "aliases": [],
+    "country": "UY",
+    "region": "south-america",
+    "lon": -56.02,
+    "lat": -32.8,
+    "codes": {
+      "iso3166_alpha2": "UY",
+      "iso3166_alpha3": "URY",
+      "iso3166_numeric": "858",
+      "m49_subregion": "419",
+      "wikidata": "Q77"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:UZ",
+    "kind": "country",
+    "name": {
+      "en": "Uzbekistan",
+      "zh": "乌兹别克斯坦"
+    },
+    "aliases": [],
+    "country": "UZ",
+    "region": "central-south-asia",
+    "lon": 63.14,
+    "lat": 41.74,
+    "codes": {
+      "iso3166_alpha2": "UZ",
+      "iso3166_alpha3": "UZB",
+      "iso3166_numeric": "860",
+      "m49_subregion": "143",
+      "wikidata": "Q265"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:VA",
+    "kind": "country",
+    "name": {
+      "en": "Vatican City",
+      "zh": "罗马教廷 *"
+    },
+    "aliases": [
+      "Holy See (the) *"
+    ],
+    "country": "VA",
+    "region": "europe",
+    "lon": 12.45,
+    "lat": 41.9,
+    "codes": {
+      "iso3166_alpha2": "VA",
+      "iso3166_alpha3": "VAT",
+      "iso3166_numeric": "336",
+      "m49_subregion": "039",
+      "wikidata": "Q237"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:VC",
+    "kind": "country",
+    "name": {
+      "en": "St. Vincent & Grenadines",
+      "zh": "圣文森特和格林纳丁斯"
+    },
+    "aliases": [
+      "Saint Vincent and the Grenadines"
+    ],
+    "country": "VC",
+    "region": "north-america",
+    "lon": -61.22,
+    "lat": 13.13,
+    "codes": {
+      "iso3166_alpha2": "VC",
+      "iso3166_alpha3": "VCT",
+      "iso3166_numeric": "670",
+      "m49_subregion": "419",
+      "wikidata": "Q757"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:VE",
+    "kind": "country",
+    "name": {
+      "en": "Venezuela",
+      "zh": "委内瑞拉"
+    },
+    "aliases": [
+      "Venezuela (Bolivarian Republic of)"
+    ],
+    "country": "VE",
+    "region": "south-america",
+    "lon": -66.18,
+    "lat": 7.13,
+    "codes": {
+      "iso3166_alpha2": "VE",
+      "iso3166_alpha3": "VEN",
+      "iso3166_numeric": "862",
+      "m49_subregion": "419",
+      "wikidata": "Q717"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:VG",
+    "kind": "country",
+    "name": {
+      "en": "British Virgin Islands",
+      "zh": "英属维尔京群岛"
+    },
+    "aliases": [],
+    "country": "VG",
+    "region": "north-america",
+    "codes": {
+      "iso3166_alpha2": "VG",
+      "iso3166_alpha3": "VGB",
+      "iso3166_numeric": "092",
+      "m49_subregion": "419",
+      "wikidata": "Q25305"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:VI",
+    "kind": "country",
+    "name": {
+      "en": "U.S. Virgin Islands",
+      "zh": "美属维尔京群岛"
+    },
+    "aliases": [],
+    "country": "VI",
+    "region": "north-america",
+    "codes": {
+      "iso3166_alpha2": "VI",
+      "iso3166_alpha3": "VIR",
+      "iso3166_numeric": "850",
+      "m49_subregion": "419",
+      "wikidata": "Q11703"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:VN",
+    "kind": "country",
+    "name": {
+      "en": "Vietnam",
+      "zh": "越南"
+    },
+    "aliases": [
+      "Viet Nam"
+    ],
+    "country": "VN",
+    "region": "southeast-asia",
+    "lon": 106.35,
+    "lat": 16.61,
+    "codes": {
+      "iso3166_alpha2": "VN",
+      "iso3166_alpha3": "VNM",
+      "iso3166_numeric": "704",
+      "m49_subregion": "035",
+      "wikidata": "Q881"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:VU",
+    "kind": "country",
+    "name": {
+      "en": "Vanuatu",
+      "zh": "瓦努阿图"
+    },
+    "aliases": [],
+    "country": "VU",
+    "region": "oceania",
+    "codes": {
+      "iso3166_alpha2": "VU",
+      "iso3166_alpha3": "VUT",
+      "iso3166_numeric": "548",
+      "m49_subregion": "054",
+      "wikidata": "Q686"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:WF",
+    "kind": "country",
+    "name": {
+      "en": "Wallis & Futuna",
+      "zh": "瓦利斯和富图纳"
+    },
+    "aliases": [],
+    "country": "WF",
+    "region": "oceania",
+    "codes": {
+      "iso3166_alpha2": "WF",
+      "iso3166_alpha3": "WLF",
+      "iso3166_numeric": "876",
+      "m49_subregion": "061",
+      "wikidata": "Q35555"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:WS",
+    "kind": "country",
+    "name": {
+      "en": "Samoa",
+      "zh": "萨摩亚"
+    },
+    "aliases": [],
+    "country": "WS",
+    "region": "oceania",
+    "codes": {
+      "iso3166_alpha2": "WS",
+      "iso3166_alpha3": "WSM",
+      "iso3166_numeric": "882",
+      "m49_subregion": "061",
+      "wikidata": "Q683"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:YE",
+    "kind": "country",
+    "name": {
+      "en": "Yemen",
+      "zh": "也门"
+    },
+    "aliases": [],
+    "country": "YE",
+    "region": "middle-east",
+    "lon": 47.54,
+    "lat": 15.93,
+    "codes": {
+      "iso3166_alpha2": "YE",
+      "iso3166_alpha3": "YEM",
+      "iso3166_numeric": "887",
+      "m49_subregion": "145",
+      "wikidata": "Q805"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:YT",
+    "kind": "country",
+    "name": {
+      "en": "Mayotte",
+      "zh": "马约特"
+    },
+    "aliases": [],
+    "country": "YT",
+    "region": "africa",
+    "lon": 45.23,
+    "lat": -12.78,
+    "codes": {
+      "iso3166_alpha2": "YT",
+      "iso3166_alpha3": "MYT",
+      "iso3166_numeric": "175",
+      "m49_subregion": "202",
+      "wikidata": "Q17063"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:ZA",
+    "kind": "country",
+    "name": {
+      "en": "South Africa",
+      "zh": "南非"
+    },
+    "aliases": [],
+    "country": "ZA",
+    "region": "southern-africa",
+    "lon": 22.94,
+    "lat": -30.56,
+    "codes": {
+      "iso3166_alpha2": "ZA",
+      "iso3166_alpha3": "ZAF",
+      "iso3166_numeric": "710",
+      "m49_subregion": "202",
+      "wikidata": "Q258"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:ZM",
+    "kind": "country",
+    "name": {
+      "en": "Zambia",
+      "zh": "赞比亚"
+    },
+    "aliases": [],
+    "country": "ZM",
+    "region": "africa",
+    "lon": 27.78,
+    "lat": -13.46,
+    "codes": {
+      "iso3166_alpha2": "ZM",
+      "iso3166_alpha3": "ZMB",
+      "iso3166_numeric": "894",
+      "m49_subregion": "202",
+      "wikidata": "Q953"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "country:ZW",
+    "kind": "country",
+    "name": {
+      "en": "Zimbabwe",
+      "zh": "津巴布韦"
+    },
+    "aliases": [],
+    "country": "ZW",
+    "region": "africa",
+    "lon": 29.86,
+    "lat": -19.01,
+    "codes": {
+      "iso3166_alpha2": "ZW",
+      "iso3166_alpha3": "ZWE",
+      "iso3166_numeric": "716",
+      "m49_subregion": "202",
+      "wikidata": "Q954"
+    },
+    "basis": "verified"
+  }
+]

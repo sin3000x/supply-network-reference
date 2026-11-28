@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/sin3000x/supply-network-reference/schema/site.schema.json",
+  "title": "SupplySiteList",
+  "description": "Origin and destination endpoints in the supply network.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "role", "anchor", "name", "granularity"],
+    "additionalProperties": false,
+    "properties": {
+      "id": { "type": "string", "pattern": "^(origin|destination):[A-Z0-9-]+$" },
+      "role": { "enum": ["origin", "destination"] },
+      "anchor": { "type": "string", "minLength": 3 },
+      "name": {
+        "type": "object",
+        "required": ["en", "zh"],
+        "additionalProperties": false,
+        "properties": {
+          "en": { "type": "string", "minLength": 1 },
+          "zh": { "type": "string", "minLength": 1 }
+        }
+      },
+      "granularity": { "enum": ["city", "facility", "warehouse", "country"] },
+      "note": { "type": "string" }
+    }
+  }
+}

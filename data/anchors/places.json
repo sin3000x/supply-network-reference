@@ -1,0 +1,207 @@
+[
+  {
+    "id": "area:gaza-strip",
+    "kind": "area",
+    "name": {
+      "en": "Gaza",
+      "zh": "加沙地带"
+    },
+    "aliases": [],
+    "countries": [
+      "PS"
+    ],
+    "region": "middle-east",
+    "lon": 34.47,
+    "lat": 31.5,
+    "basis": "reference"
+  },
+  {
+    "id": "area:golan-heights",
+    "kind": "area",
+    "name": {
+      "en": "Golan Heights",
+      "zh": "戈兰高地"
+    },
+    "aliases": [],
+    "countries": [
+      "SY",
+      "IL"
+    ],
+    "region": "middle-east",
+    "lon": 35.8,
+    "lat": 33,
+    "basis": "reference"
+  },
+  {
+    "id": "area:kashmir",
+    "kind": "area",
+    "name": {
+      "en": "Kashmir",
+      "zh": "克什米尔"
+    },
+    "aliases": [],
+    "countries": [
+      "IN",
+      "PK",
+      "CN"
+    ],
+    "region": "central-south-asia",
+    "lon": 74.7973,
+    "lat": 34.0837,
+    "basis": "reference"
+  },
+  {
+    "id": "area:sahel",
+    "kind": "area",
+    "name": {
+      "en": "Sahel",
+      "zh": "萨赫勒"
+    },
+    "aliases": [],
+    "countries": [
+      "ML",
+      "BF",
+      "NE",
+      "TD",
+      "MR"
+    ],
+    "region": "africa",
+    "lon": 0,
+    "lat": 15,
+    "basis": "reference"
+  },
+  {
+    "id": "area:ukraine-front-line",
+    "kind": "area",
+    "name": {
+      "en": "Ukraine Front",
+      "zh": "俄乌前线"
+    },
+    "aliases": [],
+    "countries": [
+      "UA",
+      "RU"
+    ],
+    "region": "europe",
+    "lon": 37.5,
+    "lat": 48.5,
+    "basis": "reference"
+  },
+  {
+    "id": "area:west-bank",
+    "kind": "area",
+    "name": {
+      "en": "West Bank",
+      "zh": "约旦河西岸"
+    },
+    "aliases": [],
+    "countries": [
+      "PS"
+    ],
+    "region": "middle-east",
+    "lon": 35.2,
+    "lat": 31.9,
+    "basis": "reference"
+  },
+  {
+    "id": "facility:diego-garcia",
+    "kind": "facility",
+    "name": {
+      "en": "Diego Garcia",
+      "zh": "迪戈加西亚基地"
+    },
+    "aliases": [],
+    "country": "IO",
+    "region": "africa",
+    "lon": 72.4229,
+    "lat": -7.3195,
+    "basis": "reference"
+  },
+  {
+    "id": "facility:iaea-headquarters",
+    "kind": "facility",
+    "name": {
+      "en": "IAEA",
+      "zh": "国际原子能机构总部"
+    },
+    "aliases": [],
+    "country": "AT",
+    "region": "europe",
+    "lon": 16.4156,
+    "lat": 48.2352,
+    "basis": "reference"
+  },
+  {
+    "id": "facility:incirlik-air-base",
+    "kind": "facility",
+    "name": {
+      "en": "Incirlik Air Base",
+      "zh": "因吉尔利克空军基地"
+    },
+    "aliases": [],
+    "country": "TR",
+    "region": "middle-east",
+    "lon": 35.4259,
+    "lat": 37.0021,
+    "basis": "reference"
+  },
+  {
+    "id": "facility:nato-headquarters",
+    "kind": "facility",
+    "name": {
+      "en": "NATO HQ",
+      "zh": "北约总部"
+    },
+    "aliases": [],
+    "country": "BE",
+    "region": "europe",
+    "lon": 4.4284,
+    "lat": 50.8796,
+    "basis": "reference"
+  },
+  {
+    "id": "facility:ramstein-air-base",
+    "kind": "facility",
+    "name": {
+      "en": "Ramstein Air Base",
+      "zh": "拉姆施泰因空军基地"
+    },
+    "aliases": [],
+    "country": "DE",
+    "region": "europe",
+    "lon": 7.6003,
+    "lat": 49.4369,
+    "basis": "reference"
+  },
+  {
+    "id": "facility:un-headquarters",
+    "kind": "facility",
+    "name": {
+      "en": "United Nations",
+      "zh": "联合国总部"
+    },
+    "aliases": [],
+    "country": "US",
+    "region": "north-america",
+    "lon": -73.968,
+    "lat": 40.7489,
+    "basis": "reference"
+  },
+  {
+    "id": "subdivision:JP-47",
+    "kind": "subdivision",
+    "name": {
+      "en": "Okinawa",
+      "zh": "冲绳县"
+    },
+    "aliases": [],
+    "country": "JP",
+    "region": "east-asia",
+    "lon": 127.8056,
+    "lat": 26.3344,
+    "codes": {
+      "iso3166_2": "JP-47"
+    },
+    "basis": "reference"
+  }
+]

@@ -1,0 +1,1657 @@
+[
+  {
+    "id": "city:AEAUH",
+    "kind": "city",
+    "name": {
+      "en": "Abu Dhabi",
+      "zh": "阿布扎比"
+    },
+    "aliases": [],
+    "country": "AE",
+    "region": "middle-east",
+    "lon": 54.3773,
+    "lat": 24.4539,
+    "codes": {
+      "unlocode": "AEAUH"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:AEDXB",
+    "kind": "city",
+    "name": {
+      "en": "Dubai",
+      "zh": "迪拜"
+    },
+    "aliases": [],
+    "country": "AE",
+    "region": "middle-east",
+    "lon": 55.27,
+    "lat": 25.2,
+    "codes": {
+      "unlocode": "AEDXB"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "city:AFKBL",
+    "kind": "city",
+    "name": {
+      "en": "Kabul",
+      "zh": "喀布尔"
+    },
+    "aliases": [],
+    "country": "AF",
+    "region": "central-south-asia",
+    "lon": 69.2075,
+    "lat": 34.5553,
+    "codes": {
+      "unlocode": "AFKBL"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:AMEVN",
+    "kind": "city",
+    "name": {
+      "en": "Yerevan",
+      "zh": "埃里温"
+    },
+    "aliases": [],
+    "country": "AM",
+    "region": "europe",
+    "lon": 44.4991,
+    "lat": 40.1792,
+    "codes": {
+      "unlocode": "AMEVN"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:ARBUE",
+    "kind": "city",
+    "name": {
+      "en": "Buenos Aires",
+      "zh": "布宜诺斯艾利斯"
+    },
+    "aliases": [],
+    "country": "AR",
+    "region": "south-america",
+    "lon": -58.3816,
+    "lat": -34.6037,
+    "codes": {
+      "unlocode": "ARBUE"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:AUCBR",
+    "kind": "city",
+    "name": {
+      "en": "Canberra",
+      "zh": "堪培拉"
+    },
+    "aliases": [],
+    "country": "AU",
+    "region": "oceania",
+    "lon": 149.13,
+    "lat": -35.2809,
+    "codes": {
+      "unlocode": "AUCBR"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:AZBAK",
+    "kind": "city",
+    "name": {
+      "en": "Baku",
+      "zh": "巴库"
+    },
+    "aliases": [],
+    "country": "AZ",
+    "region": "europe",
+    "lon": 49.8671,
+    "lat": 40.4093,
+    "codes": {
+      "unlocode": "AZBAK"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:BEBRU",
+    "kind": "city",
+    "name": {
+      "en": "Brussels",
+      "zh": "布鲁塞尔"
+    },
+    "aliases": [],
+    "country": "BE",
+    "region": "europe",
+    "lon": 4.3517,
+    "lat": 50.8503,
+    "codes": {
+      "unlocode": "BEBRU"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:BHAMH",
+    "kind": "city",
+    "name": {
+      "en": "Manama",
+      "zh": "麦纳麦"
+    },
+    "aliases": [],
+    "country": "BH",
+    "region": "middle-east",
+    "lon": 50.586,
+    "lat": 26.2285,
+    "codes": {
+      "unlocode": "BHAMH"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:BRBSB",
+    "kind": "city",
+    "name": {
+      "en": "Brasilia",
+      "zh": "巴西利亚"
+    },
+    "aliases": [],
+    "country": "BR",
+    "region": "south-america",
+    "lon": -47.8919,
+    "lat": -15.7975,
+    "codes": {
+      "unlocode": "BRBSB"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:BRSAO",
+    "kind": "city",
+    "name": {
+      "en": "Sao Paulo",
+      "zh": "圣保罗"
+    },
+    "aliases": [
+      "São Paulo"
+    ],
+    "country": "BR",
+    "region": "south-america",
+    "lon": -46.63,
+    "lat": -23.55,
+    "codes": {
+      "unlocode": "BRSAO"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "city:BYMSQ",
+    "kind": "city",
+    "name": {
+      "en": "Minsk",
+      "zh": "明斯克"
+    },
+    "aliases": [],
+    "country": "BY",
+    "region": "europe",
+    "lon": 27.559,
+    "lat": 53.9006,
+    "codes": {
+      "unlocode": "BYMSQ"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:CAOTT",
+    "kind": "city",
+    "name": {
+      "en": "Ottawa",
+      "zh": "渥太华"
+    },
+    "aliases": [],
+    "country": "CA",
+    "region": "north-america",
+    "lon": -75.6972,
+    "lat": 45.4215,
+    "codes": {
+      "unlocode": "CAOTT"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:CDFIH",
+    "kind": "city",
+    "name": {
+      "en": "Kinshasa",
+      "zh": "金沙萨"
+    },
+    "aliases": [],
+    "country": "CD",
+    "region": "africa",
+    "lon": 15.2663,
+    "lat": -4.4419,
+    "codes": {
+      "unlocode": "CDFIH"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:CLSCL",
+    "kind": "city",
+    "name": {
+      "en": "Santiago",
+      "zh": "圣地亚哥"
+    },
+    "aliases": [
+      "Santiago de Chile"
+    ],
+    "country": "CL",
+    "region": "south-america",
+    "lon": -70.67,
+    "lat": -33.45,
+    "codes": {
+      "unlocode": "CLSCL"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:CNBJS",
+    "kind": "city",
+    "name": {
+      "en": "Beijing",
+      "zh": "北京"
+    },
+    "aliases": [],
+    "country": "CN",
+    "region": "east-asia",
+    "lon": 116.4074,
+    "lat": 39.9042,
+    "codes": {
+      "unlocode": "CNBJS"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:CNGGZ",
+    "kind": "city",
+    "name": {
+      "en": "Guangzhou",
+      "zh": "广州"
+    },
+    "aliases": [
+      "GZ"
+    ],
+    "country": "CN",
+    "region": "east-asia",
+    "lon": 113.26,
+    "lat": 23.13,
+    "codes": {
+      "unlocode": "CNGGZ"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "city:CNSGH",
+    "kind": "city",
+    "name": {
+      "en": "Shanghai",
+      "zh": "上海"
+    },
+    "aliases": [],
+    "country": "CN",
+    "region": "east-asia",
+    "lon": 121.4737,
+    "lat": 31.2304,
+    "codes": {
+      "unlocode": "CNSGH"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "city:CNSNZ",
+    "kind": "city",
+    "name": {
+      "en": "Shenzhen",
+      "zh": "深圳"
+    },
+    "aliases": [
+      "SZ"
+    ],
+    "country": "CN",
+    "region": "east-asia",
+    "lon": 114.06,
+    "lat": 22.54,
+    "codes": {
+      "unlocode": "CNSNZ"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "city:COBOG",
+    "kind": "city",
+    "name": {
+      "en": "Bogota",
+      "zh": "波哥大"
+    },
+    "aliases": [
+      "Bogotá"
+    ],
+    "country": "CO",
+    "region": "south-america",
+    "lon": -74.07,
+    "lat": 4.71,
+    "codes": {
+      "unlocode": "COBOG"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:CUHAV",
+    "kind": "city",
+    "name": {
+      "en": "Havana",
+      "zh": "哈瓦那"
+    },
+    "aliases": [],
+    "country": "CU",
+    "region": "north-america",
+    "lon": -82.3666,
+    "lat": 23.1136,
+    "codes": {
+      "unlocode": "CUHAV"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:DEBER",
+    "kind": "city",
+    "name": {
+      "en": "Berlin",
+      "zh": "柏林"
+    },
+    "aliases": [],
+    "country": "DE",
+    "region": "europe",
+    "lon": 13.405,
+    "lat": 52.52,
+    "codes": {
+      "unlocode": "DEBER"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:DZALG",
+    "kind": "city",
+    "name": {
+      "en": "Algiers",
+      "zh": "阿尔及尔"
+    },
+    "aliases": [],
+    "country": "DZ",
+    "region": "africa",
+    "lon": 3.0588,
+    "lat": 36.7538,
+    "codes": {
+      "unlocode": "DZALG"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:ECUIO",
+    "kind": "city",
+    "name": {
+      "en": "Quito",
+      "zh": "基多"
+    },
+    "aliases": [],
+    "country": "EC",
+    "region": "south-america",
+    "lon": -78.47,
+    "lat": -0.18,
+    "codes": {
+      "unlocode": "ECUIO"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:EETLL",
+    "kind": "city",
+    "name": {
+      "en": "Tallinn",
+      "zh": "塔林"
+    },
+    "aliases": [],
+    "country": "EE",
+    "region": "europe",
+    "lon": 24.7536,
+    "lat": 59.437,
+    "codes": {
+      "unlocode": "EETLL"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:EGCAI",
+    "kind": "city",
+    "name": {
+      "en": "Cairo",
+      "zh": "开罗"
+    },
+    "aliases": [],
+    "country": "EG",
+    "region": "middle-east",
+    "lon": 31.24,
+    "lat": 30.04,
+    "codes": {
+      "unlocode": "EGCAI"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:ESMAD",
+    "kind": "city",
+    "name": {
+      "en": "Madrid",
+      "zh": "马德里"
+    },
+    "aliases": [],
+    "country": "ES",
+    "region": "europe",
+    "lon": -3.7,
+    "lat": 40.42,
+    "codes": {
+      "unlocode": "ESMAD"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:ETADD",
+    "kind": "city",
+    "name": {
+      "en": "Addis Ababa",
+      "zh": "亚的斯亚贝巴"
+    },
+    "aliases": [],
+    "country": "ET",
+    "region": "africa",
+    "lon": 38.75,
+    "lat": 9.03,
+    "codes": {
+      "unlocode": "ETADD"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:FIHEL",
+    "kind": "city",
+    "name": {
+      "en": "Helsinki",
+      "zh": "赫尔辛基"
+    },
+    "aliases": [],
+    "country": "FI",
+    "region": "europe",
+    "lon": 24.9384,
+    "lat": 60.1699,
+    "codes": {
+      "unlocode": "FIHEL"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:FRPAR",
+    "kind": "city",
+    "name": {
+      "en": "Paris",
+      "zh": "巴黎"
+    },
+    "aliases": [],
+    "country": "FR",
+    "region": "europe",
+    "lon": 2.3522,
+    "lat": 48.8566,
+    "codes": {
+      "unlocode": "FRPAR"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:GBLON",
+    "kind": "city",
+    "name": {
+      "en": "London",
+      "zh": "伦敦"
+    },
+    "aliases": [],
+    "country": "GB",
+    "region": "europe",
+    "lon": -0.13,
+    "lat": 51.51,
+    "codes": {
+      "unlocode": "GBLON"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:GETBS",
+    "kind": "city",
+    "name": {
+      "en": "Tbilisi",
+      "zh": "第比利斯"
+    },
+    "aliases": [],
+    "country": "GE",
+    "region": "europe",
+    "lon": 44.8271,
+    "lat": 41.7151,
+    "codes": {
+      "unlocode": "GETBS"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:GRATH",
+    "kind": "city",
+    "name": {
+      "en": "Athens",
+      "zh": "雅典"
+    },
+    "aliases": [],
+    "country": "GR",
+    "region": "europe",
+    "lon": 23.7275,
+    "lat": 37.9838,
+    "codes": {
+      "unlocode": "GRATH"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:HKHKG",
+    "kind": "city",
+    "name": {
+      "en": "Hong Kong",
+      "zh": "香港"
+    },
+    "aliases": [
+      "HKG"
+    ],
+    "country": "HK",
+    "region": "east-asia",
+    "lon": 114.17,
+    "lat": 22.32,
+    "codes": {
+      "unlocode": "HKHKG"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "city:HUBUD",
+    "kind": "city",
+    "name": {
+      "en": "Budapest",
+      "zh": "布达佩斯"
+    },
+    "aliases": [],
+    "country": "HU",
+    "region": "europe",
+    "lon": 19.04,
+    "lat": 47.5,
+    "codes": {
+      "unlocode": "HUBUD"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:IDBTM",
+    "kind": "city",
+    "name": {
+      "en": "Batam",
+      "zh": "巴淡岛"
+    },
+    "aliases": [
+      "Batam Island"
+    ],
+    "country": "ID",
+    "region": "southeast-asia",
+    "lon": 104.03,
+    "lat": 1.13,
+    "codes": {
+      "unlocode": "IDBTM"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "city:IDJKT",
+    "kind": "city",
+    "name": {
+      "en": "Jakarta",
+      "zh": "雅加达"
+    },
+    "aliases": [],
+    "country": "ID",
+    "region": "southeast-asia",
+    "lon": 106.85,
+    "lat": -6.21,
+    "codes": {
+      "unlocode": "IDJKT"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:ILDIM",
+    "kind": "city",
+    "name": {
+      "en": "Dimona",
+      "zh": "迪莫纳"
+    },
+    "aliases": [],
+    "country": "IL",
+    "region": "middle-east",
+    "lon": 35.03,
+    "lat": 31.07,
+    "codes": {
+      "unlocode": "ILDIM"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "city:ILHFA",
+    "kind": "city",
+    "name": {
+      "en": "Haifa",
+      "zh": "海法"
+    },
+    "aliases": [],
+    "country": "IL",
+    "region": "middle-east",
+    "lon": 34.9896,
+    "lat": 32.794,
+    "codes": {
+      "unlocode": "ILHFA"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "city:ILTLV",
+    "kind": "city",
+    "name": {
+      "en": "Tel Aviv",
+      "zh": "特拉维夫"
+    },
+    "aliases": [],
+    "country": "IL",
+    "region": "middle-east",
+    "lon": 34.7818,
+    "lat": 32.0853,
+    "codes": {
+      "unlocode": "ILTLV"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "city:INBOM",
+    "kind": "city",
+    "name": {
+      "en": "Mumbai",
+      "zh": "孟买"
+    },
+    "aliases": [],
+    "country": "IN",
+    "region": "central-south-asia",
+    "lon": 72.8777,
+    "lat": 19.076,
+    "codes": {
+      "unlocode": "INBOM"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "city:INDEL",
+    "kind": "city",
+    "name": {
+      "en": "New Delhi",
+      "zh": "新德里"
+    },
+    "aliases": [],
+    "country": "IN",
+    "region": "central-south-asia",
+    "lon": 77.209,
+    "lat": 28.6139,
+    "codes": {
+      "unlocode": "INDEL"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:IQBGW",
+    "kind": "city",
+    "name": {
+      "en": "Baghdad",
+      "zh": "巴格达"
+    },
+    "aliases": [],
+    "country": "IQ",
+    "region": "middle-east",
+    "lon": 44.3661,
+    "lat": 33.3152,
+    "codes": {
+      "unlocode": "IQBGW"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:IQBSR",
+    "kind": "city",
+    "name": {
+      "en": "Basra",
+      "zh": "巴士拉"
+    },
+    "aliases": [],
+    "country": "IQ",
+    "region": "middle-east",
+    "lon": 47.7804,
+    "lat": 30.5085,
+    "codes": {
+      "unlocode": "IQBSR"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "city:IQIRB",
+    "kind": "city",
+    "name": {
+      "en": "Erbil",
+      "zh": "埃尔比勒"
+    },
+    "aliases": [],
+    "country": "IQ",
+    "region": "middle-east",
+    "lon": 44.0119,
+    "lat": 36.1912,
+    "codes": {
+      "unlocode": "IQIRB"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "city:IRIFN",
+    "kind": "city",
+    "name": {
+      "en": "Isfahan",
+      "zh": "伊斯法罕"
+    },
+    "aliases": [],
+    "country": "IR",
+    "region": "middle-east",
+    "lon": 51.668,
+    "lat": 32.6546,
+    "codes": {
+      "unlocode": "IRIFN"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "city:IRTHR",
+    "kind": "city",
+    "name": {
+      "en": "Tehran",
+      "zh": "德黑兰"
+    },
+    "aliases": [],
+    "country": "IR",
+    "region": "middle-east",
+    "lon": 51.389,
+    "lat": 35.6892,
+    "codes": {
+      "unlocode": "IRTHR"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:ITROM",
+    "kind": "city",
+    "name": {
+      "en": "Rome",
+      "zh": "罗马"
+    },
+    "aliases": [
+      "Roma"
+    ],
+    "country": "IT",
+    "region": "europe",
+    "lon": 12.5,
+    "lat": 41.9,
+    "codes": {
+      "unlocode": "ITROM"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:jerusalem",
+    "kind": "city",
+    "name": {
+      "en": "Jerusalem",
+      "zh": "耶路撒冷"
+    },
+    "aliases": [],
+    "region": "middle-east",
+    "lon": 35.2137,
+    "lat": 31.7683,
+    "basis": "reference",
+    "note": "No UN/LOCODE is assigned; status is disputed, so no country is set."
+  },
+  {
+    "id": "city:JOAMM",
+    "kind": "city",
+    "name": {
+      "en": "Amman",
+      "zh": "安曼"
+    },
+    "aliases": [],
+    "country": "JO",
+    "region": "middle-east",
+    "lon": 35.93,
+    "lat": 31.95,
+    "codes": {
+      "unlocode": "JOAMM"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:JPTYO",
+    "kind": "city",
+    "name": {
+      "en": "Tokyo",
+      "zh": "东京"
+    },
+    "aliases": [],
+    "country": "JP",
+    "region": "east-asia",
+    "lon": 139.69,
+    "lat": 35.69,
+    "codes": {
+      "unlocode": "JPTYO"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:KENBO",
+    "kind": "city",
+    "name": {
+      "en": "Nairobi",
+      "zh": "内罗毕"
+    },
+    "aliases": [],
+    "country": "KE",
+    "region": "africa",
+    "lon": 36.8219,
+    "lat": -1.2921,
+    "codes": {
+      "unlocode": "KENBO"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:KPFNJ",
+    "kind": "city",
+    "name": {
+      "en": "Pyongyang",
+      "zh": "平壤"
+    },
+    "aliases": [],
+    "country": "KP",
+    "region": "east-asia",
+    "lon": 125.7625,
+    "lat": 39.0392,
+    "codes": {
+      "unlocode": "KPFNJ"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:KRSEL",
+    "kind": "city",
+    "name": {
+      "en": "Seoul",
+      "zh": "首尔"
+    },
+    "aliases": [],
+    "country": "KR",
+    "region": "east-asia",
+    "lon": 126.978,
+    "lat": 37.5665,
+    "codes": {
+      "unlocode": "KRSEL"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:KWKWI",
+    "kind": "city",
+    "name": {
+      "en": "Kuwait City",
+      "zh": "科威特城"
+    },
+    "aliases": [],
+    "country": "KW",
+    "region": "middle-east",
+    "lon": 47.98,
+    "lat": 29.38,
+    "codes": {
+      "unlocode": "KWKWI"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:LTVNO",
+    "kind": "city",
+    "name": {
+      "en": "Vilnius",
+      "zh": "维尔纽斯"
+    },
+    "aliases": [],
+    "country": "LT",
+    "region": "europe",
+    "lon": 25.2797,
+    "lat": 54.6872,
+    "codes": {
+      "unlocode": "LTVNO"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:LVRIX",
+    "kind": "city",
+    "name": {
+      "en": "Riga",
+      "zh": "里加"
+    },
+    "aliases": [],
+    "country": "LV",
+    "region": "europe",
+    "lon": 24.1052,
+    "lat": 56.9496,
+    "codes": {
+      "unlocode": "LVRIX"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:LYBEN",
+    "kind": "city",
+    "name": {
+      "en": "Benghazi",
+      "zh": "班加西"
+    },
+    "aliases": [],
+    "country": "LY",
+    "region": "africa",
+    "lon": 20.0667,
+    "lat": 32.1167,
+    "codes": {
+      "unlocode": "LYBEN"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "city:LYTIP",
+    "kind": "city",
+    "name": {
+      "en": "Tripoli",
+      "zh": "的黎波里"
+    },
+    "aliases": [],
+    "country": "LY",
+    "region": "africa",
+    "lon": 13.18,
+    "lat": 32.9022,
+    "codes": {
+      "unlocode": "LYTIP"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:MARBA",
+    "kind": "city",
+    "name": {
+      "en": "Rabat",
+      "zh": "拉巴特"
+    },
+    "aliases": [],
+    "country": "MA",
+    "region": "africa",
+    "lon": -6.8416,
+    "lat": 34.0209,
+    "codes": {
+      "unlocode": "MARBA"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:MDKIV",
+    "kind": "city",
+    "name": {
+      "en": "Chisinau",
+      "zh": "基希讷乌"
+    },
+    "aliases": [],
+    "country": "MD",
+    "region": "europe",
+    "lon": 28.8638,
+    "lat": 47.0105,
+    "codes": {
+      "unlocode": "MDKIV"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:MXMEX",
+    "kind": "city",
+    "name": {
+      "en": "Mexico City",
+      "zh": "墨西哥城"
+    },
+    "aliases": [
+      "CDMX"
+    ],
+    "country": "MX",
+    "region": "north-america",
+    "lon": -99.13,
+    "lat": 19.43,
+    "codes": {
+      "unlocode": "MXMEX"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:MYKUL",
+    "kind": "city",
+    "name": {
+      "en": "Kuala Lumpur",
+      "zh": "吉隆坡"
+    },
+    "aliases": [
+      "KL"
+    ],
+    "country": "MY",
+    "region": "southeast-asia",
+    "lon": 101.69,
+    "lat": 3.14,
+    "codes": {
+      "unlocode": "MYKUL"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:NGLOS",
+    "kind": "city",
+    "name": {
+      "en": "Lagos",
+      "zh": "拉各斯"
+    },
+    "aliases": [],
+    "country": "NG",
+    "region": "africa",
+    "lon": 3.3792,
+    "lat": 6.5244,
+    "codes": {
+      "unlocode": "NGLOS"
+    },
+    "basis": "reference",
+    "note": "Not a national capital (Abuja is)."
+  },
+  {
+    "id": "city:NLAMS",
+    "kind": "city",
+    "name": {
+      "en": "Amsterdam",
+      "zh": "阿姆斯特丹"
+    },
+    "aliases": [],
+    "country": "NL",
+    "region": "europe",
+    "lon": 4.9,
+    "lat": 52.37,
+    "codes": {
+      "unlocode": "NLAMS"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:NOOSL",
+    "kind": "city",
+    "name": {
+      "en": "Oslo",
+      "zh": "奥斯陆"
+    },
+    "aliases": [],
+    "country": "NO",
+    "region": "europe",
+    "lon": 10.7522,
+    "lat": 59.9139,
+    "codes": {
+      "unlocode": "NOOSL"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:NPKTM",
+    "kind": "city",
+    "name": {
+      "en": "Kathmandu",
+      "zh": "加德满都"
+    },
+    "aliases": [],
+    "country": "NP",
+    "region": "central-south-asia",
+    "lon": 85.324,
+    "lat": 27.7172,
+    "codes": {
+      "unlocode": "NPKTM"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:OMMCT",
+    "kind": "city",
+    "name": {
+      "en": "Muscat",
+      "zh": "马斯喀特"
+    },
+    "aliases": [],
+    "country": "OM",
+    "region": "middle-east",
+    "lon": 58.41,
+    "lat": 23.59,
+    "codes": {
+      "unlocode": "OMMCT"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:PELIM",
+    "kind": "city",
+    "name": {
+      "en": "Lima",
+      "zh": "利马"
+    },
+    "aliases": [],
+    "country": "PE",
+    "region": "south-america",
+    "lon": -77.04,
+    "lat": -12.05,
+    "codes": {
+      "unlocode": "PELIM"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:PHMNL",
+    "kind": "city",
+    "name": {
+      "en": "Manila",
+      "zh": "马尼拉"
+    },
+    "aliases": [],
+    "country": "PH",
+    "region": "southeast-asia",
+    "lon": 120.98,
+    "lat": 14.6,
+    "codes": {
+      "unlocode": "PHMNL"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:PKISB",
+    "kind": "city",
+    "name": {
+      "en": "Islamabad",
+      "zh": "伊斯兰堡"
+    },
+    "aliases": [],
+    "country": "PK",
+    "region": "central-south-asia",
+    "lon": 73.0479,
+    "lat": 33.6844,
+    "codes": {
+      "unlocode": "PKISB"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:PLWAW",
+    "kind": "city",
+    "name": {
+      "en": "Warsaw",
+      "zh": "华沙"
+    },
+    "aliases": [],
+    "country": "PL",
+    "region": "europe",
+    "lon": 21.01,
+    "lat": 52.23,
+    "codes": {
+      "unlocode": "PLWAW"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:QADOH",
+    "kind": "city",
+    "name": {
+      "en": "Doha",
+      "zh": "多哈"
+    },
+    "aliases": [],
+    "country": "QA",
+    "region": "middle-east",
+    "lon": 51.53,
+    "lat": 25.29,
+    "codes": {
+      "unlocode": "QADOH"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:ROBUH",
+    "kind": "city",
+    "name": {
+      "en": "Bucharest",
+      "zh": "布加勒斯特"
+    },
+    "aliases": [],
+    "country": "RO",
+    "region": "europe",
+    "lon": 26.1025,
+    "lat": 44.4268,
+    "codes": {
+      "unlocode": "ROBUH"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:RSBEG",
+    "kind": "city",
+    "name": {
+      "en": "Belgrade",
+      "zh": "贝尔格莱德"
+    },
+    "aliases": [],
+    "country": "RS",
+    "region": "europe",
+    "lon": 20.4489,
+    "lat": 44.7866,
+    "codes": {
+      "unlocode": "RSBEG"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:RUMOW",
+    "kind": "city",
+    "name": {
+      "en": "Moscow",
+      "zh": "莫斯科"
+    },
+    "aliases": [],
+    "country": "RU",
+    "region": "europe",
+    "lon": 37.62,
+    "lat": 55.76,
+    "codes": {
+      "unlocode": "RUMOW"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:SAJED",
+    "kind": "city",
+    "name": {
+      "en": "Jeddah",
+      "zh": "吉达"
+    },
+    "aliases": [],
+    "country": "SA",
+    "region": "middle-east",
+    "lon": 39.1925,
+    "lat": 21.4858,
+    "codes": {
+      "unlocode": "SAJED"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "city:SARUH",
+    "kind": "city",
+    "name": {
+      "en": "Riyadh",
+      "zh": "利雅得"
+    },
+    "aliases": [],
+    "country": "SA",
+    "region": "middle-east",
+    "lon": 46.68,
+    "lat": 24.71,
+    "codes": {
+      "unlocode": "SARUH"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:SESTO",
+    "kind": "city",
+    "name": {
+      "en": "Stockholm",
+      "zh": "斯德哥尔摩"
+    },
+    "aliases": [],
+    "country": "SE",
+    "region": "europe",
+    "lon": 18.0686,
+    "lat": 59.3293,
+    "codes": {
+      "unlocode": "SESTO"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:SGSIN",
+    "kind": "city",
+    "name": {
+      "en": "Singapore",
+      "zh": "新加坡"
+    },
+    "aliases": [],
+    "country": "SG",
+    "region": "southeast-asia",
+    "lon": 103.8198,
+    "lat": 1.3521,
+    "codes": {
+      "unlocode": "SGSIN"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:SOMGQ",
+    "kind": "city",
+    "name": {
+      "en": "Mogadishu",
+      "zh": "摩加迪沙"
+    },
+    "aliases": [],
+    "country": "SO",
+    "region": "africa",
+    "lon": 45.3182,
+    "lat": 2.0469,
+    "codes": {
+      "unlocode": "SOMGQ"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:THBKK",
+    "kind": "city",
+    "name": {
+      "en": "Bangkok",
+      "zh": "曼谷"
+    },
+    "aliases": [],
+    "country": "TH",
+    "region": "southeast-asia",
+    "lon": 100.5,
+    "lat": 13.76,
+    "codes": {
+      "unlocode": "THBKK"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:TNTUN",
+    "kind": "city",
+    "name": {
+      "en": "Tunis",
+      "zh": "突尼斯"
+    },
+    "aliases": [],
+    "country": "TN",
+    "region": "africa",
+    "lon": 10.1815,
+    "lat": 36.8065,
+    "codes": {
+      "unlocode": "TNTUN"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:TRANK",
+    "kind": "city",
+    "name": {
+      "en": "Ankara",
+      "zh": "安卡拉"
+    },
+    "aliases": [],
+    "country": "TR",
+    "region": "middle-east",
+    "lon": 32.8597,
+    "lat": 39.9334,
+    "codes": {
+      "unlocode": "TRANK"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:TRIST",
+    "kind": "city",
+    "name": {
+      "en": "Istanbul",
+      "zh": "伊斯坦布尔"
+    },
+    "aliases": [],
+    "country": "TR",
+    "region": "middle-east",
+    "lon": 28.98,
+    "lat": 41.01,
+    "codes": {
+      "unlocode": "TRIST"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "city:TWTPE",
+    "kind": "city",
+    "name": {
+      "en": "Taipei",
+      "zh": "台北"
+    },
+    "aliases": [],
+    "country": "TW",
+    "region": "east-asia",
+    "lon": 121.5654,
+    "lat": 25.033,
+    "codes": {
+      "unlocode": "TWTPE"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "city:UAIEV",
+    "kind": "city",
+    "name": {
+      "en": "Kyiv",
+      "zh": "基辅"
+    },
+    "aliases": [],
+    "country": "UA",
+    "region": "europe",
+    "lon": 30.5234,
+    "lat": 50.4501,
+    "codes": {
+      "unlocode": "UAIEV"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:USWAS",
+    "kind": "city",
+    "name": {
+      "en": "Washington DC",
+      "zh": "华盛顿"
+    },
+    "aliases": [],
+    "country": "US",
+    "region": "north-america",
+    "lon": -77.0369,
+    "lat": 38.9072,
+    "codes": {
+      "unlocode": "USWAS"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:VECCS",
+    "kind": "city",
+    "name": {
+      "en": "Caracas",
+      "zh": "加拉加斯"
+    },
+    "aliases": [],
+    "country": "VE",
+    "region": "south-america",
+    "lon": -66.9036,
+    "lat": 10.4806,
+    "codes": {
+      "unlocode": "VECCS"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:VNHAN",
+    "kind": "city",
+    "name": {
+      "en": "Hanoi",
+      "zh": "河内"
+    },
+    "aliases": [],
+    "country": "VN",
+    "region": "southeast-asia",
+    "lon": 105.8542,
+    "lat": 21.0285,
+    "codes": {
+      "unlocode": "VNHAN"
+    },
+    "capital": true,
+    "basis": "reference"
+  },
+  {
+    "id": "city:ZAJNB",
+    "kind": "city",
+    "name": {
+      "en": "Johannesburg",
+      "zh": "约翰内斯堡"
+    },
+    "aliases": [
+      "Joburg"
+    ],
+    "country": "ZA",
+    "region": "southern-africa",
+    "lon": 28.05,
+    "lat": -26.2,
+    "codes": {
+      "unlocode": "ZAJNB"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "city:ZAPRY",
+    "kind": "city",
+    "name": {
+      "en": "Pretoria",
+      "zh": "比勒陀利亚"
+    },
+    "aliases": [],
+    "country": "ZA",
+    "region": "southern-africa",
+    "lon": 28.2293,
+    "lat": -25.7479,
+    "codes": {
+      "unlocode": "ZAPRY"
+    },
+    "capital": true,
+    "basis": "reference"
+  }
+]

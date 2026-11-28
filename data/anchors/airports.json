@@ -1,0 +1,1083 @@
+[
+  {
+    "id": "airport-group:eu-cargo-hubs",
+    "kind": "airport-group",
+    "name": {
+      "en": "EU cargo hubs",
+      "zh": "欧洲货运枢纽"
+    },
+    "aliases": [
+      "FRA",
+      "LGG"
+    ],
+    "region": "europe",
+    "lon": 8.56,
+    "lat": 50.03,
+    "members": [
+      "airport:FRA",
+      "airport:LGG"
+    ],
+    "basis": "reference"
+  },
+  {
+    "id": "airport-group:us-cargo-hubs",
+    "kind": "airport-group",
+    "name": {
+      "en": "US cargo hubs",
+      "zh": "美国货运枢纽"
+    },
+    "aliases": [
+      "ANC",
+      "LAX",
+      "MIA"
+    ],
+    "country": "US",
+    "region": "north-america",
+    "lon": -118.41,
+    "lat": 33.94,
+    "members": [
+      "airport:ANC",
+      "airport:LAX",
+      "airport:MIA"
+    ],
+    "basis": "reference"
+  },
+  {
+    "id": "airport:ADD",
+    "kind": "airport",
+    "name": {
+      "en": "Addis Ababa Bole International Airport",
+      "zh": "亚的斯亚贝巴博莱机场"
+    },
+    "aliases": [
+      "Addis Ababa Airport",
+      "Bole International",
+      "Addis Ababa Bole",
+      "亚的斯亚贝巴机场"
+    ],
+    "country": "ET",
+    "region": "africa",
+    "lon": 38.8,
+    "lat": 8.98,
+    "codes": {
+      "iata": "ADD",
+      "icao": "HAAB"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "airport:AMM",
+    "kind": "airport",
+    "name": {
+      "en": "Queen Alia International Airport",
+      "zh": "安曼阿勒娅王后机场"
+    },
+    "aliases": [
+      "Queen Alia",
+      "Amman Airport",
+      "Queen Alia International",
+      "安曼机场",
+      "阿勒娅王后机场"
+    ],
+    "country": "JO",
+    "region": "middle-east",
+    "lon": 35.99,
+    "lat": 31.72,
+    "codes": {
+      "iata": "AMM",
+      "icao": "OJAI"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "airport:AMS",
+    "kind": "airport",
+    "name": {
+      "en": "Amsterdam Airport Schiphol",
+      "zh": "阿姆斯特丹史基浦机场"
+    },
+    "aliases": [
+      "Schiphol"
+    ],
+    "country": "NL",
+    "region": "europe",
+    "lon": 4.76,
+    "lat": 52.31,
+    "codes": {
+      "iata": "AMS",
+      "icao": "EHAM"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "airport:ANC",
+    "kind": "airport",
+    "name": {
+      "en": "Ted Stevens Anchorage International Airport",
+      "zh": "安克雷奇国际机场"
+    },
+    "aliases": [],
+    "country": "US",
+    "region": "north-america",
+    "lon": -149.99,
+    "lat": 61.18,
+    "codes": {
+      "iata": "ANC",
+      "icao": "PANC"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "airport:AUH",
+    "kind": "airport",
+    "name": {
+      "en": "Abu Dhabi International Airport",
+      "zh": "阿布扎比扎耶德国际机场"
+    },
+    "aliases": [
+      "Abu Dhabi Airport",
+      "Zayed International",
+      "Abu Dhabi International",
+      "阿布扎比机场"
+    ],
+    "country": "AE",
+    "region": "middle-east",
+    "lon": 54.65,
+    "lat": 24.43,
+    "codes": {
+      "iata": "AUH",
+      "icao": "OMAA"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "airport:BKK",
+    "kind": "airport",
+    "name": {
+      "en": "Suvarnabhumi Airport",
+      "zh": "曼谷素万那普机场"
+    },
+    "aliases": [],
+    "country": "TH",
+    "region": "southeast-asia",
+    "lon": 100.75,
+    "lat": 13.69,
+    "codes": {
+      "iata": "BKK",
+      "icao": "VTBS"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "airport:BOG",
+    "kind": "airport",
+    "name": {
+      "en": "El Dorado International Airport",
+      "zh": "波哥大埃尔多拉多机场"
+    },
+    "aliases": [],
+    "country": "CO",
+    "region": "south-america",
+    "lon": -74.15,
+    "lat": 4.7,
+    "codes": {
+      "iata": "BOG",
+      "icao": "SKBO"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "airport:BTH",
+    "kind": "airport",
+    "name": {
+      "en": "Hang Nadim International Airport",
+      "zh": "巴淡岛哈迪姆机场"
+    },
+    "aliases": [
+      "Hang Nadim"
+    ],
+    "country": "ID",
+    "region": "southeast-asia",
+    "lon": 104.12,
+    "lat": 1.12,
+    "codes": {
+      "iata": "BTH",
+      "icao": "WIDD"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "airport:BUD",
+    "kind": "airport",
+    "name": {
+      "en": "Budapest Liszt Ferenc International Airport",
+      "zh": "布达佩斯机场"
+    },
+    "aliases": [],
+    "country": "HU",
+    "region": "europe",
+    "lon": 19.26,
+    "lat": 47.44,
+    "codes": {
+      "iata": "BUD",
+      "icao": "LHBP"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "airport:CAI",
+    "kind": "airport",
+    "name": {
+      "en": "Cairo International Airport",
+      "zh": "开罗国际机场"
+    },
+    "aliases": [
+      "Cairo Airport",
+      "Cairo International",
+      "开罗机场"
+    ],
+    "country": "EG",
+    "region": "middle-east",
+    "lon": 31.41,
+    "lat": 30.12,
+    "codes": {
+      "iata": "CAI",
+      "icao": "HECA"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "airport:CAN",
+    "kind": "airport",
+    "name": {
+      "en": "Guangzhou Baiyun Airport",
+      "zh": "广州白云机场"
+    },
+    "aliases": [
+      "Baiyun",
+      "Guangzhou Baiyun",
+      "Baiyun Airport",
+      "白云机场"
+    ],
+    "country": "CN",
+    "region": "east-asia",
+    "lon": 113.3,
+    "lat": 23.39,
+    "codes": {
+      "iata": "CAN",
+      "icao": "ZGGG"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "airport:CGK",
+    "kind": "airport",
+    "name": {
+      "en": "Soekarno-Hatta International Airport",
+      "zh": "雅加达苏加诺-哈达机场"
+    },
+    "aliases": [],
+    "country": "ID",
+    "region": "southeast-asia",
+    "lon": 106.66,
+    "lat": -6.13,
+    "codes": {
+      "iata": "CGK",
+      "icao": "WIII"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "airport:CPT",
+    "kind": "airport",
+    "name": {
+      "en": "Cape Town International Airport",
+      "zh": "开普敦国际机场"
+    },
+    "aliases": [
+      "Cape Town Airport",
+      "Cape Town International",
+      "开普敦机场"
+    ],
+    "country": "ZA",
+    "region": "southern-africa",
+    "lon": 18.6,
+    "lat": -33.97,
+    "codes": {
+      "iata": "CPT",
+      "icao": "FACT"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "airport:CRK",
+    "kind": "airport",
+    "name": {
+      "en": "Clark International Airport / Clark Air Base",
+      "zh": "克拉克国际机场"
+    },
+    "aliases": [
+      "Clark"
+    ],
+    "country": "PH",
+    "region": "southeast-asia",
+    "lon": 120.56,
+    "lat": 15.19,
+    "codes": {
+      "iata": "CRK",
+      "icao": "RPLC"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "airport:DME",
+    "kind": "airport",
+    "name": {
+      "en": "Domodedovo International Airport",
+      "zh": "莫斯科多莫杰多沃机场"
+    },
+    "aliases": [],
+    "country": "RU",
+    "region": "europe",
+    "lon": 37.91,
+    "lat": 55.41,
+    "codes": {
+      "iata": "DME",
+      "icao": "UUDD"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "airport:DMM",
+    "kind": "airport",
+    "name": {
+      "en": "Dammam International Airport",
+      "zh": "达曼法赫德国王机场"
+    },
+    "aliases": [
+      "Dammam Airport",
+      "King Fahd International",
+      "达曼机场"
+    ],
+    "country": "SA",
+    "region": "middle-east",
+    "lon": 49.8,
+    "lat": 26.47,
+    "codes": {
+      "iata": "DMM",
+      "icao": "OEDF"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "airport:DOH",
+    "kind": "airport",
+    "name": {
+      "en": "Hamad International Airport",
+      "zh": "多哈哈马德机场"
+    },
+    "aliases": [
+      "Hamad International"
+    ],
+    "country": "QA",
+    "region": "middle-east",
+    "lon": 51.61,
+    "lat": 25.27,
+    "codes": {
+      "iata": "DOH",
+      "icao": "OTHH"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "airport:DUR",
+    "kind": "airport",
+    "name": {
+      "en": "King Shaka International Airport",
+      "zh": "德班沙卡国王机场"
+    },
+    "aliases": [
+      "King Shaka",
+      "Durban Airport",
+      "King Shaka International",
+      "德班机场",
+      "沙卡国王机场"
+    ],
+    "country": "ZA",
+    "region": "southern-africa",
+    "lon": 31.12,
+    "lat": -29.61,
+    "codes": {
+      "iata": "DUR",
+      "icao": "FALE"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "airport:DWC",
+    "kind": "airport",
+    "name": {
+      "en": "Al Maktoum International Airport",
+      "zh": "迪拜阿勒马克图姆机场"
+    },
+    "aliases": [
+      "Al Maktoum",
+      "Dubai World Central"
+    ],
+    "country": "AE",
+    "region": "middle-east",
+    "lon": 55.16,
+    "lat": 24.9,
+    "codes": {
+      "iata": "DWC",
+      "icao": "OMDW"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "airport:DXB",
+    "kind": "airport",
+    "name": {
+      "en": "Dubai International Airport",
+      "zh": "迪拜国际机场"
+    },
+    "aliases": [
+      "Dubai International",
+      "Dubai Airport"
+    ],
+    "country": "AE",
+    "region": "middle-east",
+    "lon": 55.36,
+    "lat": 25.25,
+    "codes": {
+      "iata": "DXB",
+      "icao": "OMDB"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "airport:ESB",
+    "kind": "airport",
+    "name": {
+      "en": "Ankara Esenboga Airport",
+      "zh": "安卡拉埃森博阿机场"
+    },
+    "aliases": [
+      "Esenboga",
+      "Esenboğa",
+      "Ankara Airport",
+      "安卡拉机场",
+      "埃森博阿机场"
+    ],
+    "country": "TR",
+    "region": "middle-east",
+    "lon": 32.99,
+    "lat": 40.13,
+    "codes": {
+      "iata": "ESB",
+      "icao": "LTAC"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "airport:FCO",
+    "kind": "airport",
+    "name": {
+      "en": "Rome–Fiumicino Leonardo da Vinci International Airport",
+      "zh": "罗马菲乌米奇诺机场"
+    },
+    "aliases": [
+      "Fiumicino"
+    ],
+    "country": "IT",
+    "region": "europe",
+    "lon": 12.25,
+    "lat": 41.8,
+    "codes": {
+      "iata": "FCO",
+      "icao": "LIRF"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "airport:FRA",
+    "kind": "airport",
+    "name": {
+      "en": "Frankfurt Main Airport",
+      "zh": "法兰克福机场"
+    },
+    "aliases": [],
+    "country": "DE",
+    "region": "europe",
+    "lon": 8.56,
+    "lat": 50.03,
+    "codes": {
+      "iata": "FRA",
+      "icao": "EDDF"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "airport:GRU",
+    "kind": "airport",
+    "name": {
+      "en": "São Paulo/Guarulhos–Governor André Franco Montoro International Airport",
+      "zh": "圣保罗瓜鲁柳斯机场"
+    },
+    "aliases": [
+      "Guarulhos"
+    ],
+    "country": "BR",
+    "region": "south-america",
+    "lon": -46.47,
+    "lat": -23.43,
+    "codes": {
+      "iata": "GRU",
+      "icao": "SBGR"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "airport:HKG",
+    "kind": "airport",
+    "name": {
+      "en": "Hong Kong International Airport",
+      "zh": "香港国际机场"
+    },
+    "aliases": [
+      "Hong Kong Airport",
+      "Chek Lap Kok"
+    ],
+    "country": "HK",
+    "region": "east-asia",
+    "lon": 113.91,
+    "lat": 22.31,
+    "codes": {
+      "iata": "HKG",
+      "icao": "VHHH"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "airport:HND",
+    "kind": "airport",
+    "name": {
+      "en": "Tokyo Haneda International Airport",
+      "zh": "东京羽田机场"
+    },
+    "aliases": [
+      "Haneda"
+    ],
+    "country": "JP",
+    "region": "east-asia",
+    "lon": 139.78,
+    "lat": 35.55,
+    "codes": {
+      "iata": "HND",
+      "icao": "RJTT"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "airport:IST",
+    "kind": "airport",
+    "name": {
+      "en": "Istanbul Airport",
+      "zh": "伊斯坦布尔机场"
+    },
+    "aliases": [
+      "Istanbul International"
+    ],
+    "country": "TR",
+    "region": "middle-east",
+    "lon": 28.75,
+    "lat": 41.28,
+    "codes": {
+      "iata": "IST",
+      "icao": "LTFM"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "airport:JED",
+    "kind": "airport",
+    "name": {
+      "en": "Jeddah International Airport",
+      "zh": "吉达阿卜杜勒-阿齐兹国王机场"
+    },
+    "aliases": [
+      "Jeddah Airport",
+      "King Abdulaziz International",
+      "吉达机场"
+    ],
+    "country": "SA",
+    "region": "middle-east",
+    "lon": 39.16,
+    "lat": 21.68,
+    "codes": {
+      "iata": "JED",
+      "icao": "OEJN"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "airport:JNB",
+    "kind": "airport",
+    "name": {
+      "en": "O.R. Tambo International Airport",
+      "zh": "约翰内斯堡OR坦博机场"
+    },
+    "aliases": [
+      "OR Tambo",
+      "O.R. Tambo",
+      "Johannesburg Airport",
+      "约翰内斯堡机场"
+    ],
+    "country": "ZA",
+    "region": "southern-africa",
+    "lon": 28.25,
+    "lat": -26.14,
+    "codes": {
+      "iata": "JNB",
+      "icao": "FAOR"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "airport:KUL",
+    "kind": "airport",
+    "name": {
+      "en": "Kuala Lumpur International Airport",
+      "zh": "吉隆坡国际机场"
+    },
+    "aliases": [],
+    "country": "MY",
+    "region": "southeast-asia",
+    "lon": 101.71,
+    "lat": 2.75,
+    "codes": {
+      "iata": "KUL",
+      "icao": "WMKK"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "airport:KWI",
+    "kind": "airport",
+    "name": {
+      "en": "Kuwait International Airport",
+      "zh": "科威特国际机场"
+    },
+    "aliases": [
+      "Kuwait Airport",
+      "Kuwait International",
+      "科威特机场"
+    ],
+    "country": "KW",
+    "region": "middle-east",
+    "lon": 47.97,
+    "lat": 29.23,
+    "codes": {
+      "iata": "KWI",
+      "icao": "OKKK"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "airport:LAX",
+    "kind": "airport",
+    "name": {
+      "en": "Los Angeles International Airport",
+      "zh": "洛杉矶国际机场"
+    },
+    "aliases": [],
+    "country": "US",
+    "region": "north-america",
+    "lon": -118.41,
+    "lat": 33.94,
+    "codes": {
+      "iata": "LAX",
+      "icao": "KLAX"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "airport:LGG",
+    "kind": "airport",
+    "name": {
+      "en": "Liège Airport",
+      "zh": "列日机场"
+    },
+    "aliases": [],
+    "country": "BE",
+    "region": "europe",
+    "lon": 5.44,
+    "lat": 50.64,
+    "codes": {
+      "iata": "LGG",
+      "icao": "EBLG"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "airport:LHR",
+    "kind": "airport",
+    "name": {
+      "en": "London Heathrow Airport",
+      "zh": "伦敦希思罗机场"
+    },
+    "aliases": [
+      "Heathrow"
+    ],
+    "country": "GB",
+    "region": "europe",
+    "lon": -0.45,
+    "lat": 51.47,
+    "codes": {
+      "iata": "LHR",
+      "icao": "EGLL"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "airport:LIM",
+    "kind": "airport",
+    "name": {
+      "en": "Jorge Chávez International Airport",
+      "zh": "利马豪尔赫查韦斯机场"
+    },
+    "aliases": [],
+    "country": "PE",
+    "region": "south-america",
+    "lon": -77.11,
+    "lat": -12.02,
+    "codes": {
+      "iata": "LIM",
+      "icao": "SPIM"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "airport:MAD",
+    "kind": "airport",
+    "name": {
+      "en": "Adolfo Suárez Madrid–Barajas Airport",
+      "zh": "马德里巴拉哈斯机场"
+    },
+    "aliases": [],
+    "country": "ES",
+    "region": "europe",
+    "lon": -3.57,
+    "lat": 40.47,
+    "codes": {
+      "iata": "MAD",
+      "icao": "LEMD"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "airport:MCT",
+    "kind": "airport",
+    "name": {
+      "en": "Muscat International Airport",
+      "zh": "马斯喀特国际机场"
+    },
+    "aliases": [
+      "Muscat Airport",
+      "Muscat International",
+      "马斯喀特机场"
+    ],
+    "country": "OM",
+    "region": "middle-east",
+    "lon": 58.28,
+    "lat": 23.59,
+    "codes": {
+      "iata": "MCT",
+      "icao": "OOMS"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "airport:MEX",
+    "kind": "airport",
+    "name": {
+      "en": "Mexico City Benito Juárez International Airport",
+      "zh": "墨西哥城国际机场"
+    },
+    "aliases": [
+      "AICM"
+    ],
+    "country": "MX",
+    "region": "north-america",
+    "lon": -99.07,
+    "lat": 19.44,
+    "codes": {
+      "iata": "MEX",
+      "icao": "MMMX"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "airport:MIA",
+    "kind": "airport",
+    "name": {
+      "en": "Miami International Airport",
+      "zh": "迈阿密国际机场"
+    },
+    "aliases": [],
+    "country": "US",
+    "region": "north-america",
+    "lon": -80.29,
+    "lat": 25.8,
+    "codes": {
+      "iata": "MIA",
+      "icao": "KMIA"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "airport:MNL",
+    "kind": "airport",
+    "name": {
+      "en": "Ninoy Aquino International Airport",
+      "zh": "马尼拉尼诺伊·阿基诺机场"
+    },
+    "aliases": [
+      "NAIA"
+    ],
+    "country": "PH",
+    "region": "southeast-asia",
+    "lon": 121.02,
+    "lat": 14.51,
+    "codes": {
+      "iata": "MNL",
+      "icao": "RPLL"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "airport:NRT",
+    "kind": "airport",
+    "name": {
+      "en": "Narita International Airport",
+      "zh": "东京成田机场"
+    },
+    "aliases": [
+      "Narita"
+    ],
+    "country": "JP",
+    "region": "east-asia",
+    "lon": 140.39,
+    "lat": 35.76,
+    "codes": {
+      "iata": "NRT",
+      "icao": "RJAA"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "airport:RUH",
+    "kind": "airport",
+    "name": {
+      "en": "Riyadh International Airport",
+      "zh": "利雅得哈立德国王机场"
+    },
+    "aliases": [
+      "Riyadh Airport",
+      "King Khalid International",
+      "利雅得机场"
+    ],
+    "country": "SA",
+    "region": "middle-east",
+    "lon": 46.7,
+    "lat": 24.96,
+    "codes": {
+      "iata": "RUH",
+      "icao": "OERK"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "airport:SAW",
+    "kind": "airport",
+    "name": {
+      "en": "Sabiha Gokcen International Airport",
+      "zh": "伊斯坦布尔萨比哈·格克琴机场"
+    },
+    "aliases": [
+      "Sabiha Gokcen",
+      "Sabiha Gökçen",
+      "萨比哈机场"
+    ],
+    "country": "TR",
+    "region": "middle-east",
+    "lon": 29.31,
+    "lat": 40.9,
+    "codes": {
+      "iata": "SAW",
+      "icao": "LTFJ"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "airport:SCL",
+    "kind": "airport",
+    "name": {
+      "en": "Comodoro Arturo Merino Benítez International Airport",
+      "zh": "圣地亚哥机场"
+    },
+    "aliases": [],
+    "country": "CL",
+    "region": "south-america",
+    "lon": -70.79,
+    "lat": -33.39,
+    "codes": {
+      "iata": "SCL",
+      "icao": "SCEL"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "airport:SHJ",
+    "kind": "airport",
+    "name": {
+      "en": "Sharjah International Airport",
+      "zh": "沙迦国际机场"
+    },
+    "aliases": [
+      "Sharjah Airport",
+      "Sharjah International",
+      "沙迦机场"
+    ],
+    "country": "AE",
+    "region": "middle-east",
+    "lon": 55.52,
+    "lat": 25.33,
+    "codes": {
+      "iata": "SHJ",
+      "icao": "OMSJ"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "airport:SIN",
+    "kind": "airport",
+    "name": {
+      "en": "Singapore Changi Airport",
+      "zh": "新加坡樟宜机场（转运）"
+    },
+    "aliases": [
+      "Changi"
+    ],
+    "country": "SG",
+    "region": "southeast-asia",
+    "lon": 103.99,
+    "lat": 1.36,
+    "codes": {
+      "iata": "SIN",
+      "icao": "WSSS"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "airport:SLL",
+    "kind": "airport",
+    "name": {
+      "en": "Salalah International Airport",
+      "zh": "塞拉莱国际机场"
+    },
+    "aliases": [
+      "Salalah Airport",
+      "Salalah International",
+      "塞拉莱机场"
+    ],
+    "country": "OM",
+    "region": "middle-east",
+    "lon": 54.09,
+    "lat": 17.04,
+    "codes": {
+      "iata": "SLL",
+      "icao": "OOSA"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "airport:SVO",
+    "kind": "airport",
+    "name": {
+      "en": "Sheremetyevo International Airport",
+      "zh": "莫斯科谢列梅捷沃机场"
+    },
+    "aliases": [],
+    "country": "RU",
+    "region": "europe",
+    "lon": 37.41,
+    "lat": 55.97,
+    "codes": {
+      "iata": "SVO",
+      "icao": "UUEE"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "airport:SZX",
+    "kind": "airport",
+    "name": {
+      "en": "Shenzhen Bao'an Airport",
+      "zh": "深圳宝安机场"
+    },
+    "aliases": [
+      "Shenzhen Bao'an",
+      "Bao'an Airport",
+      "Shenzhen Airport",
+      "宝安机场"
+    ],
+    "country": "CN",
+    "region": "east-asia",
+    "lon": 113.81,
+    "lat": 22.64,
+    "codes": {
+      "iata": "SZX",
+      "icao": "ZGSZ"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "airport:VCP",
+    "kind": "airport",
+    "name": {
+      "en": "Viracopos International Airport",
+      "zh": "坎皮纳斯维拉科波斯机场"
+    },
+    "aliases": [
+      "Viracopos"
+    ],
+    "country": "BR",
+    "region": "south-america",
+    "lon": -47.13,
+    "lat": -23.01,
+    "codes": {
+      "iata": "VCP",
+      "icao": "SBKP"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "airport:WAW",
+    "kind": "airport",
+    "name": {
+      "en": "Warsaw Chopin Airport",
+      "zh": "华沙肖邦机场"
+    },
+    "aliases": [],
+    "country": "PL",
+    "region": "europe",
+    "lon": 20.97,
+    "lat": 52.17,
+    "codes": {
+      "iata": "WAW",
+      "icao": "EPWA"
+    },
+    "basis": "reference"
+  }
+]

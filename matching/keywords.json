@@ -1,0 +1,1574 @@
+[
+  {
+    "anchors": [
+      "city:USWAS"
+    ],
+    "keywords": [
+      "washington",
+      "white house",
+      "pentagon",
+      "state department",
+      "congress",
+      "capitol hill",
+      "biden",
+      "trump"
+    ],
+    "contextual": [
+      {
+        "names": [
+          "United States",
+          "United Airlines",
+          "American Airlines",
+          "Delta Air Lines",
+          "Southwest Airlines"
+        ],
+        "abbreviations": [
+          "US",
+          "U.S",
+          "USA",
+          "NSA",
+          "FAA"
+        ],
+        "terms": [
+          "ground stop",
+          "flights",
+          "air travel",
+          "aviation",
+          "outage",
+          "blackout",
+          "communications network",
+          "power grid",
+          "port",
+          "ports",
+          "dockworkers",
+          "labor strike",
+          "port strike",
+          "hurricane",
+          "wildfire",
+          "flood"
+        ]
+      }
+    ],
+    "priority": "critical",
+    "source": "worldmonitor:geo-hubs/washington"
+  },
+  {
+    "anchors": [
+      "city:RUMOW"
+    ],
+    "keywords": [
+      "moscow",
+      "kremlin",
+      "putin",
+      "russia",
+      "russian"
+    ],
+    "priority": "critical",
+    "source": "worldmonitor:geo-hubs/moscow"
+  },
+  {
+    "anchors": [
+      "city:CNBJS"
+    ],
+    "keywords": [
+      "beijing",
+      "xi jinping",
+      "china",
+      "chinese",
+      "ccp",
+      "prc"
+    ],
+    "priority": "critical",
+    "source": "worldmonitor:geo-hubs/beijing"
+  },
+  {
+    "anchors": [
+      "city:BEBRU"
+    ],
+    "keywords": [
+      "brussels",
+      "european union",
+      "european commission"
+    ],
+    "priority": "critical",
+    "source": "worldmonitor:geo-hubs/brussels"
+  },
+  {
+    "anchors": [
+      "city:GBLON"
+    ],
+    "keywords": [
+      "london",
+      "uk",
+      "britain",
+      "british",
+      "downing street"
+    ],
+    "priority": "critical",
+    "source": "worldmonitor:geo-hubs/london"
+  },
+  {
+    "anchors": [
+      "city:jerusalem"
+    ],
+    "keywords": [
+      "jerusalem",
+      "israel",
+      "israeli",
+      "knesset",
+      "netanyahu"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/jerusalem"
+  },
+  {
+    "anchors": [
+      "city:ILTLV"
+    ],
+    "keywords": [
+      "tel aviv",
+      "idf",
+      "mossad"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/telaviv"
+  },
+  {
+    "anchors": [
+      "city:ILHFA"
+    ],
+    "keywords": [
+      "haifa"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/haifa"
+  },
+  {
+    "anchors": [
+      "city:ILDIM"
+    ],
+    "keywords": [
+      "dimona",
+      "negev nuclear"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/dimona"
+  },
+  {
+    "anchors": [
+      "city:IRTHR"
+    ],
+    "keywords": [
+      "tehran",
+      "iran",
+      "iranian",
+      "khamenei",
+      "irgc",
+      "ayatollah"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/tehran"
+  },
+  {
+    "anchors": [
+      "city:IRIFN"
+    ],
+    "keywords": [
+      "isfahan",
+      "esfahan"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/isfahan"
+  },
+  {
+    "anchors": [
+      "city:AEAUH"
+    ],
+    "keywords": [
+      "abu dhabi",
+      "uae",
+      "emirati",
+      "united arab emirates",
+      "al dhafra"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/abudhabi"
+  },
+  {
+    "anchors": [
+      "city:AEDXB"
+    ],
+    "keywords": [
+      "dubai",
+      "jebel ali"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/dubai"
+  },
+  {
+    "anchors": [
+      "city:QADOH"
+    ],
+    "keywords": [
+      "doha",
+      "qatar",
+      "qatari",
+      "al udeid"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/doha"
+  },
+  {
+    "anchors": [
+      "city:BHAMH"
+    ],
+    "keywords": [
+      "manama",
+      "bahrain",
+      "bahraini"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/manama"
+  },
+  {
+    "anchors": [
+      "city:SARUH"
+    ],
+    "keywords": [
+      "riyadh",
+      "saudi",
+      "saudi arabia",
+      "mbs",
+      "mohammed bin salman"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/riyadh"
+  },
+  {
+    "anchors": [
+      "city:SAJED"
+    ],
+    "keywords": [
+      "jeddah",
+      "mecca",
+      "medina"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/jeddah"
+  },
+  {
+    "anchors": [
+      "city:IQBGW"
+    ],
+    "keywords": [
+      "baghdad",
+      "iraq",
+      "iraqi"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/baghdad"
+  },
+  {
+    "anchors": [
+      "city:IQIRB"
+    ],
+    "keywords": [
+      "erbil",
+      "irbil",
+      "kurdistan",
+      "kurdish",
+      "peshmerga"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/erbil"
+  },
+  {
+    "anchors": [
+      "city:IQBSR"
+    ],
+    "keywords": [
+      "basra"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/basra"
+  },
+  {
+    "anchors": [
+      "city:KWKWI"
+    ],
+    "keywords": [
+      "kuwait",
+      "kuwaiti"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/kuwait"
+  },
+  {
+    "anchors": [
+      "city:OMMCT"
+    ],
+    "keywords": [
+      "muscat",
+      "oman",
+      "omani"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/muscat"
+  },
+  {
+    "anchors": [
+      "city:JOAMM"
+    ],
+    "keywords": [
+      "amman",
+      "jordan",
+      "jordanian"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/amman"
+  },
+  {
+    "anchors": [
+      "city:TRANK"
+    ],
+    "keywords": [
+      "ankara",
+      "turkey",
+      "turkish",
+      "erdogan"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/ankara"
+  },
+  {
+    "anchors": [
+      "city:TRIST"
+    ],
+    "keywords": [
+      "istanbul"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/istanbul"
+  },
+  {
+    "anchors": [
+      "city:EGCAI"
+    ],
+    "keywords": [
+      "cairo",
+      "egypt",
+      "egyptian",
+      "sisi"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/cairo"
+  },
+  {
+    "anchors": [
+      "city:UAIEV"
+    ],
+    "keywords": [
+      "kyiv",
+      "kiev",
+      "ukraine",
+      "ukrainian",
+      "zelensky",
+      "zelenskyy"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/kyiv"
+  },
+  {
+    "anchors": [
+      "city:TWTPE"
+    ],
+    "keywords": [
+      "taipei",
+      "taiwan",
+      "taiwanese",
+      "tsmc"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/taipei"
+  },
+  {
+    "anchors": [
+      "city:JPTYO"
+    ],
+    "keywords": [
+      "tokyo",
+      "japan",
+      "japanese"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/tokyo"
+  },
+  {
+    "anchors": [
+      "city:KRSEL"
+    ],
+    "keywords": [
+      "seoul",
+      "south korea",
+      "korean"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/seoul"
+  },
+  {
+    "anchors": [
+      "city:KPFNJ"
+    ],
+    "keywords": [
+      "pyongyang",
+      "north korea",
+      "dprk",
+      "kim jong un"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/pyongyang"
+  },
+  {
+    "anchors": [
+      "city:INDEL"
+    ],
+    "keywords": [
+      "new delhi",
+      "delhi",
+      "india",
+      "indian",
+      "modi"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/newdelhi"
+  },
+  {
+    "anchors": [
+      "city:INBOM"
+    ],
+    "keywords": [
+      "mumbai",
+      "bombay"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/mumbai"
+  },
+  {
+    "anchors": [
+      "city:PKISB"
+    ],
+    "keywords": [
+      "islamabad",
+      "pakistan",
+      "pakistani"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/islamabad"
+  },
+  {
+    "anchors": [
+      "city:AFKBL"
+    ],
+    "keywords": [
+      "kabul",
+      "afghanistan",
+      "afghan",
+      "taliban"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/kabul"
+  },
+  {
+    "anchors": [
+      "city:VNHAN"
+    ],
+    "keywords": [
+      "hanoi",
+      "vietnam",
+      "vietnamese"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/hanoi"
+  },
+  {
+    "anchors": [
+      "city:PHMNL"
+    ],
+    "keywords": [
+      "manila",
+      "philippines",
+      "filipino",
+      "marcos"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/manila"
+  },
+  {
+    "anchors": [
+      "city:IDJKT"
+    ],
+    "keywords": [
+      "jakarta",
+      "indonesia",
+      "indonesian"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/jakarta"
+  },
+  {
+    "anchors": [
+      "city:THBKK"
+    ],
+    "keywords": [
+      "bangkok",
+      "thailand",
+      "thai"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/bangkok"
+  },
+  {
+    "anchors": [
+      "city:SGSIN"
+    ],
+    "keywords": [
+      "singapore"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/singapore"
+  },
+  {
+    "anchors": [
+      "city:AUCBR"
+    ],
+    "keywords": [
+      "canberra",
+      "australia",
+      "australian"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/canberra"
+  },
+  {
+    "anchors": [
+      "city:CNSGH"
+    ],
+    "keywords": [
+      "shanghai"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/shanghai"
+  },
+  {
+    "anchors": [
+      "city:HKHKG"
+    ],
+    "keywords": [
+      "hong kong"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/hongkong"
+  },
+  {
+    "anchors": [
+      "city:FRPAR"
+    ],
+    "keywords": [
+      "paris",
+      "france",
+      "french",
+      "macron",
+      "elysee"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/paris"
+  },
+  {
+    "anchors": [
+      "city:DEBER"
+    ],
+    "keywords": [
+      "berlin",
+      "germany",
+      "german",
+      "scholz",
+      "bundestag"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/berlin"
+  },
+  {
+    "anchors": [
+      "city:ITROM"
+    ],
+    "keywords": [
+      "rome",
+      "italy",
+      "italian",
+      "meloni"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/rome"
+  },
+  {
+    "anchors": [
+      "city:ESMAD"
+    ],
+    "keywords": [
+      "madrid",
+      "spain",
+      "spanish"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/madrid"
+  },
+  {
+    "anchors": [
+      "city:PLWAW"
+    ],
+    "keywords": [
+      "warsaw",
+      "poland",
+      "polish"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/warsaw"
+  },
+  {
+    "anchors": [
+      "city:ROBUH"
+    ],
+    "keywords": [
+      "bucharest",
+      "romania",
+      "romanian"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/bucharest"
+  },
+  {
+    "anchors": [
+      "city:FIHEL"
+    ],
+    "keywords": [
+      "helsinki",
+      "finland",
+      "finnish"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/helsinki"
+  },
+  {
+    "anchors": [
+      "city:SESTO"
+    ],
+    "keywords": [
+      "stockholm",
+      "sweden",
+      "swedish"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/stockholm"
+  },
+  {
+    "anchors": [
+      "city:NOOSL"
+    ],
+    "keywords": [
+      "oslo",
+      "norway",
+      "norwegian"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/oslo"
+  },
+  {
+    "anchors": [
+      "city:EETLL"
+    ],
+    "keywords": [
+      "tallinn",
+      "estonia",
+      "estonian"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/tallinn"
+  },
+  {
+    "anchors": [
+      "city:LVRIX"
+    ],
+    "keywords": [
+      "riga",
+      "latvia",
+      "latvian"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/riga"
+  },
+  {
+    "anchors": [
+      "city:LTVNO"
+    ],
+    "keywords": [
+      "vilnius",
+      "lithuania",
+      "lithuanian"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/vilnius"
+  },
+  {
+    "anchors": [
+      "city:GRATH"
+    ],
+    "keywords": [
+      "athens",
+      "greece",
+      "greek"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/athens"
+  },
+  {
+    "anchors": [
+      "city:RSBEG"
+    ],
+    "keywords": [
+      "belgrade",
+      "serbia",
+      "serbian",
+      "vucic"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/belgrade"
+  },
+  {
+    "anchors": [
+      "city:BYMSQ"
+    ],
+    "keywords": [
+      "minsk",
+      "belarus",
+      "belarusian",
+      "lukashenko"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/minsk"
+  },
+  {
+    "anchors": [
+      "city:GETBS"
+    ],
+    "keywords": [
+      "tbilisi",
+      "georgia",
+      "georgian"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/tbilisi"
+  },
+  {
+    "anchors": [
+      "city:MDKIV"
+    ],
+    "keywords": [
+      "chisinau",
+      "moldova",
+      "moldovan",
+      "transnistria"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/chisinau"
+  },
+  {
+    "anchors": [
+      "city:AMEVN"
+    ],
+    "keywords": [
+      "yerevan",
+      "armenia",
+      "armenian"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/yerevan"
+  },
+  {
+    "anchors": [
+      "city:AZBAK"
+    ],
+    "keywords": [
+      "baku",
+      "azerbaijan",
+      "azerbaijani",
+      "nagorno-karabakh"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/baku"
+  },
+  {
+    "anchors": [
+      "city:CAOTT"
+    ],
+    "keywords": [
+      "ottawa",
+      "canada",
+      "canadian",
+      "trudeau"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/ottawa"
+  },
+  {
+    "anchors": [
+      "city:MXMEX"
+    ],
+    "keywords": [
+      "mexico city",
+      "mexico",
+      "mexican"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/mexicocity"
+  },
+  {
+    "anchors": [
+      "city:BRBSB"
+    ],
+    "keywords": [
+      "brasilia",
+      "brazil",
+      "brazilian",
+      "lula"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/brasilia"
+  },
+  {
+    "anchors": [
+      "city:ARBUE"
+    ],
+    "keywords": [
+      "buenos aires",
+      "argentina",
+      "argentinian",
+      "milei"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/buenosaires"
+  },
+  {
+    "anchors": [
+      "city:VECCS"
+    ],
+    "keywords": [
+      "caracas",
+      "venezuela",
+      "venezuelan",
+      "maduro"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/caracas"
+  },
+  {
+    "anchors": [
+      "city:COBOG"
+    ],
+    "keywords": [
+      "bogota",
+      "colombia",
+      "colombian"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/bogota"
+  },
+  {
+    "anchors": [
+      "city:CUHAV"
+    ],
+    "keywords": [
+      "havana",
+      "cuba",
+      "cuban"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/havana"
+  },
+  {
+    "anchors": [
+      "city:ETADD"
+    ],
+    "keywords": [
+      "addis ababa",
+      "ethiopia",
+      "ethiopian",
+      "tigray",
+      "abiy ahmed"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/ethiopia"
+  },
+  {
+    "anchors": [
+      "city:KENBO"
+    ],
+    "keywords": [
+      "nairobi",
+      "kenya",
+      "kenyan"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/nairobi"
+  },
+  {
+    "anchors": [
+      "city:ZAPRY"
+    ],
+    "keywords": [
+      "pretoria",
+      "south africa",
+      "south african",
+      "johannesburg"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/pretoria"
+  },
+  {
+    "anchors": [
+      "city:NGLOS"
+    ],
+    "keywords": [
+      "lagos",
+      "abuja",
+      "nigeria",
+      "nigerian"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/lagos"
+  },
+  {
+    "anchors": [
+      "city:CDFIH"
+    ],
+    "keywords": [
+      "kinshasa",
+      "congo",
+      "congolese",
+      "drc"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/kinshasa"
+  },
+  {
+    "anchors": [
+      "city:SOMGQ"
+    ],
+    "keywords": [
+      "mogadishu",
+      "somalia",
+      "somali",
+      "al-shabaab"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/mogadishu"
+  },
+  {
+    "anchors": [
+      "city:LYTIP"
+    ],
+    "keywords": [
+      "tripoli",
+      "libya",
+      "libyan",
+      "benghazi"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/tripoli"
+  },
+  {
+    "anchors": [
+      "city:TNTUN"
+    ],
+    "keywords": [
+      "tunis",
+      "tunisia",
+      "tunisian"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/tunis"
+  },
+  {
+    "anchors": [
+      "city:DZALG"
+    ],
+    "keywords": [
+      "algiers",
+      "algeria",
+      "algerian"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/algiers"
+  },
+  {
+    "anchors": [
+      "city:MARBA"
+    ],
+    "keywords": [
+      "rabat",
+      "morocco",
+      "moroccan",
+      "casablanca"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/rabat"
+  },
+  {
+    "anchors": [
+      "area:gaza-strip"
+    ],
+    "keywords": [
+      "gaza",
+      "hamas",
+      "palestinian",
+      "rafah",
+      "khan younis",
+      "gaza strip"
+    ],
+    "priority": "critical",
+    "source": "worldmonitor:geo-hubs/gaza"
+  },
+  {
+    "anchors": [
+      "area:west-bank"
+    ],
+    "keywords": [
+      "west bank",
+      "ramallah",
+      "jenin",
+      "nablus",
+      "hebron"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/westbank"
+  },
+  {
+    "anchors": [
+      "area:ukraine-front-line"
+    ],
+    "keywords": [
+      "donbas",
+      "donbass",
+      "donetsk",
+      "luhansk",
+      "kharkiv",
+      "bakhmut",
+      "avdiivka",
+      "zaporizhzhia",
+      "kherson",
+      "crimea"
+    ],
+    "priority": "critical",
+    "source": "worldmonitor:geo-hubs/ukraine-front"
+  },
+  {
+    "anchors": [
+      "chokepoint:taiwan-strait"
+    ],
+    "keywords": [
+      "taiwan strait",
+      "formosa",
+      "pla",
+      "chinese military"
+    ],
+    "priority": "critical",
+    "source": "worldmonitor:geo-hubs/taiwan-strait"
+  },
+  {
+    "anchors": [
+      "sea:south-china-sea"
+    ],
+    "keywords": [
+      "south china sea",
+      "spratlys",
+      "paracels",
+      "nine-dash line",
+      "scarborough"
+    ],
+    "priority": "critical",
+    "source": "worldmonitor:geo-hubs/southchinasea"
+  },
+  {
+    "anchors": [
+      "country:YE"
+    ],
+    "keywords": [
+      "yemen",
+      "houthi",
+      "houthis",
+      "sanaa",
+      "aden"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/yemen"
+  },
+  {
+    "anchors": [
+      "country:SY"
+    ],
+    "keywords": [
+      "syria",
+      "syrian",
+      "assad",
+      "damascus",
+      "idlib",
+      "aleppo"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/syria"
+  },
+  {
+    "anchors": [
+      "country:LB"
+    ],
+    "keywords": [
+      "lebanon",
+      "lebanese",
+      "hezbollah",
+      "beirut"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/lebanon"
+  },
+  {
+    "anchors": [
+      "country:SD"
+    ],
+    "keywords": [
+      "sudan",
+      "sudanese",
+      "khartoum",
+      "rsf",
+      "darfur"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/sudan"
+  },
+  {
+    "anchors": [
+      "area:sahel"
+    ],
+    "keywords": [
+      "sahel",
+      "mali",
+      "niger",
+      "burkina faso",
+      "wagner"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/sahel"
+  },
+  {
+    "anchors": [
+      "country:MM"
+    ],
+    "keywords": [
+      "myanmar",
+      "burma",
+      "rohingya",
+      "naypyidaw"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/myanmar"
+  },
+  {
+    "anchors": [
+      "country:IQ"
+    ],
+    "keywords": [
+      "al asad",
+      "ain al-asad",
+      "tikrit",
+      "mosul",
+      "fallujah",
+      "najaf",
+      "karbala"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/iraq-conflict"
+  },
+  {
+    "anchors": [
+      "area:kashmir"
+    ],
+    "keywords": [
+      "kashmir",
+      "srinagar",
+      "line of control"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/kashmir"
+  },
+  {
+    "anchors": [
+      "area:golan-heights"
+    ],
+    "keywords": [
+      "golan",
+      "golan heights"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/golan"
+  },
+  {
+    "anchors": [
+      "chokepoint:strait-of-hormuz"
+    ],
+    "keywords": [
+      "hormuz",
+      "strait of hormuz",
+      "persian gulf"
+    ],
+    "priority": "critical",
+    "source": "worldmonitor:geo-hubs/hormuz"
+  },
+  {
+    "anchors": [
+      "sea:red-sea"
+    ],
+    "keywords": [
+      "red sea",
+      "bab el-mandeb",
+      "bab al-mandab"
+    ],
+    "priority": "critical",
+    "source": "worldmonitor:geo-hubs/redsea"
+  },
+  {
+    "anchors": [
+      "chokepoint:suez-canal"
+    ],
+    "keywords": [
+      "suez",
+      "suez canal"
+    ],
+    "priority": "critical",
+    "source": "worldmonitor:geo-hubs/suez"
+  },
+  {
+    "anchors": [
+      "sea:baltic-sea"
+    ],
+    "keywords": [
+      "baltic",
+      "baltic sea",
+      "kaliningrad",
+      "gotland"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/baltic"
+  },
+  {
+    "anchors": [
+      "sea:arctic-ocean"
+    ],
+    "keywords": [
+      "arctic",
+      "northern sea route",
+      "svalbard"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/arctic"
+  },
+  {
+    "anchors": [
+      "sea:black-sea"
+    ],
+    "keywords": [
+      "black sea",
+      "bosphorus",
+      "sevastopol",
+      "odesa",
+      "odessa"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/blacksea"
+  },
+  {
+    "anchors": [
+      "chokepoint:strait-of-malacca"
+    ],
+    "keywords": [
+      "malacca",
+      "strait of malacca"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/malacca"
+  },
+  {
+    "anchors": [
+      "chokepoint:panama-canal"
+    ],
+    "keywords": [
+      "panama canal",
+      "panama"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/panama"
+  },
+  {
+    "anchors": [
+      "chokepoint:strait-of-gibraltar"
+    ],
+    "keywords": [
+      "gibraltar",
+      "strait of gibraltar"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/gibraltar"
+  },
+  {
+    "anchors": [
+      "facility:un-headquarters"
+    ],
+    "keywords": [
+      "united nations",
+      "security council",
+      "general assembly",
+      "unsc"
+    ],
+    "priority": "critical",
+    "source": "worldmonitor:geo-hubs/un-nyc"
+  },
+  {
+    "anchors": [
+      "facility:nato-headquarters"
+    ],
+    "keywords": [
+      "nato",
+      "north atlantic",
+      "alliance"
+    ],
+    "priority": "critical",
+    "source": "worldmonitor:geo-hubs/nato-hq"
+  },
+  {
+    "anchors": [
+      "facility:iaea-headquarters"
+    ],
+    "keywords": [
+      "iaea",
+      "atomic energy",
+      "nuclear watchdog",
+      "grossi"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/iaea-vienna"
+  },
+  {
+    "anchors": [
+      "facility:ramstein-air-base"
+    ],
+    "keywords": [
+      "ramstein"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/ramstein"
+  },
+  {
+    "anchors": [
+      "facility:incirlik-air-base"
+    ],
+    "keywords": [
+      "incirlik"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/incirlik"
+  },
+  {
+    "anchors": [
+      "facility:diego-garcia"
+    ],
+    "keywords": [
+      "diego garcia"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/diegogarcia"
+  },
+  {
+    "anchors": [
+      "country:GU"
+    ],
+    "keywords": [
+      "guam",
+      "andersen air force base"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/guam"
+  },
+  {
+    "anchors": [
+      "subdivision:JP-47"
+    ],
+    "keywords": [
+      "okinawa",
+      "kadena"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/okinawa"
+  },
+  {
+    "anchors": [
+      "port:USLAX",
+      "port:USLGB"
+    ],
+    "keywords": [
+      "los angeles",
+      "long beach",
+      "port of los angeles",
+      "port of long beach"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/port-la-lb"
+  },
+  {
+    "anchors": [
+      "port:USNYC"
+    ],
+    "keywords": [
+      "port of new york",
+      "port of new jersey",
+      "newark"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/port-ny-nj"
+  },
+  {
+    "anchors": [
+      "port:USSAV"
+    ],
+    "keywords": [
+      "port of savannah",
+      "savannah"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/port-savannah"
+  },
+  {
+    "anchors": [
+      "port:USHOU"
+    ],
+    "keywords": [
+      "port of houston",
+      "houston"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/port-houston"
+  },
+  {
+    "anchors": [
+      "port:USMSY"
+    ],
+    "keywords": [
+      "new orleans"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/port-new-orleans"
+  },
+  {
+    "anchors": [
+      "port:BEANR"
+    ],
+    "keywords": [
+      "antwerp",
+      "port of antwerp",
+      "antwerp-bruges"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/port-antwerp"
+  },
+  {
+    "anchors": [
+      "port:KRPUS"
+    ],
+    "keywords": [
+      "busan",
+      "pusan",
+      "port of busan"
+    ],
+    "priority": "major",
+    "source": "worldmonitor:geo-hubs/port-busan"
+  },
+  {
+    "anchors": [
+      "city:ECUIO"
+    ],
+    "keywords": [
+      "quito",
+      "ecuador",
+      "ecuadorian"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/quito"
+  },
+  {
+    "anchors": [
+      "city:CLSCL"
+    ],
+    "keywords": [
+      "santiago",
+      "chile",
+      "chilean"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/santiago"
+  },
+  {
+    "anchors": [
+      "city:PELIM"
+    ],
+    "keywords": [
+      "lima",
+      "peru",
+      "peruvian"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/lima"
+  },
+  {
+    "anchors": [
+      "city:LYBEN"
+    ],
+    "keywords": [
+      "benghazi"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/benghazi"
+  },
+  {
+    "anchors": [
+      "port:YEHOD"
+    ],
+    "keywords": [
+      "hodeidah",
+      "hudaydah",
+      "hodeida",
+      "ras isa",
+      "salif"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/hodeidah"
+  },
+  {
+    "anchors": [
+      "city:NPKTM"
+    ],
+    "keywords": [
+      "kathmandu",
+      "nepal",
+      "nepali",
+      "nepalese"
+    ],
+    "priority": "notable",
+    "source": "worldmonitor:geo-hubs/kathmandu"
+  }
+]

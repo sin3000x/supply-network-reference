@@ -1,0 +1,15 @@
+{
+  "name": "supply-network-reference",
+  "version": "1.0.0",
+  "description": "Shared canonical geographic anchors, transport lanes, and event schema for supply-chain risk analysis.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "npm run validate && npm run build"
+  },
+  "license": "SEE LICENSE IN LICENSE"
+}

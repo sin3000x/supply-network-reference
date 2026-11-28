@@ -1,0 +1,1570 @@
+[
+  {
+    "id": "port:AEJEA",
+    "kind": "port",
+    "name": {
+      "en": "Jebel Ali",
+      "zh": "杰贝阿里港"
+    },
+    "aliases": [
+      "Jebel Ali Port",
+      "Port of Jebel Ali",
+      "杰贝阿里"
+    ],
+    "country": "AE",
+    "region": "middle-east",
+    "lon": 55.05,
+    "lat": 25,
+    "codes": {
+      "unlocode": "AEJEA"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:AEKHL",
+    "kind": "port",
+    "name": {
+      "en": "Khalifa Port",
+      "zh": "哈利法港"
+    },
+    "aliases": [
+      "Mina Khalifa",
+      "Abu Dhabi Port",
+      "哈利法"
+    ],
+    "country": "AE",
+    "region": "middle-east",
+    "lon": 54.65,
+    "lat": 24.81,
+    "codes": {
+      "unlocode": "AEKHL"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:AEMKH",
+    "kind": "port",
+    "name": {
+      "en": "Sharjah Port",
+      "zh": "沙迦港（哈立德港）"
+    },
+    "aliases": [
+      "Sharjah",
+      "Port Khalid",
+      "沙迦",
+      "哈立德港",
+      "Mina Khalid"
+    ],
+    "country": "AE",
+    "region": "middle-east",
+    "lon": 55.37,
+    "lat": 25.36,
+    "codes": {
+      "unlocode": "AEMKH"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:BEANR",
+    "kind": "port",
+    "name": {
+      "en": "Port of Antwerp",
+      "zh": "安特卫普港"
+    },
+    "aliases": [],
+    "country": "BE",
+    "region": "europe",
+    "lon": 4.4,
+    "lat": 51.26,
+    "codes": {
+      "unlocode": "BEANR"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:BRSSZ",
+    "kind": "port",
+    "name": {
+      "en": "Santos",
+      "zh": "桑托斯港"
+    },
+    "aliases": [],
+    "country": "BR",
+    "region": "south-america",
+    "lon": -46.32,
+    "lat": -23.96,
+    "codes": {
+      "unlocode": "BRSSZ"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:CLSAI",
+    "kind": "port",
+    "name": {
+      "en": "San Antonio (CL)",
+      "zh": "圣安东尼奥港（智利）"
+    },
+    "aliases": [],
+    "country": "CL",
+    "region": "south-america",
+    "lon": -71.62,
+    "lat": -33.59,
+    "codes": {
+      "unlocode": "CLSAI"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:CLVAP",
+    "kind": "port",
+    "name": {
+      "en": "Valparaiso",
+      "zh": "瓦尔帕莱索港"
+    },
+    "aliases": [],
+    "country": "CL",
+    "region": "south-america",
+    "lon": -71.63,
+    "lat": -33.04,
+    "codes": {
+      "unlocode": "CLVAP"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:CNCWN",
+    "kind": "port",
+    "name": {
+      "en": "Chiwan",
+      "zh": "赤湾港"
+    },
+    "aliases": [
+      "Chiwan Port",
+      "赤湾"
+    ],
+    "country": "CN",
+    "region": "east-asia",
+    "lon": 113.89,
+    "lat": 22.47,
+    "codes": {
+      "unlocode": "CNCWN"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:CNDCB",
+    "kind": "port",
+    "name": {
+      "en": "Dachan Bay",
+      "zh": "大铲湾港"
+    },
+    "aliases": [
+      "Da Chan Bay",
+      "Dachanbay",
+      "大铲湾"
+    ],
+    "country": "CN",
+    "region": "east-asia",
+    "lon": 113.86,
+    "lat": 22.53,
+    "codes": {
+      "unlocode": "CNDCB"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:CNMWN",
+    "kind": "port",
+    "name": {
+      "en": "Mawan",
+      "zh": "妈湾港"
+    },
+    "aliases": [
+      "Mawan Port",
+      "妈湾"
+    ],
+    "country": "CN",
+    "region": "east-asia",
+    "lon": 113.88,
+    "lat": 22.49,
+    "codes": {
+      "unlocode": "CNMWN"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:CNNSA",
+    "kind": "port",
+    "name": {
+      "en": "Nansha",
+      "zh": "南沙港"
+    },
+    "aliases": [
+      "Nansha Port",
+      "南沙"
+    ],
+    "country": "CN",
+    "region": "east-asia",
+    "lon": 113.66,
+    "lat": 22.66,
+    "codes": {
+      "unlocode": "CNNSA"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:CNSHK",
+    "kind": "port",
+    "name": {
+      "en": "Shekou",
+      "zh": "蛇口港"
+    },
+    "aliases": [
+      "Shekou Port",
+      "蛇口"
+    ],
+    "country": "CN",
+    "region": "east-asia",
+    "lon": 113.9,
+    "lat": 22.48,
+    "codes": {
+      "unlocode": "CNSHK"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:CNYTN",
+    "kind": "port",
+    "name": {
+      "en": "Yantian",
+      "zh": "盐田港"
+    },
+    "aliases": [
+      "Yantian Port",
+      "盐田"
+    ],
+    "country": "CN",
+    "region": "east-asia",
+    "lon": 114.27,
+    "lat": 22.57,
+    "codes": {
+      "unlocode": "CNYTN"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:COBUN",
+    "kind": "port",
+    "name": {
+      "en": "Buenaventura",
+      "zh": "布埃纳文图拉港"
+    },
+    "aliases": [],
+    "country": "CO",
+    "region": "south-america",
+    "lon": -77.08,
+    "lat": 3.89,
+    "codes": {
+      "unlocode": "COBUN"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:COCTG",
+    "kind": "port",
+    "name": {
+      "en": "Cartagena",
+      "zh": "卡塔赫纳港"
+    },
+    "aliases": [],
+    "country": "CO",
+    "region": "south-america",
+    "lon": -75.53,
+    "lat": 10.39,
+    "codes": {
+      "unlocode": "COCTG"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:DEHAM",
+    "kind": "port",
+    "name": {
+      "en": "Hamburg",
+      "zh": "汉堡港"
+    },
+    "aliases": [],
+    "country": "DE",
+    "region": "europe",
+    "lon": 9.97,
+    "lat": 53.54,
+    "codes": {
+      "unlocode": "DEHAM"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:DJJIB",
+    "kind": "port",
+    "name": {
+      "en": "Port of Djibouti",
+      "zh": "吉布提港"
+    },
+    "aliases": [
+      "Djibouti Port",
+      "Doraleh",
+      "Doraleh Container Terminal",
+      "多哈雷港"
+    ],
+    "country": "DJ",
+    "region": "africa",
+    "lon": 43.13,
+    "lat": 11.6,
+    "codes": {
+      "unlocode": "DJJIB"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:EGALY",
+    "kind": "port",
+    "name": {
+      "en": "Port of Alexandria",
+      "zh": "亚历山大港"
+    },
+    "aliases": [
+      "Alexandria",
+      "Alexandria Port",
+      "Dekheila",
+      "El Dekheila"
+    ],
+    "country": "EG",
+    "region": "middle-east",
+    "lon": 29.88,
+    "lat": 31.19,
+    "codes": {
+      "unlocode": "EGALY"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:EGDAM",
+    "kind": "port",
+    "name": {
+      "en": "Port of Damietta",
+      "zh": "杜姆亚特港"
+    },
+    "aliases": [
+      "Damietta",
+      "Damietta Port",
+      "杜姆亚特"
+    ],
+    "country": "EG",
+    "region": "middle-east",
+    "lon": 31.76,
+    "lat": 31.46,
+    "codes": {
+      "unlocode": "EGDAM"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:EGPSD",
+    "kind": "port",
+    "name": {
+      "en": "Port Said",
+      "zh": "塞得港"
+    },
+    "aliases": [
+      "East Port Said"
+    ],
+    "country": "EG",
+    "region": "middle-east",
+    "lon": 32.31,
+    "lat": 31.26,
+    "codes": {
+      "unlocode": "EGPSD"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:EGSUZ",
+    "kind": "port",
+    "name": {
+      "en": "Port of Suez",
+      "zh": "苏伊士港"
+    },
+    "aliases": [
+      "Suez Port",
+      "Port Tawfik",
+      "Adabiya"
+    ],
+    "country": "EG",
+    "region": "middle-east",
+    "lon": 32.56,
+    "lat": 29.95,
+    "codes": {
+      "unlocode": "EGSUZ"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:ESALG",
+    "kind": "port",
+    "name": {
+      "en": "Algeciras",
+      "zh": "阿尔赫西拉斯港"
+    },
+    "aliases": [],
+    "country": "ES",
+    "region": "europe",
+    "lon": -5.44,
+    "lat": 36.13,
+    "codes": {
+      "unlocode": "ESALG"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:ESBCN",
+    "kind": "port",
+    "name": {
+      "en": "Barcelona",
+      "zh": "巴塞罗那港"
+    },
+    "aliases": [],
+    "country": "ES",
+    "region": "europe",
+    "lon": 2.18,
+    "lat": 41.35,
+    "codes": {
+      "unlocode": "ESBCN"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:ESVLC",
+    "kind": "port",
+    "name": {
+      "en": "Valencia",
+      "zh": "瓦伦西亚港"
+    },
+    "aliases": [],
+    "country": "ES",
+    "region": "europe",
+    "lon": -0.32,
+    "lat": 39.44,
+    "codes": {
+      "unlocode": "ESVLC"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:GBFXT",
+    "kind": "port",
+    "name": {
+      "en": "Felixstowe",
+      "zh": "费利克斯托港"
+    },
+    "aliases": [],
+    "country": "GB",
+    "region": "europe",
+    "lon": 1.35,
+    "lat": 51.96,
+    "codes": {
+      "unlocode": "GBFXT"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:GBLGP",
+    "kind": "port",
+    "name": {
+      "en": "London Gateway",
+      "zh": "伦敦门户港"
+    },
+    "aliases": [],
+    "country": "GB",
+    "region": "europe",
+    "lon": 0.47,
+    "lat": 51.5,
+    "codes": {
+      "unlocode": "GBLGP"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:GBSOU",
+    "kind": "port",
+    "name": {
+      "en": "Southampton",
+      "zh": "南安普敦港"
+    },
+    "aliases": [],
+    "country": "GB",
+    "region": "europe",
+    "lon": -1.41,
+    "lat": 50.9,
+    "codes": {
+      "unlocode": "GBSOU"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:GRPIR",
+    "kind": "port",
+    "name": {
+      "en": "Piraeus",
+      "zh": "比雷埃夫斯港"
+    },
+    "aliases": [],
+    "country": "GR",
+    "region": "europe",
+    "lon": 23.62,
+    "lat": 37.94,
+    "codes": {
+      "unlocode": "GRPIR"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:HKHKG",
+    "kind": "port",
+    "name": {
+      "en": "Port of Hong Kong (Kwai Tsing)",
+      "zh": "香港港（葵青）"
+    },
+    "aliases": [
+      "Kwai Tsing",
+      "Hong Kong Port",
+      "葵青货柜码头"
+    ],
+    "country": "HK",
+    "region": "east-asia",
+    "lon": 114.12,
+    "lat": 22.34,
+    "codes": {
+      "unlocode": "HKHKG"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:IDBUR",
+    "kind": "port",
+    "name": {
+      "en": "Batam (Batu Ampar)",
+      "zh": "巴淡岛港（Batu Ampar）"
+    },
+    "aliases": [],
+    "country": "ID",
+    "region": "southeast-asia",
+    "lon": 104.01,
+    "lat": 1.16,
+    "codes": {
+      "unlocode": "IDBUR"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:IDTPP",
+    "kind": "port",
+    "name": {
+      "en": "Tanjung Priok",
+      "zh": "丹戎普瑞克港"
+    },
+    "aliases": [],
+    "country": "ID",
+    "region": "southeast-asia",
+    "lon": 106.88,
+    "lat": -6.1,
+    "codes": {
+      "unlocode": "IDTPP"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:ITCVV",
+    "kind": "port",
+    "name": {
+      "en": "Civitavecchia",
+      "zh": "奇维塔韦基亚港"
+    },
+    "aliases": [],
+    "country": "IT",
+    "region": "europe",
+    "lon": 11.79,
+    "lat": 42.09,
+    "codes": {
+      "unlocode": "ITCVV"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:ITGIT",
+    "kind": "port",
+    "name": {
+      "en": "Gioia Tauro",
+      "zh": "焦亚陶罗港"
+    },
+    "aliases": [],
+    "country": "IT",
+    "region": "europe",
+    "lon": 15.9,
+    "lat": 38.43,
+    "codes": {
+      "unlocode": "ITGIT"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:ITGOA",
+    "kind": "port",
+    "name": {
+      "en": "Genoa",
+      "zh": "热那亚港"
+    },
+    "aliases": [
+      "Genova"
+    ],
+    "country": "IT",
+    "region": "europe",
+    "lon": 8.92,
+    "lat": 44.41,
+    "codes": {
+      "unlocode": "ITGOA"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:JOAQJ",
+    "kind": "port",
+    "name": {
+      "en": "Port of Aqaba",
+      "zh": "亚喀巴港"
+    },
+    "aliases": [
+      "Aqaba",
+      "Aqaba Port",
+      "Aqaba Container Terminal",
+      "亚喀巴"
+    ],
+    "country": "JO",
+    "region": "middle-east",
+    "lon": 34.99,
+    "lat": 29.52,
+    "codes": {
+      "unlocode": "JOAQJ"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:JPYOK",
+    "kind": "port",
+    "name": {
+      "en": "Yokohama",
+      "zh": "横滨"
+    },
+    "aliases": [
+      "Tokyo Bay",
+      "Port of Yokohama",
+      "东京湾"
+    ],
+    "country": "JP",
+    "region": "east-asia",
+    "lon": 139.65,
+    "lat": 35.45,
+    "codes": {
+      "unlocode": "JPYOK"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:KRPUS",
+    "kind": "port",
+    "name": {
+      "en": "Port of Busan",
+      "zh": "釜山港"
+    },
+    "aliases": [],
+    "country": "KR",
+    "region": "east-asia",
+    "lon": 129.04,
+    "lat": 35.1,
+    "codes": {
+      "unlocode": "KRPUS"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:KWSAA",
+    "kind": "port",
+    "name": {
+      "en": "Port of Shuaiba",
+      "zh": "科威特舒艾拜港"
+    },
+    "aliases": [
+      "Shuaiba",
+      "Shuaiba Port",
+      "舒艾拜",
+      "舒艾拜港"
+    ],
+    "country": "KW",
+    "region": "middle-east",
+    "lon": 48.16,
+    "lat": 29.04,
+    "codes": {
+      "unlocode": "KWSAA"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:KWSWK",
+    "kind": "port",
+    "name": {
+      "en": "Port of Shuwaikh",
+      "zh": "科威特舒威赫港"
+    },
+    "aliases": [
+      "Shuwaikh",
+      "Shuwaikh Port",
+      "舒威赫"
+    ],
+    "country": "KW",
+    "region": "middle-east",
+    "lon": 47.92,
+    "lat": 29.36,
+    "codes": {
+      "unlocode": "KWSWK"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:MXLZC",
+    "kind": "port",
+    "name": {
+      "en": "Lazaro Cardenas",
+      "zh": "拉萨罗卡德纳斯港"
+    },
+    "aliases": [],
+    "country": "MX",
+    "region": "north-america",
+    "lon": -102.18,
+    "lat": 17.94,
+    "codes": {
+      "unlocode": "MXLZC"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:MXVER",
+    "kind": "port",
+    "name": {
+      "en": "Veracruz",
+      "zh": "韦拉克鲁斯港"
+    },
+    "aliases": [],
+    "country": "MX",
+    "region": "north-america",
+    "lon": -96.13,
+    "lat": 19.2,
+    "codes": {
+      "unlocode": "MXVER"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:MXZLO",
+    "kind": "port",
+    "name": {
+      "en": "Manzanillo (MX)",
+      "zh": "曼萨尼约港"
+    },
+    "aliases": [],
+    "country": "MX",
+    "region": "north-america",
+    "lon": -104.31,
+    "lat": 19.06,
+    "codes": {
+      "unlocode": "MXZLO"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:MYPKG",
+    "kind": "port",
+    "name": {
+      "en": "Port Klang",
+      "zh": "巴生港"
+    },
+    "aliases": [
+      "Klang"
+    ],
+    "country": "MY",
+    "region": "southeast-asia",
+    "lon": 101.39,
+    "lat": 3,
+    "codes": {
+      "unlocode": "MYPKG"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:MYTPP",
+    "kind": "port",
+    "name": {
+      "en": "Tanjung Pelepas",
+      "zh": "丹戎帕拉帕斯港"
+    },
+    "aliases": [
+      "PTP"
+    ],
+    "country": "MY",
+    "region": "southeast-asia",
+    "lon": 103.55,
+    "lat": 1.36,
+    "codes": {
+      "unlocode": "MYTPP"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:NLRTM",
+    "kind": "port",
+    "name": {
+      "en": "Rotterdam",
+      "zh": "鹿特丹港"
+    },
+    "aliases": [],
+    "country": "NL",
+    "region": "europe",
+    "lon": 4.48,
+    "lat": 51.95,
+    "codes": {
+      "unlocode": "NLRTM"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:OMDQM",
+    "kind": "port",
+    "name": {
+      "en": "Port of Duqm",
+      "zh": "杜库姆港"
+    },
+    "aliases": [
+      "Duqm Port",
+      "杜库姆"
+    ],
+    "country": "OM",
+    "region": "middle-east",
+    "lon": 57.71,
+    "lat": 19.67,
+    "codes": {
+      "unlocode": "OMDQM"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:OMSLL",
+    "kind": "port",
+    "name": {
+      "en": "Port of Salalah",
+      "zh": "塞拉莱港"
+    },
+    "aliases": [
+      "Salalah",
+      "Salalah Port",
+      "塞拉莱"
+    ],
+    "country": "OM",
+    "region": "middle-east",
+    "lon": 54,
+    "lat": 16.94,
+    "codes": {
+      "unlocode": "OMSLL"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:OMSTQ",
+    "kind": "port",
+    "name": {
+      "en": "Port Sultan Qaboos",
+      "zh": "马斯喀特港（苏丹卡布斯港）"
+    },
+    "aliases": [
+      "Sultan Qaboos",
+      "Muscat Port",
+      "Port of Muscat",
+      "苏丹卡布斯港"
+    ],
+    "country": "OM",
+    "region": "middle-east",
+    "lon": 58.57,
+    "lat": 23.63,
+    "codes": {
+      "unlocode": "OMSTQ"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:PECHY",
+    "kind": "port",
+    "name": {
+      "en": "Chancay",
+      "zh": "钱凯港"
+    },
+    "aliases": [],
+    "country": "PE",
+    "region": "south-america",
+    "lon": -77.27,
+    "lat": -11.58,
+    "codes": {
+      "unlocode": "PECHY"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:PECLL",
+    "kind": "port",
+    "name": {
+      "en": "Callao",
+      "zh": "卡亚俄港"
+    },
+    "aliases": [],
+    "country": "PE",
+    "region": "south-america",
+    "lon": -77.15,
+    "lat": -12.05,
+    "codes": {
+      "unlocode": "PECLL"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:PHBTG",
+    "kind": "port",
+    "name": {
+      "en": "Batangas",
+      "zh": "八打雁港"
+    },
+    "aliases": [],
+    "country": "PH",
+    "region": "southeast-asia",
+    "lon": 121.05,
+    "lat": 13.75,
+    "codes": {
+      "unlocode": "PHBTG"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:PHMNL",
+    "kind": "port",
+    "name": {
+      "en": "Port of Manila",
+      "zh": "马尼拉港"
+    },
+    "aliases": [],
+    "country": "PH",
+    "region": "southeast-asia",
+    "lon": 120.96,
+    "lat": 14.59,
+    "codes": {
+      "unlocode": "PHMNL"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:PLGDN",
+    "kind": "port",
+    "name": {
+      "en": "Gdansk",
+      "zh": "格但斯克港"
+    },
+    "aliases": [
+      "Gdańsk"
+    ],
+    "country": "PL",
+    "region": "europe",
+    "lon": 18.67,
+    "lat": 54.4,
+    "codes": {
+      "unlocode": "PLGDN"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:QAHMD",
+    "kind": "port",
+    "name": {
+      "en": "Hamad Port",
+      "zh": "哈马德港"
+    },
+    "aliases": [
+      "Hamad"
+    ],
+    "country": "QA",
+    "region": "middle-east",
+    "lon": 51.61,
+    "lat": 25.03,
+    "codes": {
+      "unlocode": "QAHMD"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:RULED",
+    "kind": "port",
+    "name": {
+      "en": "St Petersburg",
+      "zh": "圣彼得堡港"
+    },
+    "aliases": [],
+    "country": "RU",
+    "region": "europe",
+    "lon": 30.22,
+    "lat": 59.89,
+    "codes": {
+      "unlocode": "RULED"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:RUNVS",
+    "kind": "port",
+    "name": {
+      "en": "Novorossiysk",
+      "zh": "新罗西斯克港"
+    },
+    "aliases": [],
+    "country": "RU",
+    "region": "europe",
+    "lon": 37.78,
+    "lat": 44.72,
+    "codes": {
+      "unlocode": "RUNVS"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:RUVYP",
+    "kind": "port",
+    "name": {
+      "en": "Vostochny",
+      "zh": "东方港"
+    },
+    "aliases": [
+      "Vostochny Port",
+      "Nakhodka",
+      "Vladivostok"
+    ],
+    "country": "RU",
+    "region": "europe",
+    "lon": 133.07,
+    "lat": 42.73,
+    "codes": {
+      "unlocode": "RUVYP"
+    },
+    "basis": "reference",
+    "note": "Represents the Vladivostok/Nakhodka gateway; coordinates are Vostochny."
+  },
+  {
+    "id": "port:SADMM",
+    "kind": "port",
+    "name": {
+      "en": "Dammam (King Abdulaziz Port)",
+      "zh": "达曼港"
+    },
+    "aliases": [
+      "Dammam",
+      "Dammam Port",
+      "King Abdulaziz Port",
+      "达曼"
+    ],
+    "country": "SA",
+    "region": "middle-east",
+    "lon": 50.19,
+    "lat": 26.47,
+    "codes": {
+      "unlocode": "SADMM"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:SAJED",
+    "kind": "port",
+    "name": {
+      "en": "Jeddah Islamic Port",
+      "zh": "吉达港"
+    },
+    "aliases": [
+      "Jeddah",
+      "Jeddah Port",
+      "吉达"
+    ],
+    "country": "SA",
+    "region": "middle-east",
+    "lon": 39.17,
+    "lat": 21.49,
+    "codes": {
+      "unlocode": "SAJED"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:SAJUB",
+    "kind": "port",
+    "name": {
+      "en": "Jubail Commercial Port",
+      "zh": "朱拜勒港"
+    },
+    "aliases": [
+      "Jubail",
+      "Jubail Port",
+      "King Fahd Industrial Port",
+      "朱拜勒"
+    ],
+    "country": "SA",
+    "region": "middle-east",
+    "lon": 49.68,
+    "lat": 27.01,
+    "codes": {
+      "unlocode": "SAJUB"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:SAYNB",
+    "kind": "port",
+    "name": {
+      "en": "Yanbu Commercial Port",
+      "zh": "延布港"
+    },
+    "aliases": [
+      "Yanbu",
+      "Yanbu Port",
+      "延布"
+    ],
+    "country": "SA",
+    "region": "middle-east",
+    "lon": 38.06,
+    "lat": 24.08,
+    "codes": {
+      "unlocode": "SAYNB"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:SGSIN",
+    "kind": "port",
+    "name": {
+      "en": "Port of Singapore",
+      "zh": "新加坡港（转运）"
+    },
+    "aliases": [],
+    "country": "SG",
+    "region": "southeast-asia",
+    "lon": 103.78,
+    "lat": 1.26,
+    "codes": {
+      "unlocode": "SGSIN"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:SIKOP",
+    "kind": "port",
+    "name": {
+      "en": "Koper",
+      "zh": "科佩尔港"
+    },
+    "aliases": [],
+    "country": "SI",
+    "region": "europe",
+    "lon": 13.73,
+    "lat": 45.55,
+    "codes": {
+      "unlocode": "SIKOP"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:SOBBO",
+    "kind": "port",
+    "name": {
+      "en": "Port of Berbera",
+      "zh": "柏培拉港"
+    },
+    "aliases": [
+      "Berbera",
+      "Berbera Port",
+      "柏培拉"
+    ],
+    "country": "SO",
+    "region": "africa",
+    "lon": 45.01,
+    "lat": 10.44,
+    "codes": {
+      "unlocode": "SOBBO"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:THBKK",
+    "kind": "port",
+    "name": {
+      "en": "Bangkok Port",
+      "zh": "曼谷港"
+    },
+    "aliases": [
+      "Khlong Toei"
+    ],
+    "country": "TH",
+    "region": "southeast-asia",
+    "lon": 100.57,
+    "lat": 13.7,
+    "codes": {
+      "unlocode": "THBKK"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:THLCH",
+    "kind": "port",
+    "name": {
+      "en": "Laem Chabang",
+      "zh": "林查班港"
+    },
+    "aliases": [],
+    "country": "TH",
+    "region": "southeast-asia",
+    "lon": 100.88,
+    "lat": 13.08,
+    "codes": {
+      "unlocode": "THLCH"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:TRAMR",
+    "kind": "port",
+    "name": {
+      "en": "Istanbul Port (Ambarli)",
+      "zh": "伊斯坦布尔港（安巴尔勒）"
+    },
+    "aliases": [
+      "Ambarli",
+      "Ambarlı",
+      "安巴尔勒",
+      "Ambarlı Port"
+    ],
+    "country": "TR",
+    "region": "middle-east",
+    "lon": 28.68,
+    "lat": 40.97,
+    "codes": {
+      "unlocode": "TRAMR"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:TRIZM",
+    "kind": "port",
+    "name": {
+      "en": "Port of Izmir",
+      "zh": "伊兹密尔港"
+    },
+    "aliases": [
+      "Izmir",
+      "İzmir",
+      "Izmir Port",
+      "Alsancak",
+      "Aliaga",
+      "伊兹密尔"
+    ],
+    "country": "TR",
+    "region": "middle-east",
+    "lon": 27.14,
+    "lat": 38.44,
+    "codes": {
+      "unlocode": "TRIZM"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:TRMER",
+    "kind": "port",
+    "name": {
+      "en": "Port of Mersin",
+      "zh": "梅尔辛港"
+    },
+    "aliases": [
+      "Mersin",
+      "Mersin Port",
+      "梅尔辛"
+    ],
+    "country": "TR",
+    "region": "middle-east",
+    "lon": 34.65,
+    "lat": 36.8,
+    "codes": {
+      "unlocode": "TRMER"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:USHOU",
+    "kind": "port",
+    "name": {
+      "en": "Port of Houston",
+      "zh": "休斯顿港"
+    },
+    "aliases": [],
+    "country": "US",
+    "region": "north-america",
+    "lon": -95.27,
+    "lat": 29.73,
+    "codes": {
+      "unlocode": "USHOU"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:USLAX",
+    "kind": "port",
+    "name": {
+      "en": "Port of Los Angeles",
+      "zh": "洛杉矶港"
+    },
+    "aliases": [],
+    "country": "US",
+    "region": "north-america",
+    "lon": -118.27,
+    "lat": 33.74,
+    "codes": {
+      "unlocode": "USLAX"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:USLGB",
+    "kind": "port",
+    "name": {
+      "en": "Port of Long Beach",
+      "zh": "长滩港"
+    },
+    "aliases": [],
+    "country": "US",
+    "region": "north-america",
+    "lon": -118.21,
+    "lat": 33.75,
+    "codes": {
+      "unlocode": "USLGB"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:USMSY",
+    "kind": "port",
+    "name": {
+      "en": "Port of New Orleans",
+      "zh": "新奥尔良港"
+    },
+    "aliases": [],
+    "country": "US",
+    "region": "north-america",
+    "lon": -90.07,
+    "lat": 29.95,
+    "codes": {
+      "unlocode": "USMSY"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:USNYC",
+    "kind": "port",
+    "name": {
+      "en": "Port of New York and New Jersey",
+      "zh": "纽约/新泽西港"
+    },
+    "aliases": [],
+    "country": "US",
+    "region": "north-america",
+    "lon": -74.15,
+    "lat": 40.67,
+    "codes": {
+      "unlocode": "USNYC"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:USSAV",
+    "kind": "port",
+    "name": {
+      "en": "Port of Savannah",
+      "zh": "萨凡纳港"
+    },
+    "aliases": [],
+    "country": "US",
+    "region": "north-america",
+    "lon": -81.15,
+    "lat": 32.13,
+    "codes": {
+      "unlocode": "USSAV"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:YEHOD",
+    "kind": "port",
+    "name": {
+      "en": "Port of Hodeidah",
+      "zh": "荷台达港"
+    },
+    "aliases": [],
+    "country": "YE",
+    "region": "middle-east",
+    "lon": 42.9545,
+    "lat": 14.7978,
+    "codes": {
+      "unlocode": "YEHOD"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:ZACPT",
+    "kind": "port",
+    "name": {
+      "en": "Port of Cape Town",
+      "zh": "开普敦港"
+    },
+    "aliases": [
+      "Cape Town",
+      "Cape Town Port",
+      "开普敦"
+    ],
+    "country": "ZA",
+    "region": "southern-africa",
+    "lon": 18.43,
+    "lat": -33.91,
+    "codes": {
+      "unlocode": "ZACPT"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:ZADUR",
+    "kind": "port",
+    "name": {
+      "en": "Port of Durban",
+      "zh": "德班港"
+    },
+    "aliases": [
+      "Durban",
+      "Durban Port",
+      "德班"
+    ],
+    "country": "ZA",
+    "region": "southern-africa",
+    "lon": 31.03,
+    "lat": -29.87,
+    "codes": {
+      "unlocode": "ZADUR"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:ZAPLZ",
+    "kind": "port",
+    "name": {
+      "en": "Port Elizabeth (Gqeberha)",
+      "zh": "伊丽莎白港（格贝哈港）"
+    },
+    "aliases": [
+      "Gqeberha",
+      "伊丽莎白港",
+      "格贝哈港"
+    ],
+    "country": "ZA",
+    "region": "southern-africa",
+    "lon": 25.63,
+    "lat": -33.96,
+    "codes": {
+      "unlocode": "ZAPLZ"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "port:ZAZBA",
+    "kind": "port",
+    "name": {
+      "en": "Port of Ngqura",
+      "zh": "恩古拉港（科加港）"
+    },
+    "aliases": [
+      "Ngqura",
+      "Coega",
+      "Coega Port",
+      "恩古拉",
+      "恩古拉港",
+      "科加港"
+    ],
+    "country": "ZA",
+    "region": "southern-africa",
+    "lon": 25.69,
+    "lat": -33.8,
+    "codes": {
+      "unlocode": "ZAZBA"
+    },
+    "basis": "verified"
+  },
+  {
+    "id": "terminal:HKHKG-ACT",
+    "kind": "terminal",
+    "name": {
+      "en": "Asia Container Terminals",
+      "zh": "亚洲国际货柜码头（ACT）"
+    },
+    "aliases": [
+      "Kwai Tsing",
+      "亚洲国际货柜码头",
+      "亚洲货柜码头"
+    ],
+    "country": "HK",
+    "region": "east-asia",
+    "lon": 114.11,
+    "lat": 22.33,
+    "codes": {
+      "unlocode": "HKHKG"
+    },
+    "parent": "port:HKHKG",
+    "basis": "verified"
+  },
+  {
+    "id": "terminal:HKHKG-HIT",
+    "kind": "terminal",
+    "name": {
+      "en": "Hongkong International Terminals",
+      "zh": "香港国际集装箱码头（HIT）"
+    },
+    "aliases": [
+      "Hong Kong International Terminals",
+      "Kwai Tsing",
+      "香港国际集装箱码头",
+      "香港国际货柜码头",
+      "葵青货柜码头"
+    ],
+    "country": "HK",
+    "region": "east-asia",
+    "lon": 114.12,
+    "lat": 22.34,
+    "codes": {
+      "unlocode": "HKHKG"
+    },
+    "parent": "port:HKHKG",
+    "basis": "verified",
+    "note": "Terminal suffix is a local code; UN/LOCODE is the parent port HKHKG."
+  }
+]
