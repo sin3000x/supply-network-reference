@@ -46,14 +46,15 @@
     "kind": "port",
     "name": {
       "en": "Sharjah Port",
-      "zh": "沙迦港（哈立德港）"
+      "zh": "沙迦港"
     },
     "aliases": [
       "Sharjah",
       "Port Khalid",
       "沙迦",
       "哈立德港",
-      "Mina Khalid"
+      "Mina Khalid",
+      "沙迦港（哈立德港）"
     ],
     "country": "AE",
     "region": "middle-east",
@@ -63,6 +64,21 @@
       "unlocode": "AEMKH"
     },
     "basis": "verified"
+  },
+  {
+    "id": "port:AEPRA",
+    "kind": "port",
+    "name": {
+      "en": "Port Rashid",
+      "zh": "拉希德港"
+    },
+    "country": "AE",
+    "lon": 55.2667,
+    "lat": 25.2357,
+    "codes": {
+      "unlocode": "AEPRA"
+    },
+    "basis": "reference"
   },
   {
     "id": "port:BEANR",
@@ -102,10 +118,13 @@
     "id": "port:CLSAI",
     "kind": "port",
     "name": {
-      "en": "San Antonio (CL)",
-      "zh": "圣安东尼奥港（智利）"
+      "en": "Port of San Antonio",
+      "zh": "圣安东尼奥港"
     },
-    "aliases": [],
+    "aliases": [
+      "San Antonio (CL)",
+      "圣安东尼奥港（智利）"
+    ],
     "country": "CL",
     "region": "south-america",
     "lon": -71.62,
@@ -113,7 +132,8 @@
     "codes": {
       "unlocode": "CLSAI"
     },
-    "basis": "reference"
+    "basis": "reference",
+    "notes": "位于智利。"
   },
   {
     "id": "port:CLVAP",
@@ -174,6 +194,21 @@
     "basis": "verified"
   },
   {
+    "id": "port:CNHUA",
+    "kind": "port",
+    "name": {
+      "en": "Huangpu",
+      "zh": "黄埔港"
+    },
+    "country": "CN",
+    "lon": 113.4344,
+    "lat": 23.0936,
+    "codes": {
+      "unlocode": "CNHUA"
+    },
+    "basis": "reference"
+  },
+  {
     "id": "port:CNMWN",
     "kind": "port",
     "name": {
@@ -214,6 +249,21 @@
     "basis": "verified"
   },
   {
+    "id": "port:CNSHA",
+    "kind": "port",
+    "name": {
+      "en": "Shanghai",
+      "zh": "上海港"
+    },
+    "country": "CN",
+    "lon": 121.4971,
+    "lat": 31.4001,
+    "codes": {
+      "unlocode": "CNSHA"
+    },
+    "basis": "reference"
+  },
+  {
     "id": "port:CNSHK",
     "kind": "port",
     "name": {
@@ -234,6 +284,51 @@
     "basis": "verified"
   },
   {
+    "id": "port:CNTGU",
+    "kind": "port",
+    "name": {
+      "en": "Tanggu",
+      "zh": "塘沽港"
+    },
+    "country": "CN",
+    "lon": 117.39,
+    "lat": 39.01,
+    "codes": {
+      "unlocode": "CNTGU"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:CNXIP",
+    "kind": "port",
+    "name": {
+      "en": "Xingang",
+      "zh": "天津新港"
+    },
+    "country": "CN",
+    "lon": 117.7408,
+    "lat": 38.9797,
+    "codes": {
+      "unlocode": "CNXIP"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:CNYAN",
+    "kind": "port",
+    "name": {
+      "en": "Yangshan",
+      "zh": "洋山港"
+    },
+    "country": "CN",
+    "lon": 122.0691,
+    "lat": 30.6254,
+    "codes": {
+      "unlocode": "CNYAN"
+    },
+    "basis": "reference"
+  },
+  {
     "id": "port:CNYTN",
     "kind": "port",
     "name": {
@@ -252,6 +347,21 @@
       "unlocode": "CNYTN"
     },
     "basis": "verified"
+  },
+  {
+    "id": "port:CNZOS",
+    "kind": "port",
+    "name": {
+      "en": "Zhoushan",
+      "zh": "舟山港"
+    },
+    "country": "CN",
+    "lon": 122.1,
+    "lat": 30.0167,
+    "codes": {
+      "unlocode": "CNZOS"
+    },
+    "basis": "reference"
   },
   {
     "id": "port:COBUN",
@@ -512,6 +622,21 @@
     "basis": "reference"
   },
   {
+    "id": "port:GBTIL",
+    "kind": "port",
+    "name": {
+      "en": "Tilbury",
+      "zh": "蒂尔伯里港"
+    },
+    "country": "GB",
+    "lon": 0.3677,
+    "lat": 51.4525,
+    "codes": {
+      "unlocode": "GBTIL"
+    },
+    "basis": "reference"
+  },
+  {
     "id": "port:GRPIR",
     "kind": "port",
     "name": {
@@ -532,13 +657,16 @@
     "id": "port:HKHKG",
     "kind": "port",
     "name": {
-      "en": "Port of Hong Kong (Kwai Tsing)",
-      "zh": "香港港（葵青）"
+      "en": "Port of Hong Kong",
+      "zh": "香港港"
     },
     "aliases": [
       "Kwai Tsing",
       "Hong Kong Port",
-      "葵青货柜码头"
+      "葵青货柜码头",
+      "葵青",
+      "Port of Hong Kong (Kwai Tsing)",
+      "香港港（葵青）"
     ],
     "country": "HK",
     "region": "east-asia",
@@ -547,22 +675,57 @@
     "codes": {
       "unlocode": "HKHKG"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "notes": "原记录特指葵青港区。"
   },
   {
     "id": "port:IDBUR",
     "kind": "port",
     "name": {
-      "en": "Batam (Batu Ampar)",
-      "zh": "巴淡岛港（Batu Ampar）"
+      "en": "Port of Batam",
+      "zh": "巴淡岛港"
     },
-    "aliases": [],
+    "aliases": [
+      "Batu Ampar",
+      "Batam (Batu Ampar)",
+      "巴淡岛港（Batu Ampar）"
+    ],
     "country": "ID",
     "region": "southeast-asia",
     "lon": 104.01,
     "lat": 1.16,
     "codes": {
       "unlocode": "IDBUR"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:IDKAB",
+    "kind": "port",
+    "name": {
+      "en": "Kabil",
+      "zh": "卡比尔港"
+    },
+    "country": "ID",
+    "lon": 103.999,
+    "lat": 1.1646,
+    "codes": {
+      "unlocode": "IDKAB"
+    },
+    "basis": "reference"
+  },
+  {
+    "id": "port:IDSKP",
+    "kind": "port",
+    "name": {
+      "en": "Sekupang",
+      "zh": "瑟古邦港"
+    },
+    "country": "ID",
+    "lon": 103.9369,
+    "lat": 1.0823,
+    "codes": {
+      "unlocode": "IDSKP"
     },
     "basis": "reference"
   },
@@ -777,10 +940,12 @@
     "id": "port:MXZLO",
     "kind": "port",
     "name": {
-      "en": "Manzanillo (MX)",
+      "en": "Port of Manzanillo",
       "zh": "曼萨尼约港"
     },
-    "aliases": [],
+    "aliases": [
+      "Manzanillo (MX)"
+    ],
     "country": "MX",
     "region": "north-america",
     "lon": -104.31,
@@ -788,7 +953,8 @@
     "codes": {
       "unlocode": "MXZLO"
     },
-    "basis": "reference"
+    "basis": "reference",
+    "notes": "位于墨西哥。"
   },
   {
     "id": "port:MYPKG",
@@ -891,13 +1057,14 @@
     "kind": "port",
     "name": {
       "en": "Port Sultan Qaboos",
-      "zh": "马斯喀特港（苏丹卡布斯港）"
+      "zh": "马斯喀特港"
     },
     "aliases": [
       "Sultan Qaboos",
       "Muscat Port",
       "Port of Muscat",
-      "苏丹卡布斯港"
+      "苏丹卡布斯港",
+      "马斯喀特港（苏丹卡布斯港）"
     ],
     "country": "OM",
     "region": "middle-east",
@@ -1074,14 +1241,14 @@
     "id": "port:SADMM",
     "kind": "port",
     "name": {
-      "en": "Dammam (King Abdulaziz Port)",
+      "en": "King Abdulaziz Port",
       "zh": "达曼港"
     },
     "aliases": [
       "Dammam",
       "Dammam Port",
-      "King Abdulaziz Port",
-      "达曼"
+      "达曼",
+      "Dammam (King Abdulaziz Port)"
     ],
     "country": "SA",
     "region": "middle-east",
@@ -1161,9 +1328,11 @@
     "kind": "port",
     "name": {
       "en": "Port of Singapore",
-      "zh": "新加坡港（转运）"
+      "zh": "新加坡港"
     },
-    "aliases": [],
+    "aliases": [
+      "新加坡港（转运）"
+    ],
     "country": "SG",
     "region": "southeast-asia",
     "lon": 103.78,
@@ -1171,7 +1340,8 @@
     "codes": {
       "unlocode": "SGSIN"
     },
-    "basis": "reference"
+    "basis": "reference",
+    "notes": "线路中用作转运港。"
   },
   {
     "id": "port:SIKOP",
@@ -1251,14 +1421,16 @@
     "id": "port:TRAMR",
     "kind": "port",
     "name": {
-      "en": "Istanbul Port (Ambarli)",
-      "zh": "伊斯坦布尔港（安巴尔勒）"
+      "en": "Istanbul Port",
+      "zh": "伊斯坦布尔港"
     },
     "aliases": [
       "Ambarli",
       "Ambarlı",
       "安巴尔勒",
-      "Ambarlı Port"
+      "Ambarlı Port",
+      "Istanbul Port (Ambarli)",
+      "伊斯坦布尔港（安巴尔勒）"
     ],
     "country": "TR",
     "region": "middle-east",
@@ -1479,13 +1651,14 @@
     "id": "port:ZAPLZ",
     "kind": "port",
     "name": {
-      "en": "Port Elizabeth (Gqeberha)",
-      "zh": "伊丽莎白港（格贝哈港）"
+      "en": "Port Elizabeth",
+      "zh": "伊丽莎白港"
     },
     "aliases": [
       "Gqeberha",
-      "伊丽莎白港",
-      "格贝哈港"
+      "格贝哈港",
+      "Port Elizabeth (Gqeberha)",
+      "伊丽莎白港（格贝哈港）"
     ],
     "country": "ZA",
     "region": "southern-africa",
@@ -1501,15 +1674,15 @@
     "kind": "port",
     "name": {
       "en": "Port of Ngqura",
-      "zh": "恩古拉港（科加港）"
+      "zh": "恩古拉港"
     },
     "aliases": [
       "Ngqura",
       "Coega",
       "Coega Port",
       "恩古拉",
-      "恩古拉港",
-      "科加港"
+      "科加港",
+      "恩古拉港（科加港）"
     ],
     "country": "ZA",
     "region": "southern-africa",
@@ -1525,12 +1698,13 @@
     "kind": "terminal",
     "name": {
       "en": "Asia Container Terminals",
-      "zh": "亚洲国际货柜码头（ACT）"
+      "zh": "亚洲国际货柜码头"
     },
     "aliases": [
       "Kwai Tsing",
-      "亚洲国际货柜码头",
-      "亚洲货柜码头"
+      "亚洲货柜码头",
+      "ACT",
+      "亚洲国际货柜码头（ACT）"
     ],
     "country": "HK",
     "region": "east-asia",
@@ -1547,14 +1721,15 @@
     "kind": "terminal",
     "name": {
       "en": "Hongkong International Terminals",
-      "zh": "香港国际集装箱码头（HIT）"
+      "zh": "香港国际集装箱码头"
     },
     "aliases": [
       "Hong Kong International Terminals",
       "Kwai Tsing",
-      "香港国际集装箱码头",
       "香港国际货柜码头",
-      "葵青货柜码头"
+      "葵青货柜码头",
+      "HIT",
+      "香港国际集装箱码头（HIT）"
     ],
     "country": "HK",
     "region": "east-asia",

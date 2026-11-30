@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "marnetPassage": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^chokepoint:"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "coupledPassages": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^chokepoint:"
+      },
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^chokepoint:"
+        },
+        "minItems": 1,
+        "uniqueItems": true
+      }
+    },
+    "airspaces": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^airspace:"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "firs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Z]{4}$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "boxes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "minLon": {
+                  "type": "number",
+                  "minimum": -180,
+                  "maximum": 180
+                },
+                "maxLon": {
+                  "type": "number",
+                  "minimum": -180,
+                  "maximum": 180
+                },
+                "minLat": {
+                  "type": "number",
+                  "minimum": -90,
+                  "maximum": 90
+                },
+                "maxLat": {
+                  "type": "number",
+                  "minimum": -90,
+                  "maximum": 90
+                }
+              },
+              "required": [
+                "minLon",
+                "maxLon",
+                "minLat",
+                "maxLat"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "firs"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "defaultClosedAirspaces": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^airspace:"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "marnetPassage",
+    "coupledPassages",
+    "airspaces",
+    "defaultClosedAirspaces"
+  ],
+  "additionalProperties": false
+}

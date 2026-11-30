@@ -88,6 +88,7 @@
       "verified_at": { "type": "string", "format": "date" },
       "deprecated": { "type": "boolean" },
       "replaced_by": { "type": "string", "minLength": 3 },
+      "notes": { "type": "string", "minLength": 1 },
       "note": { "type": "string" }
     }
   }

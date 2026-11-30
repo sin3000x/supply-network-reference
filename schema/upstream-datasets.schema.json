@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "type": "string",
+        "pattern": "^[a-z0-9_]+\\.(?:json|geojson|csv)$"
+      },
+      "url": {
+        "type": "string",
+        "pattern": "^https://"
+      },
+      "license": {
+        "type": "string",
+        "minLength": 1
+      },
+      "licenseSource": {
+        "type": "string",
+        "pattern": "^https://"
+      },
+      "purpose": {
+        "type": "string",
+        "minLength": 1
+      },
+      "sha256": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      }
+    },
+    "required": [
+      "name",
+      "url",
+      "license",
+      "licenseSource",
+      "purpose",
+      "sha256"
+    ],
+    "additionalProperties": false
+  },
+  "minItems": 6,
+  "maxItems": 6
+}

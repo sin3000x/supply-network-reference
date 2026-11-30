@@ -24,7 +24,10 @@
       "en": "Dubai",
       "zh": "迪拜"
     },
-    "aliases": [],
+    "aliases": [
+      "迪拜港",
+      "Dubai Port"
+    ],
     "country": "AE",
     "region": "middle-east",
     "lon": 55.27,
@@ -297,7 +300,9 @@
       "zh": "广州"
     },
     "aliases": [
-      "GZ"
+      "GZ",
+      "广州港",
+      "Port of Guangzhou"
     ],
     "country": "CN",
     "region": "east-asia",
@@ -309,13 +314,32 @@
     "basis": "reference"
   },
   {
+    "id": "city:CNNGB",
+    "kind": "city",
+    "name": {
+      "en": "Ningbo",
+      "zh": "宁波"
+    },
+    "country": "CN",
+    "codes": {
+      "unlocode": "CNNGB"
+    },
+    "basis": "reference",
+    "aliases": [
+      "Port of Ningbo-Zhoushan"
+    ]
+  },
+  {
     "id": "city:CNSGH",
     "kind": "city",
     "name": {
       "en": "Shanghai",
       "zh": "上海"
     },
-    "aliases": [],
+    "aliases": [
+      "上海港",
+      "Port of Shanghai"
+    ],
     "country": "CN",
     "region": "east-asia",
     "lon": 121.4737,
@@ -333,7 +357,9 @@
       "zh": "深圳"
     },
     "aliases": [
-      "SZ"
+      "SZ",
+      "深圳港",
+      "Shenzhen Port"
     ],
     "country": "CN",
     "region": "east-asia",
@@ -343,6 +369,22 @@
       "unlocode": "CNSNZ"
     },
     "basis": "reference"
+  },
+  {
+    "id": "city:CNTSN",
+    "kind": "city",
+    "name": {
+      "en": "Tianjin",
+      "zh": "天津"
+    },
+    "country": "CN",
+    "codes": {
+      "unlocode": "CNTSN"
+    },
+    "basis": "reference",
+    "aliases": [
+      "Port of Tianjin"
+    ]
   },
   {
     "id": "city:COBOG",
@@ -551,7 +593,10 @@
       "en": "London",
       "zh": "伦敦"
     },
-    "aliases": [],
+    "aliases": [
+      "伦敦港",
+      "Port of London"
+    ],
     "country": "GB",
     "region": "europe",
     "lon": -0.13,
@@ -643,7 +688,10 @@
       "zh": "巴淡岛"
     },
     "aliases": [
-      "Batam Island"
+      "Batam Island",
+      "巴淡",
+      "巴淡港",
+      "Batam Port"
     ],
     "country": "ID",
     "region": "southeast-asia",
@@ -661,7 +709,10 @@
       "en": "Jakarta",
       "zh": "雅加达"
     },
-    "aliases": [],
+    "aliases": [
+      "雅加达港",
+      "Port of Jakarta"
+    ],
     "country": "ID",
     "region": "southeast-asia",
     "lon": 106.85,
@@ -864,20 +915,6 @@
     },
     "capital": true,
     "basis": "reference"
-  },
-  {
-    "id": "city:jerusalem",
-    "kind": "city",
-    "name": {
-      "en": "Jerusalem",
-      "zh": "耶路撒冷"
-    },
-    "aliases": [],
-    "region": "middle-east",
-    "lon": 35.2137,
-    "lat": 31.7683,
-    "basis": "reference",
-    "note": "No UN/LOCODE is assigned; status is disputed, so no country is set."
   },
   {
     "id": "city:JOAMM",
@@ -1653,5 +1690,19 @@
     },
     "capital": true,
     "basis": "reference"
+  },
+  {
+    "id": "city:jerusalem",
+    "kind": "city",
+    "name": {
+      "en": "Jerusalem",
+      "zh": "耶路撒冷"
+    },
+    "aliases": [],
+    "region": "middle-east",
+    "lon": 35.2137,
+    "lat": 31.7683,
+    "basis": "reference",
+    "note": "No UN/LOCODE is assigned; status is disputed, so no country is set."
   }
 ]

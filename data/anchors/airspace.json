@@ -1,18 +1,31 @@
 [
   {
+    "id": "airspace:gulf-and-saudi",
+    "kind": "airspace",
+    "name": {
+      "en": "Gulf & Saudi airspace",
+      "zh": "海湾与沙特空域"
+    },
+    "lon": 46.5,
+    "lat": 24.0,
+    "basis": "reference"
+  },
+  {
     "id": "airspace:middle-east",
     "kind": "airspace",
     "name": {
       "en": "Middle East airspace",
-      "zh": "中东空域（海湾/伊朗/伊拉克/红海上空）"
+      "zh": "中东空域"
     },
     "aliases": [
-      "Gulf airspace"
+      "Gulf airspace",
+      "中东空域（海湾/伊朗/伊拉克/红海上空）"
     ],
     "region": "middle-east",
     "lon": 46,
     "lat": 28,
-    "basis": "reference"
+    "basis": "reference",
+    "notes": "覆盖海湾、伊朗、伊拉克及红海上空。"
   },
   {
     "id": "airspace:russia",
@@ -29,6 +42,15 @@
     "region": "europe",
     "lon": 50,
     "lat": 58,
+    "basis": "reference"
+  },
+  {
+    "id": "airspace:ukraine",
+    "kind": "airspace",
+    "name": {
+      "en": "Ukraine airspace",
+      "zh": "乌克兰空域"
+    },
     "basis": "reference"
   }
 ]

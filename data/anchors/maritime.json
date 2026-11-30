@@ -25,6 +25,17 @@
     "basis": "reference"
   },
   {
+    "id": "chokepoint:bering-strait",
+    "kind": "chokepoint",
+    "name": {
+      "en": "Bering Strait",
+      "zh": "白令海峡"
+    },
+    "lon": -169.0,
+    "lat": 65.8,
+    "basis": "reference"
+  },
+  {
     "id": "chokepoint:bosporus",
     "kind": "chokepoint",
     "subtype": "strait",
@@ -52,10 +63,11 @@
     "subtype": "cape",
     "name": {
       "en": "Cape of Good Hope",
-      "zh": "好望角（绕行）"
+      "zh": "好望角"
     },
     "aliases": [
-      "Cape route"
+      "Cape route",
+      "好望角（绕行）"
     ],
     "countries": [
       "ZA"
@@ -66,7 +78,8 @@
     "codes": {
       "mrgid": 14799
     },
-    "basis": "reference"
+    "basis": "reference",
+    "notes": "海运备选线路经此绕行。"
   },
   {
     "id": "chokepoint:danish-straits",
@@ -74,12 +87,14 @@
     "subtype": "strait",
     "name": {
       "en": "Danish Straits",
-      "zh": "丹麦海峡/波罗的海入口"
+      "zh": "丹麦海峡"
     },
     "aliases": [
       "Great Belt",
       "Øresund",
-      "Oresund"
+      "Oresund",
+      "波罗的海入口",
+      "丹麦海峡/波罗的海入口"
     ],
     "countries": [
       "DK",
@@ -91,7 +106,8 @@
     "codes": {
       "mrgid": 62630
     },
-    "basis": "reference"
+    "basis": "reference",
+    "notes": "波罗的海入口。"
   },
   {
     "id": "chokepoint:dardanelles",
@@ -119,11 +135,13 @@
     "subtype": "strait",
     "name": {
       "en": "Dover Strait",
-      "zh": "多佛尔海峡/英吉利海峡东口"
+      "zh": "多佛尔海峡"
     },
     "aliases": [
       "English Channel",
-      "Dover"
+      "Dover",
+      "英吉利海峡东口",
+      "多佛尔海峡/英吉利海峡东口"
     ],
     "countries": [
       "GB",
@@ -135,7 +153,8 @@
     "codes": {
       "mrgid": 2375
     },
-    "basis": "reference"
+    "basis": "reference",
+    "notes": "位于英吉利海峡东口。"
   },
   {
     "id": "chokepoint:karimata-strait",
@@ -160,10 +179,12 @@
     "subtype": "strait",
     "name": {
       "en": "Korea Strait",
-      "zh": "朝鲜海峡/对马海峡"
+      "zh": "朝鲜海峡"
     },
     "aliases": [
-      "Tsushima Strait"
+      "Tsushima Strait",
+      "对马海峡",
+      "朝鲜海峡/对马海峡"
     ],
     "countries": [
       "KR",
@@ -182,11 +203,14 @@
     "kind": "chokepoint",
     "subtype": "strait",
     "name": {
-      "en": "Luzon Strait / Bashi Channel",
-      "zh": "巴士海峡/吕宋海峡"
+      "en": "Luzon Strait",
+      "zh": "吕宋海峡"
     },
     "aliases": [
-      "Bashi Channel"
+      "Bashi Channel",
+      "巴士海峡",
+      "Luzon Strait / Bashi Channel",
+      "巴士海峡/吕宋海峡"
     ],
     "countries": [
       "PH",
@@ -198,6 +222,17 @@
     "codes": {
       "mrgid": 4323
     },
+    "basis": "reference"
+  },
+  {
+    "id": "chokepoint:northwest-passage",
+    "kind": "chokepoint",
+    "name": {
+      "en": "Northwest Passage",
+      "zh": "西北航道"
+    },
+    "lon": -95.0,
+    "lat": 74.0,
     "basis": "reference"
   },
   {
@@ -290,6 +325,17 @@
     "codes": {
       "mrgid": 22705
     },
+    "basis": "reference"
+  },
+  {
+    "id": "chokepoint:strait-of-magellan",
+    "kind": "chokepoint",
+    "name": {
+      "en": "Strait of Magellan",
+      "zh": "麦哲伦海峡"
+    },
+    "lon": -70.0,
+    "lat": -55.0,
     "basis": "reference"
   },
   {
@@ -452,10 +498,11 @@
     "kind": "sea",
     "name": {
       "en": "Caspian Sea",
-      "zh": "里海（阿克套–巴库渡运）"
+      "zh": "里海"
     },
     "aliases": [
-      "Transcaspian"
+      "Transcaspian",
+      "里海（阿克套–巴库渡运）"
     ],
     "countries": [
       "RU",
@@ -470,7 +517,8 @@
     "codes": {
       "mrgid": 4282
     },
-    "basis": "reference"
+    "basis": "reference",
+    "notes": "线路经阿克套至巴库渡运。"
   },
   {
     "id": "sea:mediterranean-sea",
@@ -492,11 +540,13 @@
     "id": "sea:north-pacific-ocean",
     "kind": "sea",
     "name": {
-      "en": "North Pacific Ocean (trans-Pacific)",
-      "zh": "北太平洋（跨太平洋航段）"
+      "en": "North Pacific Ocean",
+      "zh": "北太平洋"
     },
     "aliases": [
-      "Pacific"
+      "Pacific",
+      "North Pacific Ocean (trans-Pacific)",
+      "北太平洋（跨太平洋航段）"
     ],
     "region": "western-pacific",
     "lon": 155,
@@ -504,7 +554,8 @@
     "codes": {
       "mrgid": 1908
     },
-    "basis": "reference"
+    "basis": "reference",
+    "notes": "用于标识跨太平洋航段。"
   },
   {
     "id": "sea:pearl-river-estuary",

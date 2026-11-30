@@ -4,11 +4,12 @@
     "kind": "border-crossing",
     "name": {
       "en": "Alashankou",
-      "zh": "阿拉山口口岸（中哈）"
+      "zh": "阿拉山口口岸"
     },
     "aliases": [
       "阿拉山口",
-      "多斯特克"
+      "多斯特克",
+      "阿拉山口口岸（中哈）"
     ],
     "country": "CN",
     "countries": [
@@ -21,18 +22,20 @@
     "codes": {
       "unlocode": "CNAKL"
     },
-    "basis": "reference"
+    "basis": "reference",
+    "notes": "中哈边境口岸。"
   },
   {
     "id": "border-crossing:CNHRS",
     "kind": "border-crossing",
     "name": {
       "en": "Khorgos",
-      "zh": "霍尔果斯口岸（中哈）"
+      "zh": "霍尔果斯口岸"
     },
     "aliases": [
       "霍尔果斯",
-      "Altynkol"
+      "Altynkol",
+      "霍尔果斯口岸（中哈）"
     ],
     "country": "CN",
     "countries": [
@@ -45,18 +48,20 @@
     "codes": {
       "unlocode": "CNHRS"
     },
-    "basis": "reference"
+    "basis": "reference",
+    "notes": "中哈边境口岸。"
   },
   {
     "id": "border-crossing:CNMLX",
     "kind": "border-crossing",
     "name": {
       "en": "Manzhouli",
-      "zh": "满洲里口岸（中俄）"
+      "zh": "满洲里口岸"
     },
     "aliases": [
       "Zabaykalsk",
-      "后贝加尔斯克"
+      "后贝加尔斯克",
+      "满洲里口岸（中俄）"
     ],
     "country": "CN",
     "countries": [
@@ -69,7 +74,63 @@
     "codes": {
       "unlocode": "CNMLX"
     },
-    "basis": "reference"
+    "basis": "reference",
+    "notes": "中俄边境口岸。"
+  },
+  {
+    "id": "border-crossing:PLMAA",
+    "kind": "border-crossing",
+    "name": {
+      "en": "Małaszewicze Border Crossing",
+      "zh": "马拉舍维奇口岸"
+    },
+    "aliases": [
+      "Brest",
+      "布列斯特",
+      "Terespol",
+      "特雷斯波尔口岸",
+      "Malaszewicze",
+      "Malaszewicze / Terespol",
+      "马拉舍维奇/特雷斯波尔口岸（白波）"
+    ],
+    "country": "PL",
+    "countries": [
+      "PL",
+      "BY"
+    ],
+    "region": "europe",
+    "lon": 23.51,
+    "lat": 52.02,
+    "codes": {
+      "unlocode": "PLMAA"
+    },
+    "basis": "reference",
+    "notes": "白俄罗斯与波兰之间的过境通道，旧称并列特雷斯波尔。"
+  },
+  {
+    "id": "border-crossing:RUZBK",
+    "kind": "border-crossing",
+    "name": {
+      "en": "Zabaykalsk Border Crossing",
+      "zh": "后贝加尔斯克口岸"
+    },
+    "aliases": [
+      "Zabaykalsk",
+      "后贝加尔斯克（俄方）"
+    ],
+    "country": "RU",
+    "countries": [
+      "RU",
+      "CN"
+    ],
+    "region": "europe",
+    "lon": 117.33,
+    "lat": 49.65,
+    "codes": {
+      "unlocode": "RUZBK"
+    },
+    "basis": "reference",
+    "notes": "位于中俄边境俄方一侧。"
   },
   {
     "id": "border-crossing:hong-kong-zhuhai-macao-bridge",
@@ -92,61 +153,20 @@
     "basis": "reference"
   },
   {
-    "id": "border-crossing:PLMAA",
-    "kind": "border-crossing",
-    "name": {
-      "en": "Malaszewicze / Terespol",
-      "zh": "马拉舍维奇/特雷斯波尔口岸（白波）"
-    },
-    "aliases": [
-      "Brest",
-      "布列斯特"
-    ],
-    "country": "PL",
-    "countries": [
-      "PL",
-      "BY"
-    ],
-    "region": "europe",
-    "lon": 23.51,
-    "lat": 52.02,
-    "codes": {
-      "unlocode": "PLMAA"
-    },
-    "basis": "reference"
-  },
-  {
-    "id": "border-crossing:RUZBK",
-    "kind": "border-crossing",
-    "name": {
-      "en": "Zabaykalsk",
-      "zh": "后贝加尔斯克（俄方）"
-    },
-    "aliases": [],
-    "country": "RU",
-    "countries": [
-      "RU",
-      "CN"
-    ],
-    "region": "europe",
-    "lon": 117.33,
-    "lat": 49.65,
-    "codes": {
-      "unlocode": "RUZBK"
-    },
-    "basis": "reference"
-  },
-  {
     "id": "border-crossing:shenzhen-hong-kong",
     "kind": "border-crossing",
     "name": {
       "en": "Shenzhen–HK land crossings",
-      "zh": "深港陆路口岸（皇岗/落马洲/深圳湾）"
+      "zh": "深港陆路口岸"
     },
     "aliases": [
       "Lok Ma Chau",
       "Huanggang",
-      "Shenzhen Bay"
+      "Shenzhen Bay",
+      "皇岗",
+      "落马洲",
+      "深圳湾",
+      "深港陆路口岸（皇岗/落马洲/深圳湾）"
     ],
     "countries": [
       "CN",
@@ -155,7 +175,8 @@
     "region": "east-asia",
     "lon": 114.07,
     "lat": 22.52,
-    "basis": "reference"
+    "basis": "reference",
+    "notes": "包括皇岗、落马洲和深圳湾等口岸。"
   },
   {
     "id": "corridor:buenaventura-bogota",
@@ -178,32 +199,38 @@
     "subtype": "rail-road",
     "name": {
       "en": "Dammam–Riyadh corridor",
-      "zh": "达曼–利雅得铁路/公路走廊"
+      "zh": "达曼–利雅得走廊"
     },
-    "aliases": [],
+    "aliases": [
+      "达曼–利雅得铁路/公路走廊"
+    ],
     "country": "SA",
     "region": "middle-east",
     "lon": 48.4,
     "lat": 25.6,
-    "basis": "reference"
+    "basis": "reference",
+    "notes": "包含铁路和公路运输。"
   },
   {
     "id": "corridor:durban-johannesburg-n3",
     "kind": "corridor",
     "subtype": "road",
     "name": {
-      "en": "Durban–Johannesburg N3 corridor",
-      "zh": "德班–约翰内斯堡走廊（N3公路/Transnet铁路）"
+      "en": "Durban–Johannesburg corridor",
+      "zh": "德班–约翰内斯堡走廊"
     },
     "aliases": [
       "N3",
-      "Transnet"
+      "Transnet",
+      "Durban–Johannesburg N3 corridor",
+      "德班–约翰内斯堡走廊（N3公路/Transnet铁路）"
     ],
     "country": "ZA",
     "region": "southern-africa",
     "lon": 29.5,
     "lat": -28,
-    "basis": "reference"
+    "basis": "reference",
+    "notes": "包括 N3 公路及 Transnet 铁路。"
   },
   {
     "id": "corridor:jeddah-riyadh",
@@ -211,29 +238,36 @@
     "subtype": "road",
     "name": {
       "en": "Jeddah–Riyadh land bridge",
-      "zh": "吉达–利雅得陆桥（公路）"
+      "zh": "吉达–利雅得陆桥"
     },
-    "aliases": [],
+    "aliases": [
+      "吉达–利雅得陆桥（公路）"
+    ],
     "country": "SA",
     "region": "middle-east",
     "lon": 42.9,
     "lat": 23.1,
-    "basis": "reference"
+    "basis": "reference",
+    "notes": "此处指公路连接。"
   },
   {
     "id": "corridor:mexico-ports-cdmx",
     "kind": "corridor",
     "subtype": "road",
     "name": {
-      "en": "MX port–CDMX corridor",
-      "zh": "墨西哥港口–墨西哥城公路/铁路走廊"
+      "en": "Mexican ports–Mexico City corridor",
+      "zh": "墨西哥港口–墨西哥城走廊"
     },
-    "aliases": [],
+    "aliases": [
+      "MX port–CDMX corridor",
+      "墨西哥港口–墨西哥城公路/铁路走廊"
+    ],
     "country": "MX",
     "region": "north-america",
     "lon": -101.7,
     "lat": 19.25,
-    "basis": "reference"
+    "basis": "reference",
+    "notes": "包括港口至墨西哥城的公路和铁路连接。"
   },
   {
     "id": "corridor:trans-siberian-railway",
@@ -256,10 +290,13 @@
     "id": "rail-terminal:CNGGZ",
     "kind": "rail-terminal",
     "name": {
-      "en": "Guangzhou (China–Europe rail origin)",
-      "zh": "广州（中欧班列始发）"
+      "en": "Guangzhou Railway Hub",
+      "zh": "广州铁路枢纽"
     },
-    "aliases": [],
+    "aliases": [
+      "Guangzhou (China–Europe rail origin)",
+      "广州（中欧班列始发）"
+    ],
     "country": "CN",
     "region": "east-asia",
     "lon": 113.26,
@@ -267,7 +304,8 @@
     "codes": {
       "unlocode": "CNGGZ"
     },
-    "basis": "reference"
+    "basis": "reference",
+    "notes": "中欧班列始发枢纽。"
   },
   {
     "id": "rail-terminal:DEDUI",

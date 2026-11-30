@@ -313,11 +313,13 @@
     "id": "airport:CRK",
     "kind": "airport",
     "name": {
-      "en": "Clark International Airport / Clark Air Base",
+      "en": "Clark International Airport",
       "zh": "克拉克国际机场"
     },
     "aliases": [
-      "Clark"
+      "Clark",
+      "Clark Air Base",
+      "Clark International Airport / Clark Air Base"
     ],
     "country": "PH",
     "region": "southeast-asia",
@@ -521,11 +523,12 @@
     "id": "airport:GRU",
     "kind": "airport",
     "name": {
-      "en": "São Paulo/Guarulhos–Governor André Franco Montoro International Airport",
+      "en": "São Paulo Guarulhos–Governor André Franco Montoro International Airport",
       "zh": "圣保罗瓜鲁柳斯机场"
     },
     "aliases": [
-      "Guarulhos"
+      "Guarulhos",
+      "São Paulo/Guarulhos–Governor André Franco Montoro International Airport"
     ],
     "country": "BR",
     "region": "south-america",
@@ -964,10 +967,11 @@
     "kind": "airport",
     "name": {
       "en": "Singapore Changi Airport",
-      "zh": "新加坡樟宜机场（转运）"
+      "zh": "新加坡樟宜机场"
     },
     "aliases": [
-      "Changi"
+      "Changi",
+      "新加坡樟宜机场（转运）"
     ],
     "country": "SG",
     "region": "southeast-asia",
@@ -977,7 +981,8 @@
       "iata": "SIN",
       "icao": "WSSS"
     },
-    "basis": "reference"
+    "basis": "reference",
+    "notes": "线路中用作转运机场。"
   },
   {
     "id": "airport:SLL",

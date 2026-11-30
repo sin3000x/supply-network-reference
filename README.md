@@ -8,16 +8,20 @@
 
 ```text
 supply-network-reference/
-├── data/                    # 唯一编辑源（纯 JSON）
+├── data/                    # 参考数据编辑源（JSON / GeoJSON）
 │   ├── anchors/
 │   │   ├── countries.json   # 249 个 ISO 3166-1 国家/地区
-│   │   ├── cities.json      # 92 个主要城市（UN/LOCODE）
-│   │   ├── ports.json       # 82 个港口与码头（UN/LOCODE）
+│   │   ├── cities.json      # 94 个主要城市（UN/LOCODE）
+│   │   ├── ports.json       # 92 个港口与码头（UN/LOCODE）
 │   │   ├── airports.json    # 53 个机场与货运枢纽群（IATA / ICAO）
 │   │   ├── land.json        # 15 个铁路枢纽、陆路口岸与内陆走廊
-│   │   ├── maritime.json    # 26 个海峡咽喉与海域（Marine Regions MRGID）
-│   │   ├── airspace.json    # 2 个关键空域
+│   │   ├── maritime.json    # 29 个海峡咽喉与海域（Marine Regions MRGID）
+│   │   ├── airspace.json    # 4 个关键空域
 │   │   └── places.json      # 13 个行政区划、重点设施与冲突/战略区域
+│   ├── port-groups.json     # 城市锚点到港口锚点列表
+│   ├── topology/           # 咽喉绑定与陆铁走廊
+│   ├── i18n/zh-names.json   # UN/LOCODE 与 IATA 中文名称索引
+│   ├── geo/countries.geojson # 简化国家边界
 │   ├── regions.json         # 13 个供应链地理走廊大区
 │   ├── sites.json           # 32 个供应网络起运/目的端点（3 起运地 + 29 目的地）
 │   └── lanes.json           # 87 条起运→目的线路及各运力方式候选路径
@@ -30,9 +34,11 @@ supply-network-reference/
 │   ├── lane.schema.json
 │   ├── event.schema.json    # 外部风险事件标准输出格式
 │   └── keywords.schema.json
+├── sources/upstream-datasets.json # 上游快照、许可信息、用途和 SHA-256
+├── raw/                     # 已忽略的原始数据缓存
 ├── scripts/
-│   ├── validate.mjs         # 零依赖数据与跨文件引用校验
-│   └── build.mjs            # 生成 dist/ 单文件打包与暴露度清单
+│   ├── validate.mjs         # 数据结构与跨文件引用校验
+│   └── build.mjs            # 生成 dist/ 数据分包与暴露度清单
 └── dist/                    # 构建产物（不入库，随 GitHub Release 发布）
 ```
 
@@ -58,31 +64,35 @@ supply-network-reference/
 - `verified`：已对照真实口岸/业务数据或权威官方编码库核实；
 - `reference`：基于公开常识推断的参考数据。
 
+## 锚点名称
+
+`name.zh` 和 `name.en` 只存地理或设施主名。别名、缩写、另一译名和历史检索名称放在 `aliases`，转运、绕行、边境两侧、运输方式等说明放在可选字符串 `notes`。例如，`rail-terminal:CNGGZ` 的中文主名为「广州铁路枢纽」，中欧班列始发属性记入说明。旧字段 `note` 继续受支持。
+
+校验器在两个语言字段中拒绝半角和全角括号及 `/`。四个中文名采用精确例外：`country:CD` 刚果（金）、`country:CG` 刚果（布）、`country:CC` 科科斯（基林）群岛、`port:USNYC` 纽约/新泽西港。
+
 ## 下游接入方式
 
-推荐使用 **GitHub Release** 锁定版本下载 `dist/` 产物（纯 JSON + CSV，语言无关）：
+每个 Release 的模块文件名为 `supply-network-reference-<tag>-<pack>.tar.gz`。
 
-- `anchors.json`：合并后的全部 532 个地理锚点（单文件，按 ID 排序）；
-- `lanes.json`：87 条线路，已自动计算各运力方式下每个锚点的暴露等级（`must` / `main` / `shared` / `alt_only`）；
-- `watchlist.json` / `watchlist.csv`：按锚点聚合的暴露统计与核心/次要分级；
-- `regions.json`、`sites.json`、`matching/keywords.json`、`manifest.json`（含 SHA-256 校验和）。
+| 分包 | 解压后的内容 |
+|---|---|
+| `core`（默认） | `anchors.json`、`sites.json`、含暴露等级的 `lanes.json`、`regions.json`、`watchlist.json` / `.csv`、`matching/keywords.json`、`port-groups.json`、`schema/`、`manifest.json`（核心数据的字节数和 SHA-256） |
+| `topology` | `topology/chokepoint-bindings.json`、`topology/land-corridors.json`、`i18n/zh-names.json`、`geo/countries.geojson` |
+| `geo-raw` | `raw/` 下的六个原始文件与 `sources/upstream-datasets.json` 来源及校验清单 |
+
+港口组按城市锚点 ID 查找，例如 `groups["city:CNSNZ"]` 返回港口锚点 ID 数组。中文名索引按公开代码查找，每项含 `name` 和 `aliases`；相同代码优先使用已有港口或机场锚点的标准中文名，其次采用公开节点词典。索引也保留来源中的城市端点和非标准历史代码。陆铁边的 `from` / `to` 优先指向核心锚点，其余引用本文件 `nodes[].id`；`viaCoords` 按行进顺序存储经纬度。简化地图保留源文件中的空几何和特殊地区代码。
 
 ### 1. 拉取锁定版本
 
-在下游项目中直接运行（推荐把 `data/supply-network-reference/` 加入 `.gitignore`，只提交版本号或同步脚本）：
+以下命令分别同步核心包、核心与拓扑包，以及全部三个包。目标目录由脚本整体替换，每次传入下游所需的完整包列表。私有仓可通过已认证的 `gh` 下载。
 
 ```bash
-REF_VERSION=v1.0.0
-mkdir -p data/supply-network-reference
-curl -sSL "https://github.com/sin3000x/supply-network-reference/releases/download/${REF_VERSION}/supply-network-reference-${REF_VERSION}.tar.gz" \
-  | tar -xz -C data/supply-network-reference
+./scripts/fetch.sh v1.1.0 data/supply-network-reference
+./scripts/fetch.sh v1.1.0 data/supply-network-reference --packs core,topology
+./scripts/fetch.sh --packs core,topology,geo-raw v1.1.0 data/supply-network-reference
 ```
 
-也可以直接复用本仓提供的 [scripts/fetch.sh](./scripts/fetch.sh)（自动兼容公开仓 `curl` 与私有仓 `gh`）：
-
-```bash
-./scripts/fetch.sh v1.0.0 data/supply-network-reference
-```
+v1.0.0 的位置参数和单包下载仍受支持。新 Release 同时提供旧命名的核心 tar.gz 和 zip。
 
 > 本地同时开发两个仓库时，建议下游支持通过环境变量 `SUPPLY_REF_DIR` 覆盖读取目录（例如 `SUPPLY_REF_DIR=../supply-network-reference/dist`），免去反复发版。
 
@@ -121,12 +131,15 @@ const lanes = JSON.parse(readFileSync(join(refDir, 'lanes.json'), 'utf8'));
 
 ## 本地校验与构建
 
-需要 Node.js 20+（零第三方依赖）：
+需要 Node.js 20+ 与 tar：
 
 ```bash
+npm ci             # 安装锁定版本的 Schema 校验器
 npm run validate   # 校验 JSON 结构、ID 格式、编码规范与跨文件引用完整性
-npm run build      # 生成 dist/ 产物及 manifest.json
-npm test           # 依次执行 validate 与 build
+npm run build      # 生成 core、topology 压缩包及 dist/ 展开数据
+npm test           # 依次执行 validate 与 build，可离线使用已安装的依赖
+node scripts/fetch-upstream.mjs   # 按固定 URL 下载，验证 SHA-256 后写入 raw/
+npm run build -- --packs geo-raw   # 重新验证六个摘要后构建原始包
 ```
 
 ## 版本策略
@@ -138,4 +151,4 @@ npm test           # 依次执行 validate 与 build
 
 ## 许可
 
-见 [LICENSE](./LICENSE)。
+项目许可见 [LICENSE](./LICENSE)。原始数据沿用各自的上游条款，逐项见 [来源清单](./sources/upstream-datasets.json)。其中 `NOASSERTION` 表示上游没有明确给出对应数据文件的独立许可。

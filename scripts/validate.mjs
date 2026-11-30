@@ -1,3 +1,4 @@
+import Ajv2020 from 'ajv/dist/2020.js';
 import { readFileSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -49,6 +50,10 @@ const CODE_PATTERNS = {
 };
 
 const anchorFiles = readdirSync(join(ROOT, 'data/anchors')).filter(f => f.endsWith('.json')).sort();
+const nameExceptions = new Map([
+  ['country:CD', '刚果（金）'], ['country:CG', '刚果（布）'],
+  ['country:CC', '科科斯（基林）群岛'], ['port:USNYC', '纽约/新泽西港'],
+]);
 const anchors = new Map();
 const countryCodes = new Set();
 
@@ -66,6 +71,14 @@ for (const file of anchorFiles) {
     if (!KINDS.has(a.kind)) err(`${ctx}: invalid kind ${a.kind}`);
     if (a.id && a.kind && !a.id.startsWith(`${a.kind}:`)) err(`${ctx}: id prefix does not match kind ${a.kind}`);
     if (!a.name?.en) err(`${ctx}: missing name.en`);
+    for (const lang of ['en', 'zh']) {
+      const name = a.name?.[lang];
+      if (name !== undefined && (typeof name !== 'string' || !name.trim())) err(`${ctx}: invalid name.${lang}`);
+      if (/[()（）/]/u.test(name) && !(lang === 'zh' && nameExceptions.get(a.id) === name)) {
+        err(`${ctx}: annotated or dual name.${lang}: ${name}`);
+      }
+    }
+    if (a.notes !== undefined && (typeof a.notes !== 'string' || !a.notes.trim())) err(`${ctx}: invalid notes`);
     if (!BASIS.has(a.basis)) err(`${ctx}: invalid basis ${a.basis}`);
     if (a.region !== undefined && !regionIds.has(a.region)) err(`${ctx}: unknown region ${a.region}`);
     if (a.lon !== undefined && (typeof a.lon !== 'number' || a.lon < -180 || a.lon > 180)) err(`${ctx}: invalid lon`);
@@ -163,6 +176,69 @@ for (let i = 0; i < keywords.length; i++) {
   for (const aid of k.anchors ?? []) {
     if (!anchors.has(aid)) err(`matching/keywords.json[${i}]: unknown anchor ${aid}`);
   }
+}
+
+const ajv = new Ajv2020();
+function checked(file, schema) {
+  const data = readJson(file);
+  const validate = ajv.compile(readJson(`schema/${schema}.schema.json`));
+  if (!validate(data)) throw new Error(`${file}: ${ajv.errorsText(validate.errors)}`);
+  return data;
+}
+function checkAnchor(id) {
+  if (!anchors.has(id)) err(`unknown anchor reference: ${id}`);
+}
+
+const groups = checked('data/port-groups.json', 'port-groups');
+for (const [city, ports] of Object.entries(groups)) [city, ...ports].forEach(checkAnchor);
+const names = checked('data/i18n/zh-names.json', 'zh-names');
+for (const [code, record] of Object.entries(names)) {
+  const kind = code.length === 3 ? 'airport' : 'port';
+  const canonical = anchors.get(`${kind}:${code}`)?.name.zh;
+  if (canonical && canonical !== record.name) err(`${code}: translation differs from ${kind} anchor`);
+  if (code.length === 5 && !['CS', 'AN'].includes(code.slice(0, 2))) checkAnchor(`country:${code.slice(0, 2)}`);
+  if (record.aliases.includes(record.name)) err(`${code}: duplicate primary translation`);
+}
+const bindings = checked('data/topology/chokepoint-bindings.json', 'chokepoint-bindings');
+Object.keys(bindings.marnetPassage).forEach(checkAnchor);
+Object.keys(bindings.airspaces).forEach(checkAnchor);
+for (const [source, targets] of Object.entries(bindings.coupledPassages)) {
+  for (const id of [source, ...targets]) {
+    if (!Object.hasOwn(bindings.marnetPassage, id)) err(`unbound coupled passage: ${id}`);
+  }
+}
+for (const id of bindings.defaultClosedAirspaces) {
+  if (!Object.hasOwn(bindings.airspaces, id)) err(`missing FIR binding: ${id}`);
+}
+for (const [id, { boxes = [] }] of Object.entries(bindings.airspaces)) {
+  for (const b of boxes) if (b.minLon > b.maxLon || b.minLat > b.maxLat) err(`${id}: inverted airspace box`);
+}
+
+const land = checked('data/topology/land-corridors.json', 'land-corridors');
+const localIds = new Set();
+for (const n of land.nodes) {
+  if (localIds.has(n.id) || n.id.includes(':')) err(`invalid or duplicate local node: ${n.id}`);
+  localIds.add(n.id);
+  if (n.refId) checkAnchor(n.refId);
+  if (!countryCodes.has(n.country)) err(`${n.id}: unknown country ${n.country}`);
+}
+const edges = new Set();
+for (const edge of land.corridors) {
+  if (edges.has(edge.id)) err(`duplicate corridor: ${edge.id}`);
+  edges.add(edge.id);
+  for (const id of [edge.from, edge.to]) if (!localIds.has(id)) checkAnchor(id);
+}
+
+const boundaries = checked('data/geo/countries.geojson', 'countries-geo');
+for (const f of boundaries.features) {
+  const code = f.properties['ISO3166-1-Alpha-2'];
+  if (['-99', 'XK'].includes(code)) continue;
+  const iso3 = anchors.get(`country:${code}`)?.codes.iso3166_alpha3;
+  if (!iso3 || iso3 !== f.properties['ISO3166-1-Alpha-3']) err(`boundary: unknown or inconsistent country codes for ${code}`);
+}
+const upstream = checked('sources/upstream-datasets.json', 'upstream-datasets');
+for (const name of ['marnet_searoute.geojson', 'ports.geojson', 'airports.csv', 'airline_routes.json', 'fir_boundaries.geojson', 'ne_10m_roads.geojson']) {
+  if (!upstream.some(dataset => dataset.name === name)) err(`missing upstream dataset: ${name}`);
 }
 
 if (errors.length) {
