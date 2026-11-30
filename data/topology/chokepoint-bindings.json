@@ -100,6 +100,14 @@
         "UKFV",
         "UKLV",
         "UKOV"
+      ],
+      "boxes": [
+        {
+          "minLon": 23.0,
+          "maxLon": 40.0,
+          "minLat": 45.2,
+          "maxLat": 52.0
+        }
       ]
     }
   },
