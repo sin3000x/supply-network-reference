@@ -96,6 +96,10 @@ v1.0.0 的位置参数和单包下载仍受支持。新 Release 同时提供旧�
 
 > 本地同时开发两个仓库时，建议下游支持通过环境变量 `SUPPLY_REF_DIR` 覆盖读取目录（例如 `SUPPLY_REF_DIR=../supply-network-reference/dist`），免去反复发版。
 
+> **企业内网 / HTTPS 代理环境**：
+> - `scripts/fetch.sh` 使用 `curl`，会自动读取 `HTTP_PROXY` / `HTTPS_PROXY`。如遇代理自签证书校验失败，可通过 `CURL_CA_BUNDLE=/path/to/corp-ca.pem` 指定企业根证书。
+> - 下游若使用 Node.js 24 原生 `fetch` 拉取 Release（或运行本仓 `scripts/fetch-upstream.mjs`），需加上 `NODE_USE_ENV_PROXY=1` 以启用代理环境变量；遇企业自签代理证书时，优先推荐 `NODE_EXTRA_CA_CERTS=/path/to/corp-ca.pem`，临时单次执行也可使用 `NODE_TLS_REJECT_UNAUTHORIZED=0`（勿写入全局环境变量）。
+
 ### 2. Python 读取示例
 
 ```python
