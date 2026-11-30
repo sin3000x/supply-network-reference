@@ -67,16 +67,35 @@ supply-network-reference/
 - `watchlist.json` / `watchlist.csv`：按锚点聚合的暴露统计与核心/次要分级；
 - `regions.json`、`sites.json`、`matching/keywords.json`、`manifest.json`（含 SHA-256 校验和）。
 
-### Python 示例
+### 1. 拉取锁定版本
+
+在下游项目中直接运行（推荐把 `data/supply-network-reference/` 加入 `.gitignore`，只提交版本号或同步脚本）：
+
+```bash
+REF_VERSION=v1.0.0
+mkdir -p data/supply-network-reference
+curl -sSL "https://github.com/sin3000x/supply-network-reference/releases/download/${REF_VERSION}/supply-network-reference-${REF_VERSION}.tar.gz" \
+  | tar -xz -C data/supply-network-reference
+```
+
+也可以直接复用本仓提供的 [scripts/fetch.sh](./scripts/fetch.sh)（自动兼容公开仓 `curl` 与私有仓 `gh`）：
+
+```bash
+./scripts/fetch.sh v1.0.0 data/supply-network-reference
+```
+
+> 本地同时开发两个仓库时，建议下游支持通过环境变量 `SUPPLY_REF_DIR` 覆盖读取目录（例如 `SUPPLY_REF_DIR=../supply-network-reference/dist`），免去反复发版。
+
+### 2. Python 读取示例
 
 ```python
-import json
+import json, os
+from pathlib import Path
 
-with open("dist/anchors.json", encoding="utf-8") as f:
-    anchors = {a["id"]: a for a in json.load(f)}
+REF_DIR = Path(os.getenv("SUPPLY_REF_DIR", "data/supply-network-reference"))
 
-with open("dist/lanes.json", encoding="utf-8") as f:
-    lanes = json.load(f)
+anchors = {a["id"]: a for a in json.loads((REF_DIR / "anchors.json").read_text("utf-8"))}
+lanes = json.loads((REF_DIR / "lanes.json").read_text("utf-8"))
 
 # 查询受霍尔木兹海峡影响的线路
 affected = [
@@ -85,6 +104,19 @@ affected = [
     for mode, data in lane["modes"].items()
     if "chokepoint:strait-of-hormuz" in data["anchor_exposure"]
 ]
+```
+
+### 3. Node.js 读取示例
+
+```js
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+
+const refDir = process.env.SUPPLY_REF_DIR || 'data/supply-network-reference';
+const anchors = new Map(
+  JSON.parse(readFileSync(join(refDir, 'anchors.json'), 'utf8')).map(a => [a.id, a]),
+);
+const lanes = JSON.parse(readFileSync(join(refDir, 'lanes.json'), 'utf8'));
 ```
 
 ## 本地校验与构建

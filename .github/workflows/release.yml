@@ -20,8 +20,8 @@ jobs:
       - name: Package release archive
         run: |
           TAG="${GITHUB_REF_NAME}"
-          tar -czf "supply-network-reference-${TAG}.tar.gz" -C dist .
           cp -r schema dist/schema
+          tar -czf "supply-network-reference-${TAG}.tar.gz" -C dist .
           zip -rq "supply-network-reference-${TAG}.zip" dist
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2
