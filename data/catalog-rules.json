@@ -1,6 +1,7 @@
 {
   "port": {
     "functionCode": "1",
+    "routableRequiresCoordinates": true,
     "tier": {
       "curated": 2,
       "default": 3

@@ -95,6 +95,9 @@
     "isHub": {
       "type": "boolean"
     },
+    "routable": {
+      "type": "boolean"
+    },
     "subdivision": {
       "type": [
         "string",
@@ -223,6 +226,7 @@
     "lat",
     "isMajor",
     "isHub",
+    "routable",
     "subdivision",
     "functions",
     "status",

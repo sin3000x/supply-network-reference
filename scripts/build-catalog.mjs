@@ -210,12 +210,14 @@ function buildPorts() {
 
     const hub = hubs.get(id);
     const isHub = hub?.portTier !== undefined;
+    const routable = rules.port.routableRequiresCoordinates ? port.lon !== null && port.lat !== null : true;
     derived(port, 'portTier', hub?.portTier ?? rules.port.tier[anchor ? 'curated' : 'default'],
       isHub ? topologyPath : rulesPath, isHub);
     derived(port, 'roles', hub?.roles ?? [], hub ? topologyPath : rulesPath, Boolean(hub));
     derived(port, 'chokepointSide', sides.get(id) ?? {}, sides.has(id) ? topologyPath : rulesPath, sides.has(id));
     derived(port, 'isMajor', isHub || Boolean(seaPoint?.major || anchor?.basis === rules.port.majorAnchorBasis), rulesPath);
     derived(port, 'isHub', isHub, isHub ? topologyPath : rulesPath, isHub);
+    derived(port, 'routable', routable, rulesPath);
     return port;
   }).sort(byId);
   return { records, officialIds, seaPoints, repeated, corrections };
@@ -312,7 +314,7 @@ function csvCell(value) {
 }
 
 const csvColumns = {
-  ports: ['unlocode', 'subdivision', 'functions', 'status', 'portTier', 'roles', 'chokepointSide'],
+  ports: ['unlocode', 'routable', 'subdivision', 'functions', 'status', 'portTier', 'roles', 'chokepointSide'],
   airports: ['iata', 'icao', 'municipality', 'sizeClass', 'scheduledService', 'routeCount', 'cargoHub'],
 };
 function catalogCsv(kind, records) {
@@ -367,10 +369,18 @@ export function catalogFiles(catalog, previousDir) {
       [`${pack}/records.json`]: json(records),
       [`${pack}/records.csv`]: catalogCsv(kind, records),
       [`${pack}/by-code.json`]: json(codeIndex(records)),
+      ...(kind === 'ports' ? {
+        [`${pack}/by-routable.json`]: json({
+          true: records.filter(entry => entry.routable).map(entry => entry.id),
+          false: records.filter(entry => !entry.routable).map(entry => entry.id),
+        }),
+      } : {}),
       [`${pack}/schema.json`]: readFileSync(join(root, schemaPath)),
       [`${pack}/rules.json`]: readFileSync(join(root, rulesPath)),
       [`${pack}/sources.json`]: json(locks.filter(({ name }) => (kind === 'ports'
         ? ['ports.geojson', 'unlocode-2025-1.zip'] : ['airports.csv', 'airline_routes.json']).includes(name))),
+      [`${pack}/LICENSE`]: readFileSync(join(root, 'LICENSE')),
+      [`${pack}/NOTICE`]: readFileSync(join(root, 'NOTICE')),
     };
     const previousRecords = previousDir
       ? JSON.parse(readFileSync(join(previousDir, pack, 'records.json'), 'utf8')) : [];

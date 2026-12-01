@@ -5,7 +5,8 @@
     "license": "NOASSERTION (ORNL / Eurostat data; searoute-py code Apache-2.0)",
     "licenseSource": "https://github.com/genthalili/searoute-py#data-sources",
     "purpose": "全球海运航段与通道",
-    "sha256": "699bfecdee086c69768324ae98b49ba8d028a44e064df91e0a1728646bf20374"
+    "sha256": "699bfecdee086c69768324ae98b49ba8d028a44e064df91e0a1728646bf20374",
+    "publishRaw": false
   },
   {
     "name": "ports.geojson",
@@ -13,7 +14,8 @@
     "license": "NOASSERTION (UNECE-derived data; searoute-py code Apache-2.0)",
     "licenseSource": "https://github.com/genthalili/searoute-py#data-sources",
     "purpose": "全球港口位置与 UN/LOCODE",
-    "sha256": "8398cb9554a19cf37f53f932f3842f58fbd94fce4c8e2704c3f5a4205ea5977e"
+    "sha256": "8398cb9554a19cf37f53f932f3842f58fbd94fce4c8e2704c3f5a4205ea5977e",
+    "publishRaw": false
   },
   {
     "name": "airports.csv",
@@ -36,7 +38,7 @@
     "name": "fir_boundaries.geojson",
     "url": "https://raw.githubusercontent.com/vatsimnetwork/vatspy-data-project/40db44c1bf67738cf99bbe38c6b1540a93103bbb/Boundaries.geojson",
     "license": "CC-BY-SA-4.0",
-    "licenseSource": "https://github.com/vatsimnetwork/vatspy-data-project/blob/master/LICENSE",
+    "licenseSource": "https://github.com/vatsimnetwork/vatspy-data-project",
     "purpose": "飞行情报区多边形",
     "sha256": "a3d5c0e0b7c9c27a5cbef3dba9c0153e8efb7ddb163be4072239f1d58d57c85e"
   },
@@ -51,7 +53,7 @@
   {
     "name": "unlocode-2025-1.zip",
     "url": "https://opensource.unicc.org/un/unece/uncefact/vocab-locode/-/jobs/artifacts/2025-1/download?job=package-release",
-    "license": "UNECE UN/LOCODE 2025-1 (see publication and terms)",
+    "license": "CC-BY-4.0 (UN/CEFACT site footer: 'All UN/CEFACT standards are free to use under CC By 4.0 license'; UN/LOCODE /terms body restricts Site Materials to personal non-commercial use without redistribution — non-commercial use only, UNECE attribution retained, raw ZIP not redistributed)",
     "licenseSource": "https://unlocode.unece.org/terms",
     "purpose": "官方港口功能、状态、行政区和后备坐标",
     "sha256": "ad409fc7149b10f98d61190c34d9daf78b78bb8b31464cc66de1a89d09b01b5d",

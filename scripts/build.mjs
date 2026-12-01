@@ -1,7 +1,7 @@
 import { execFileSync } from 'node:child_process';
 import { parseArgs } from 'node:util';
 import { createHash } from 'node:crypto';
-import { copyFileSync, mkdirSync, renameSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, renameSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { gzipSync } from 'node:zlib';
@@ -158,7 +158,6 @@ function buildCore(catalogManifest) {
     ].map(csvCell).join(',')),
   ];
 
-  mkdirSync(join(DIST, 'matching'), { recursive: true });
   const outputs = {
     'port-groups.json': fmt(readJson('data/port-groups.json')),
     'anchors.json': fmt(anchors),
@@ -167,13 +166,17 @@ function buildCore(catalogManifest) {
     'lanes.json': fmt(enrichedLanes),
     'watchlist.json': fmt(watchlist),
     'watchlist.csv': csvLines.join('\n') + '\n',
-    'matching/keywords.json': fmt(keywords),
   };
 
   const files = {};
   for (const [rel, content] of Object.entries(outputs)) {
     writeFileSync(join(DIST, rel), content, 'utf8');
     files[rel] = fileIntegrity(content);
+  }
+  const legalPaths = ['LICENSE', 'NOTICE'];
+  for (const path of legalPaths) {
+    copyFileSync(join(ROOT, path), join(DIST, path));
+    files[path] = fileIntegrity(readFileSync(join(ROOT, path)));
   }
   const schemaPaths = readdirSync(join(ROOT, 'schema'))
     .filter(name => name.endsWith('.schema.json')).sort().map(name => 'schema/' + name);
@@ -210,15 +213,16 @@ function buildCore(catalogManifest) {
   writeFileSync(join(DIST, 'manifest.json'), fmt(manifest), 'utf8');
   mkdirSync(join(DIST, 'schema'), { recursive: true });
   for (const path of schemaPaths) copyFileSync(join(ROOT, path), join(DIST, path));
-  archive('core', DIST, [...Object.keys(outputs), 'manifest.json', ...schemaPaths]);
+  archive('core', DIST, [...Object.keys(outputs), ...legalPaths, 'manifest.json', ...schemaPaths]);
 }
 
 function buildTopology() {
+  for (const path of ['LICENSE', 'NOTICE']) copyFileSync(join(ROOT, path), join(DIST, path));
   for (const path of topologyPaths) {
     mkdirSync(dirname(join(DIST, path)), { recursive: true });
     copyFileSync(join(ROOT, 'data', path), join(DIST, path));
   }
-  archive('topology', DIST, topologyPaths);
+  archive('topology', DIST, ['LICENSE', 'NOTICE', ...topologyPaths]);
 }
 
 function rawPackSources() {
@@ -228,17 +232,21 @@ function rawPackSources() {
 function buildGeoRaw() {
   execFileSync(process.execPath, [join(ROOT, 'scripts/fetch-upstream.mjs'), '--geo-raw', '--verify'], { stdio: 'inherit' });
   const bindings = readJson('data/topology/chokepoint-bindings.json');
-  const passages = new Set(readJson('raw/marnet_searoute.geojson').features.map(f => f.properties.passage));
-  const firs = new Set(readJson('raw/fir_boundaries.geojson').features.map(f => f.properties.id));
-  for (const passage of Object.values(bindings.marnetPassage)) {
-    if (!passages.has(passage)) throw new Error(`Unknown upstream MARNET passage: ${passage}`);
+  if (existsSync(join(ROOT, 'raw/marnet_searoute.geojson'))) {
+    const passages = new Set(readJson('raw/marnet_searoute.geojson').features.map(f => f.properties.passage));
+    for (const passage of Object.values(bindings.marnetPassage)) {
+      if (!passages.has(passage)) throw new Error(`Unknown upstream MARNET passage: ${passage}`);
+    }
   }
+  const firs = new Set(readJson('raw/fir_boundaries.geojson').features.map(f => f.properties.id));
   for (const airspace of Object.values(bindings.airspaces)) {
     for (const fir of airspace.firs) if (!firs.has(fir)) throw new Error(`Unknown upstream FIR: ${fir}`);
   }
   archive('geo-raw', ROOT, [
     ...rawPackSources().map(({ name }) => 'raw/' + name),
     upstreamSourcesPath,
+    'LICENSE',
+    'NOTICE',
   ]);
 }
 

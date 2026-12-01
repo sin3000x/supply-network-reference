@@ -300,8 +300,9 @@ const { errors: catalogErrors, quality } = validateCatalog(generateCatalog(), bo
 errors.push(...catalogErrors);
 writeFiles(join(ROOT, 'dist'), { 'catalog-quality.json': json(quality) });
 for (const kind of catalogKinds) {
-  const { records, chineseNames, chineseNameCoverage, missingCoordinates, missingBoundaries, outsideCountry, nearDuplicates } = quality[kind];
-  console.log(`Catalog ${kind}: ${records} records, ${chineseNames} Chinese names (${chineseNameCoverage}%), `
+  const { records, routable, nonRoutable, chineseNames, chineseNameCoverage, missingCoordinates, missingBoundaries, outsideCountry, nearDuplicates } = quality[kind];
+  const routableNote = kind === 'ports' ? `, ${routable} routable / ${nonRoutable} non-routable` : '';
+  console.log(`Catalog ${kind}: ${records} records${routableNote}, ${chineseNames} Chinese names (${chineseNameCoverage}%), `
     + `${missingCoordinates.length} without coordinates, ${missingBoundaries.length} without country geometry, `
     + `${outsideCountry.length} outside country tolerance, ${nearDuplicates.length} near-duplicate pairs`);
 }

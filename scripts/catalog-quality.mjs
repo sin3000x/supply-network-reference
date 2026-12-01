@@ -90,10 +90,12 @@ export function validateCatalog(catalog, boundaries) {
     const validate = ajv.compile(readJson(`schema/catalog-${singular}.schema.json`));
     const { records } = catalog[kind];
     const missingCoordinates = [];
+    const missingByCountry = new Map();
     const missingBoundaries = [];
     const outsideCountry = [];
     const legacyCodes = [];
     let translated = 0;
+    let routableCount = 0;
     const manual = new Map(readJson(`data/anchors/${kind}.json`)
       .filter(record => record.kind === singular).map(record => [record.id, record]));
     const mandatoryIds = new Set(manual.keys());
@@ -129,9 +131,16 @@ export function validateCatalog(catalog, boundaries) {
         errors.push(`${id}: provenance paths do not match fields`);
       }
       if ((lon === null) !== (lat === null)) errors.push(`${id}: both coordinates must be present or null`);
-      else if (lon === null) missingCoordinates.push(id);
-      else if (!countries.has(country)) missingBoundaries.push({ id, country });
+      else if (lon === null) {
+        missingCoordinates.push(id);
+        missingByCountry.set(country, (missingByCountry.get(country) ?? 0) + 1);
+      } else if (!countries.has(country)) missingBoundaries.push({ id, country });
       else if (!nearCountry(countries.get(country), lon, lat)) outsideCountry.push({ id, country, lon, lat });
+      if (kind === 'ports') {
+        const expectedRoutable = rules.port.routableRequiresCoordinates ? lon !== null && lat !== null : true;
+        if (entry.routable !== expectedRoutable) errors.push(`${id}: routable=${entry.routable} does not match coordinates`);
+        if (entry.routable) routableCount++;
+      }
       if (name.zh) translated++;
     }
     if (kind === 'ports') {
@@ -141,7 +150,16 @@ export function validateCatalog(catalog, boundaries) {
     }
     for (const id of mandatoryIds) errors.push(`Missing curated anchor: ${id}`);
     quality[kind] = {
-      records: records.length, chineseNames: translated,
+      records: records.length,
+      ...(kind === 'ports' ? {
+        routable: routableCount,
+        nonRoutable: records.length - routableCount,
+        missingCoordinatesByCountryTop20: [...missingByCountry.entries()]
+          .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+          .slice(0, 20)
+          .map(([country, count]) => ({ country, count })),
+      } : {}),
+      chineseNames: translated,
       chineseNameCoverage: +(100 * translated / records.length).toFixed(2),
       missingCoordinates, missingBoundaries, outsideCountry, legacyCodes, nearDuplicates: closePairs(records),
     };
