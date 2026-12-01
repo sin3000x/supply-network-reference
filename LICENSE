@@ -42,6 +42,6 @@ Incorporates public standard code lists and geographic references (ISO 3166, UNE
 ## 3. Optional Matching Rules (`matching/keywords.json`) — AGPL-3.0
 
 `matching/keywords.json` is an optional keyword-matching ruleset derived from WorldMonitor `geo-hubs` metadata and is subject to the **GNU Affero General Public License v3.0 (AGPL-3.0)**:
-https://www.gnu.org/licenses/agpl-3.0.en.html
+[LICENSES/AGPL-3.0.txt](./LICENSES/AGPL-3.0.txt) (canonical URL: https://www.gnu.org/licenses/agpl-3.0.en.html)
 
 Starting with v1.3.0, `matching/keywords.json` is **excluded from the `core` release pack** so downstream consumers of `core` do not inadvertently pull in AGPL-3.0 material. If you use or redistribute `matching/keywords.json`, you must comply with AGPL-3.0 and retain upstream attribution.
