@@ -2,7 +2,7 @@
 
 All notable changes to `supply-network-reference` will be documented in this file.
 
-## [1.2.0] - Unreleased
+## [1.2.0] - 2026-11-30
 
 - 在 topology 包新增 `transfer-hubs.json`，记录两级海运枢纽、按优先级排列的港机配对、应急港口角色，以及霍尔木兹海峡、曼德海峡和苏伊士运河的港口侧别。
 - 补充港口与机场锚点、宁波和天津城市坐标、上海港等三个港口的区域与别名，以及 46 个国家和地区的质心。保留既有锚点 ID。
