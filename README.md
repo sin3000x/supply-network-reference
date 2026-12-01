@@ -131,6 +131,7 @@ node scripts/verify-catalog-equivalence.mjs --graph ../multimodal-router/data/co
 | `geo-raw` | 按版本发布的地理原始快照与 `sources/upstream-datasets.json`、`LICENSE`、`NOTICE`。v1.3.0 仅包含许可明确的三个原始文件（`airports.csv`、`fir_boundaries.geojson`、`ne_10m_roads.geojson`） |
 | `catalog-ports`（v1.3.0 起） | `catalog-ports/` 下的港口 JSON、CSV、`by-code.json`、`by-routable.json`、Schema、规则、来源、`LICENSE`、`NOTICE` 与分包清单 |
 | `catalog-airports`（v1.3.0 起） | `catalog-airports/` 下的机场 JSON、CSV、IATA/ICAO 索引、Schema、规则、来源、`LICENSE`、`NOTICE` 与分包清单 |
+| `all`（`supply-network-reference-<tag>-all.zip`，v1.3.1 起） | **一键下载全量包**：含以上全部 5 个分包以及 `catalog-quality.json`、`catalog-diff.json` |
 
 港口组按城市锚点 ID 查找，例如 `groups["city:CNSNZ"]` 返回港口锚点 ID 数组。中文名索引按公开代码查找，每项含 `name` 和 `aliases`；相同代码优先使用已有港口或机场锚点的标准中文名，其次采用公开节点词典。索引也保留来源中的城市端点和非标准历史代码。陆铁边的 `from` / `to` 优先指向核心锚点，其余引用本文件 `nodes[].id`；`viaCoords` 按行进顺序存储经纬度。简化地图保留源文件中的空几何和特殊地区代码。
 

@@ -30,11 +30,40 @@ jobs:
           mkdir -p "$RUNNER_TEMP/compat/dist"
           tar -xzf "dist/$base-core.tar.gz" -C "$RUNNER_TEMP/compat/dist"
           (cd "$RUNNER_TEMP/compat" && zip -qr "$GITHUB_WORKSPACE/dist/$base.zip" dist)
+      - name: Build all-in-one zip and release body
+        run: |
+          tag="$GITHUB_REF_NAME"
+          base="supply-network-reference-$tag"
+          mkdir -p "$RUNNER_TEMP/all/$base"
+          for pack in core topology catalog-ports catalog-airports geo-raw; do
+            tar -xzf "dist/$base-$pack.tar.gz" -C "$RUNNER_TEMP/all/$base"
+          done
+          cp dist/catalog-diff.json dist/catalog-quality.json "$RUNNER_TEMP/all/$base/"
+          (cd "$RUNNER_TEMP/all" && zip -qr "$GITHUB_WORKSPACE/dist/$base-all.zip" "$base")
+          cat > "$RUNNER_TEMP/release-body.md" <<EOF
+          ## 文件下载说明（$tag）
+
+          > 提示：GitHub 自动生成的 \`Source code (zip/tar.gz)\` 仅含源码，**不含**构建后的 CSV/JSON 全量目录。人工直接下载全部数据请选 **\`$base-all.zip\`**。
+
+          | 文件名 | 适用场景 / 包含内容 |
+          |---|---|
+          | **\`$base-all.zip\`** | **推荐一键下载（全量合集）**：包含以下全部 5 个分包的 CSV/JSON/拓扑/底图 + 质量与差异报告 + \`LICENSE\`/\`NOTICE\` |
+          | \`$base-catalog-ports.tar.gz\` | **18,611 个港口全量目录**：\`catalog-ports/records.csv\` / \`records.json\`、\`by-code.json\`、\`by-routable.json\`（含 14,163 个可路由 + 4,448 个无坐标 \`routable: false\`） |
+          | \`$base-catalog-airports.tar.gz\` | **3,244 个机场全量目录**：\`catalog-airports/records.csv\` / \`records.json\`、\`by-code.json\`（100% 含坐标与中文名） |
+          | \`$base-core.tar.gz\` | **核心参考数据**：577 个核心锚点（\`anchors.json\`）、87 条线路（\`lanes.json\`）、站点、\`watchlist.csv\`、\`port-groups.json\`、Schema、\`manifest.json\`（不含 AGPL-3.0 关键词表） |
+          | \`$base-topology.tar.gz\` | **运输拓扑与辅助层**：咽喉绑定、陆铁走廊、中转枢纽（\`transfer-hubs.json\`）、中文名索引（\`i18n/zh-names.json\`）、简化国界（\`geo/countries.geojson\`） |
+          | \`$base-geo-raw.tar.gz\` | **许可明确的原始地理底图**：\`airports.csv\`、\`fir_boundaries.geojson\`、\`ne_10m_roads.geojson\` 与 \`sources/upstream-datasets.json\` |
+          | \`manifest.json\` | 全部分包与构建产物的字节数及 SHA-256 校验清单 |
+          | \`catalog-quality.json\` | 目录质量报告（\`routable\` 统计、按国家缺坐标前 20 位、边界容差、近重复点、中文覆盖率） |
+          | \`catalog-diff.json\` | 目录版本差异报告 |
+          | \`$base.tar.gz\` / \`$base.zip\` | v1.0 兼容包，内容与 \`$base-core.tar.gz\` 相同 |
+          EOF
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2
         with:
           fail_on_unmatched_files: true
           generate_release_notes: true
+          body_path: ${{ runner.temp }}/release-body.md
           files: |
             dist/supply-network-reference-*.tar.gz
             dist/supply-network-reference-*.zip

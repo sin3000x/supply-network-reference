@@ -2,6 +2,11 @@
 
 All notable changes to `supply-network-reference` will be documented in this file.
 
+## [1.3.1] - 2026-11-30
+
+- GitHub Release 新增全量合集包 `supply-network-reference-<tag>-all.zip`，一次性打包全部 5 个分包（`core`、`topology`、`catalog-ports`、`catalog-airports`、`geo-raw`）及质量与差异报告，并在 Release 发布页自动生成逐文件下载说明。
+- 补全 `LICENSES/AGPL-3.0.txt` 完整协议文本并更新 `README.md` 的「这里包含什么数据」总览表与完整目录结构说明。
+
 ## [1.3.0] - 2026-11-30
 
 - 发布独立的 `catalog-ports` 和 `catalog-airports` 分包，包含 JSON、CSV、编码索引和逐字段来源。港口覆盖 UNECE UN/LOCODE 2025-1 的全部港口功能码条目，并保留 searoute 和人工锚点覆盖。机场首版沿用现行路由器的范围。所有既有锚点 ID 均保留。
