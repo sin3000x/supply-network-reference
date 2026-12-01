@@ -17,11 +17,11 @@ jobs:
         with:
           node-version: 22
       - run: npm ci
+      - run: node scripts/fetch-upstream.mjs
       - run: npm test
       - name: Verify tag and build raw asset
         run: |
           test "$GITHUB_REF_NAME" = "v$(node -p "require('./package.json').version")"
-          node scripts/fetch-upstream.mjs
           npm run build -- --packs geo-raw
       - name: Provide v1.0-compatible asset names
         run: |
@@ -39,3 +39,5 @@ jobs:
             dist/supply-network-reference-*.tar.gz
             dist/supply-network-reference-*.zip
             dist/manifest.json
+            dist/catalog-diff.json
+            dist/catalog-quality.json

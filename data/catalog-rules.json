@@ -1,0 +1,160 @@
+{
+  "port": {
+    "functionCode": "1",
+    "tier": {
+      "curated": 2,
+      "default": 3
+    },
+    "majorSourceTier": 1,
+    "majorAnchorBasis": "verified",
+    "legacySourceCodes": {
+      "AUTR0": "searoute 对托雷斯海峡的内部代码",
+      "CLLV0": "searoute 对 Puerto Ventanas 的旧代码",
+      "CLPX0": "searoute 对 Punta Patache 的旧代码",
+      "LYDN0": "searoute 对 Derna 的旧代码"
+    },
+    "sourceCodeCorrections": {
+      "EG": {
+        "unlocode": "EGRAB",
+        "reason": "UNECE 2025-1 将 Ras Budran 标为 EGRAB，修正 searoute 的两位国家码"
+      }
+    }
+  },
+  "airport": {
+    "includedSizeClasses": [
+      "large_airport",
+      "medium_airport"
+    ],
+    "scheduledOnly": true,
+    "requireIata": true,
+    "majorSizeClasses": [
+      "large_airport"
+    ],
+    "curatedIsMajor": true,
+    "cargoHubIata": [
+      "HKG",
+      "PVG",
+      "CAN",
+      "SZX",
+      "EHU",
+      "ICN",
+      "NRT",
+      "TPE",
+      "SIN",
+      "BKK",
+      "DEL",
+      "DXB",
+      "DWC",
+      "DOH",
+      "RUH",
+      "IST",
+      "FRA",
+      "AMS",
+      "LHR",
+      "CDG",
+      "LGG",
+      "LUX",
+      "LEJ",
+      "MXP",
+      "MAD",
+      "ANC",
+      "LAX",
+      "ORD",
+      "JFK",
+      "MIA",
+      "MEM",
+      "CVG",
+      "SDF",
+      "ADD",
+      "NBO",
+      "JNB",
+      "CAI",
+      "GRU",
+      "BOG",
+      "SCL",
+      "MEX"
+    ],
+    "freighterLinks": [
+      ["SZX", "AMS"],
+      ["SZX", "FRA"],
+      ["SZX", "LGG"],
+      ["SZX", "LHR"],
+      ["HKG", "AMS"],
+      ["HKG", "FRA"],
+      ["HKG", "LGG"],
+      ["HKG", "LUX"],
+      ["HKG", "LHR"],
+      ["PVG", "AMS"],
+      ["PVG", "FRA"],
+      ["PVG", "LGG"],
+      ["PVG", "LUX"],
+      ["CAN", "AMS"],
+      ["CAN", "FRA"],
+      ["HKG", "ANC"],
+      ["PVG", "ANC"],
+      ["SZX", "ANC"],
+      ["CAN", "ANC"],
+      ["ICN", "ANC"],
+      ["NRT", "ANC"],
+      ["TPE", "ANC"],
+      ["ANC", "ORD"],
+      ["ANC", "LAX"],
+      ["ANC", "JFK"],
+      ["ANC", "MIA"],
+      ["ANC", "MEM"],
+      ["ANC", "CVG"],
+      ["ANC", "MEX"],
+      ["MIA", "BOG"],
+      ["MIA", "GRU"],
+      ["MIA", "SCL"],
+      ["MIA", "LIM"],
+      ["SZX", "DXB"],
+      ["SZX", "DOH"],
+      ["SZX", "RUH"],
+      ["HKG", "DXB"],
+      ["HKG", "DOH"],
+      ["PVG", "DXB"],
+      ["PVG", "DOH"],
+      ["CAN", "DXB"],
+      ["DXB", "AMS"],
+      ["DXB", "FRA"],
+      ["DXB", "LGG"],
+      ["DXB", "ADD"],
+      ["DXB", "NBO"],
+      ["DXB", "JNB"],
+      ["DOH", "AMS"],
+      ["DOH", "FRA"],
+      ["DOH", "LGG"],
+      ["DOH", "ADD"],
+      ["DOH", "JNB"],
+      ["ADD", "EBB"],
+      ["ADD", "NBO"],
+      ["ADD", "JNB"],
+      ["ADD", "LUN"],
+      ["ADD", "LOS"]
+    ]
+  },
+  "quality": {
+    "countryBoundaryToleranceKm": 35,
+    "nearDuplicateKm": 1,
+    "sampleSize": 10
+  },
+  "previous": {
+    "version": "1.2.0",
+    "hasCatalog": false
+  },
+  "equivalence": {
+    "coordinateToleranceDegrees": 1e-09,
+    "routerPortSnapKm": 200,
+    "routerLegacyUmbrellaCodes": [
+      "CNSZX",
+      "CNCAN"
+    ],
+    "expectedCounts": {
+      "ports": 3395,
+      "airports": 3244
+    },
+    "routerCommit": "5c2ad090887c41fa3cd04c7978289e09443a852a",
+    "acceptedDifferenceSha256": "eb4f626ae392c84ae9019f037f2da0e69d2bd53feb247347cb2452108fe3a22c"
+  }
+}

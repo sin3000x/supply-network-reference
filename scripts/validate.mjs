@@ -2,6 +2,8 @@ import Ajv2020 from 'ajv/dist/2020.js';
 import { readFileSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { generateCatalog, catalogKinds, json, writeFiles } from './build-catalog.mjs';
+import { validateCatalog } from './catalog-quality.mjs';
 
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const readJson = rel => JSON.parse(readFileSync(join(ROOT, rel), 'utf8'));
@@ -290,8 +292,18 @@ for (const f of boundaries.features) {
   if (!iso3 || iso3 !== f.properties['ISO3166-1-Alpha-3']) err(`boundary: unknown or inconsistent country codes for ${code}`);
 }
 const upstream = checked('sources/upstream-datasets.json', 'upstream-datasets');
-for (const name of ['marnet_searoute.geojson', 'ports.geojson', 'airports.csv', 'airline_routes.json', 'fir_boundaries.geojson', 'ne_10m_roads.geojson']) {
+for (const name of ['marnet_searoute.geojson', 'ports.geojson', 'airports.csv', 'airline_routes.json', 'fir_boundaries.geojson', 'ne_10m_roads.geojson', 'unlocode-2025-1.zip']) {
   if (!upstream.some(dataset => dataset.name === name)) err(`missing upstream dataset: ${name}`);
+}
+
+const { errors: catalogErrors, quality } = validateCatalog(generateCatalog(), boundaries);
+errors.push(...catalogErrors);
+writeFiles(join(ROOT, 'dist'), { 'catalog-quality.json': json(quality) });
+for (const kind of catalogKinds) {
+  const { records, chineseNames, chineseNameCoverage, missingCoordinates, missingBoundaries, outsideCountry, nearDuplicates } = quality[kind];
+  console.log(`Catalog ${kind}: ${records} records, ${chineseNames} Chinese names (${chineseNameCoverage}%), `
+    + `${missingCoordinates.length} without coordinates, ${missingBoundaries.length} without country geometry, `
+    + `${outsideCountry.length} outside country tolerance, ${nearDuplicates.length} near-duplicate pairs`);
 }
 
 if (errors.length) {

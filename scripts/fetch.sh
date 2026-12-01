@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# fetch.sh [version] [target_dir] [--packs core,topology,geo-raw]
+# fetch.sh [version] [target_dir] [--packs core,topology,geo-raw,catalog-ports,catalog-airports]
 set -euo pipefail
 repo="${SUPPLY_REF_REPO:-sin3000x/supply-network-reference}"
 packs=core
@@ -14,7 +14,7 @@ done
 version="${pos[0]:-v1.1.0}"
 target="${pos[1]:-data/supply-network-reference}"
 [[ ${#pos[@]} -le 2 && "$version" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]] || exit 2
-[[ "$packs" =~ ^(core|topology|geo-raw)(,(core|topology|geo-raw))*$ ]] || { echo "Invalid packs: $packs" >&2; exit 2; }
+[[ "$packs" =~ ^(core|topology|geo-raw|catalog-ports|catalog-airports)(,(core|topology|geo-raw|catalog-ports|catalog-airports))*$ ]] || { echo "Invalid packs: $packs" >&2; exit 2; }
 parent="$(dirname -- "$target")"
 mkdir -p -- "$parent"
 tmp="$(mktemp -d "$parent/.supply-ref.XXXXXXXX")"

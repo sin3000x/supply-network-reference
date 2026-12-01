@@ -6,7 +6,7 @@
     "properties": {
       "name": {
         "type": "string",
-        "pattern": "^[a-z0-9_]+\\.(?:json|geojson|csv)$"
+        "pattern": "^[a-z0-9_-]+\\.(?:json|geojson|csv|zip)$"
       },
       "url": {
         "type": "string",
@@ -24,6 +24,9 @@
         "type": "string",
         "minLength": 1
       },
+      "publishRaw": {
+        "type": "boolean"
+      },
       "sha256": {
         "type": "string",
         "pattern": "^[0-9a-f]{64}$"
@@ -40,5 +43,5 @@
     "additionalProperties": false
   },
   "minItems": 6,
-  "maxItems": 6
+  "maxItems": 7
 }

@@ -4,12 +4,18 @@ import { createHash } from 'node:crypto';
 import { copyFileSync, mkdirSync, renameSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { gzipSync } from 'node:zlib';
+import { catalogFiles, catalogPacks, generateCatalog, json, writeFiles } from './build-catalog.mjs';
+import { validateCatalog } from './catalog-quality.mjs';
 
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
-const { values } = parseArgs({ options: { packs: { type: 'string', default: 'core,topology' } } });
+const { values } = parseArgs({ options: {
+  packs: { type: 'string', default: ['core', 'topology', ...catalogPacks].join(',') },
+  'previous-dir': { type: 'string' },
+} });
 const packs = new Set(values.packs.split(','));
 for (const pack of packs) {
-  if (!['core', 'topology', 'geo-raw'].includes(pack)) throw new Error(`Unknown pack: ${pack}`);
+  if (!['core', 'topology', 'geo-raw', ...catalogPacks].includes(pack)) throw new Error(`Unknown pack: ${pack}`);
 }
 const DIST = join(ROOT, 'dist');
 const readJson = rel => JSON.parse(readFileSync(join(ROOT, rel), 'utf8'));
@@ -47,7 +53,7 @@ function archive(pack, base, paths) {
   renameSync(tmp, file);
 }
 
-function buildCore() {
+function buildCore(catalogManifest) {
   const regions = readJson('data/regions.json');
   const sites = readJson('data/sites.json');
   const lanes = readJson('data/lanes.json');
@@ -177,7 +183,7 @@ function buildCore() {
   for (const path of topologyPaths) {
     files[path] = fileIntegrity(readFileSync(join(ROOT, 'data', path)));
   }
-  for (const { name, sha256 } of readJson(upstreamSourcesPath)) {
+  for (const { name, sha256 } of rawPackSources()) {
     files['raw/' + name] = { sha256 };
   }
 
@@ -198,7 +204,8 @@ function buildCore() {
       sea_air_pairs: transferHubs.seaAirHubs.reduce((count, hub) => count + hub.ports.length, 0),
       chokepoints_with_port_sides: Object.keys(transferHubs.chokepoints).length,
     },
-    files,
+    files: { ...files, ...catalogManifest.files },
+    ...(Object.keys(catalogManifest.packs).length ? { catalogPacks: catalogManifest.packs } : {}),
   };
   writeFileSync(join(DIST, 'manifest.json'), fmt(manifest), 'utf8');
   mkdirSync(join(DIST, 'schema'), { recursive: true });
@@ -214,8 +221,12 @@ function buildTopology() {
   archive('topology', DIST, topologyPaths);
 }
 
+function rawPackSources() {
+  return readJson(upstreamSourcesPath).filter(({ publishRaw }) => publishRaw !== false);
+}
+
 function buildGeoRaw() {
-  execFileSync(process.execPath, [join(ROOT, 'scripts/fetch-upstream.mjs'), '--verify'], { stdio: 'inherit' });
+  execFileSync(process.execPath, [join(ROOT, 'scripts/fetch-upstream.mjs'), '--geo-raw', '--verify'], { stdio: 'inherit' });
   const bindings = readJson('data/topology/chokepoint-bindings.json');
   const passages = new Set(readJson('raw/marnet_searoute.geojson').features.map(f => f.properties.passage));
   const firs = new Set(readJson('raw/fir_boundaries.geojson').features.map(f => f.properties.id));
@@ -226,13 +237,62 @@ function buildGeoRaw() {
     for (const fir of airspace.firs) if (!firs.has(fir)) throw new Error(`Unknown upstream FIR: ${fir}`);
   }
   archive('geo-raw', ROOT, [
-    ...readJson(upstreamSourcesPath).map(({ name }) => 'raw/' + name),
+    ...rawPackSources().map(({ name }) => 'raw/' + name),
     upstreamSourcesPath,
   ]);
 }
 
+// USTAR headers fix timestamps, owner and permissions independently of the host filesystem.
+function catalogArchive(files) {
+  const blocks = [];
+  for (const [path, content] of Object.entries(files)) {
+    const body = Buffer.from(content);
+    const header = Buffer.alloc(512);
+    if (Buffer.byteLength(path) > 100) throw new Error(`Catalog archive path too long: ${path}`);
+    const octal = (value, offset, width) => header.write(value.toString(8).padStart(width - 1, '0'), offset, width - 1);
+    header.write(path, 0, 100);
+    octal(0o644, 100, 8);
+    octal(0, 108, 8);
+    octal(0, 116, 8);
+    octal(body.length, 124, 12);
+    octal(0, 136, 12);
+    header.fill(32, 148, 156);
+    header.write('0', 156);
+    header.write('ustar', 257);
+    header.write('00', 263);
+    const checksum = header.reduce((sum, byte) => sum + byte, 0);
+    header.write(checksum.toString(8).padStart(6, '0') + '\0 ', 148);
+    blocks.push(header, body, Buffer.alloc((512 - body.length % 512) % 512));
+  }
+  blocks.push(Buffer.alloc(1024));
+  return gzipSync(Buffer.concat(blocks), { level: 9 });
+}
+
+function buildCatalogPacks() {
+  const selected = catalogPacks.filter(pack => packs.has(pack));
+  const result = { packs: {}, files: {} };
+  if (!selected.length) return result;
+
+  const catalog = generateCatalog();
+  const { errors, quality } = validateCatalog(catalog, readJson('data/geo/countries.geojson'));
+  if (errors.length) throw new Error(errors.join('\n'));
+  const { packs: catalogOutputs, diffReport } = catalogFiles(catalog, values['previous-dir']);
+  const outputs = { 'catalog-diff.json': json(diffReport), 'catalog-quality.json': json(quality) };
+  for (const pack of selected) {
+    const archivePath = `${pkg.name}-v${pkg.version}-${pack}.tar.gz`;
+    const files = catalogOutputs[pack];
+    const content = catalogArchive(files);
+    Object.assign(outputs, files, { [archivePath]: content });
+    result.packs[pack] = { archive: archivePath, records: catalog[pack.slice(8)].records.length };
+  }
+  writeFiles(DIST, outputs);
+  result.files = Object.fromEntries(Object.entries(outputs).map(([path, content]) => [path, fileIntegrity(content)]));
+  return result;
+}
+
 mkdirSync(DIST, { recursive: true });
-if (packs.has('core')) buildCore();
+const catalogManifest = buildCatalogPacks();
+if (packs.has('core')) buildCore(catalogManifest);
 if (packs.has('topology')) buildTopology();
 if (packs.has('geo-raw')) buildGeoRaw();
 console.log(`Built v${pkg.version} packs in dist/: ${[...packs].join(', ')}`);

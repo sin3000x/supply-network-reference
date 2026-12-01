@@ -2,6 +2,14 @@
 
 All notable changes to `supply-network-reference` will be documented in this file.
 
+## [1.3.0] - 2026-11-30
+
+- 发布独立的 `catalog-ports` 和 `catalog-airports` 分包，包含 JSON、CSV、编码索引和逐字段来源。港口覆盖 UNECE UN/LOCODE 2025-1 的全部港口功能码条目，并保留 searoute 和人工锚点覆盖。机场首版沿用现行路由器的范围。所有既有锚点 ID 均保留。
+- 海港分级优先用 topology 的显式 1、2 级。其余人工港口为 2 级，公开港口为 3 级。显式分级港口为枢纽，枢纽、`basis=verified` 人工港口和 searoute `t=1` 港口标记为主要港口。
+- 机场公开范围为有定期航班且有 IATA 码的 `large_airport` 和 `medium_airport`。大型机场和人工机场标记为主要机场，货运枢纽取配置中的 IATA 名单。航线字段仅存直连目的地数。
+- 坐标质量校验使用 `data/geo/countries.geojson` 和 35 km 边界容差，同类点间距不超过 1 km 时告警。输出中文名覆盖率、首版差异报告及路由图等价性验证工具。
+- v1.3.0 的 `geo-raw` 发布包移除 `airline_routes.json`。航线快照和 UNECE ZIP 用作锁定的本地构建输入。
+
 ## [1.2.0] - 2026-11-30
 
 - 在 topology 包新增 `transfer-hubs.json`，记录两级海运枢纽、按优先级排列的港机配对、应急港口角色，以及霍尔木兹海峡、曼德海峡和苏伊士运河的港口侧别。
