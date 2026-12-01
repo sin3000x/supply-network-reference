@@ -6,11 +6,18 @@
     "properties": {
       "name": {
         "type": "string",
-        "pattern": "^[a-z0-9_]+\\.(?:json|geojson|csv)$"
+        "pattern": "^[a-z0-9_-]+\\.(?:json|geojson|csv|zip)$"
       },
       "url": {
         "type": "string",
         "pattern": "^https://"
+      },
+      "mirrors": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^https://"
+        }
       },
       "license": {
         "type": "string",
@@ -23,6 +30,9 @@
       "purpose": {
         "type": "string",
         "minLength": 1
+      },
+      "publishRaw": {
+        "type": "boolean"
       },
       "sha256": {
         "type": "string",
@@ -40,5 +50,5 @@
     "additionalProperties": false
   },
   "minItems": 6,
-  "maxItems": 6
+  "maxItems": 7
 }

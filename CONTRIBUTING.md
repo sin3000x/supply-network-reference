@@ -11,5 +11,6 @@
 5. **Run checks locally** before opening a PR:
    ```bash
    npm ci
+   node scripts/fetch-upstream.mjs --catalog
    npm test
    ```

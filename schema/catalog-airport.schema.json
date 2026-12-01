@@ -1,0 +1,198 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Catalog airport",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^airport:([A-Z]{3}|ICAO-[A-Z0-9]{4})$"
+    },
+    "kind": {
+      "const": "airport"
+    },
+    "codes": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "iata": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[A-Z]{3}$"
+        },
+        "icao": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[A-Z0-9]{4}$"
+        }
+      },
+      "required": [
+        "iata",
+        "icao"
+      ]
+    },
+    "name": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "zh": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [
+        "en",
+        "zh"
+      ]
+    },
+    "country": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "lon": {
+      "type": "number",
+      "minimum": -180,
+      "maximum": 180
+    },
+    "lat": {
+      "type": "number",
+      "minimum": -90,
+      "maximum": 90
+    },
+    "isMajor": {
+      "type": "boolean"
+    },
+    "isHub": {
+      "type": "boolean"
+    },
+    "municipality": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "sizeClass": {
+      "enum": [
+        "small_airport",
+        "medium_airport",
+        "large_airport",
+        "heliport",
+        "seaplane_base",
+        "balloonport",
+        "closed",
+        "other",
+        null
+      ]
+    },
+    "scheduledService": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "routeCount": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "cargoHub": {
+      "type": "boolean"
+    },
+    "provenance": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^/"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "source": {
+            "type": "string",
+            "minLength": 1
+          },
+          "curated": {
+            "type": "boolean"
+          },
+          "verifiedAt": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          }
+        },
+        "required": [
+          "source",
+          "curated",
+          "verifiedAt"
+        ]
+      }
+    },
+    "basis": {
+      "enum": [
+        "verified",
+        "reference"
+      ]
+    },
+    "aliases": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "notes": {
+      "type": "string",
+      "minLength": 1
+    },
+    "note": {
+      "type": "string",
+      "minLength": 1
+    },
+    "region": {
+      "type": "string",
+      "minLength": 1
+    },
+    "parent": {
+      "type": "string",
+      "minLength": 1
+    },
+    "deprecated": {
+      "type": "boolean"
+    },
+    "replaced_by": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "id",
+    "kind",
+    "codes",
+    "name",
+    "country",
+    "lon",
+    "lat",
+    "isMajor",
+    "isHub",
+    "municipality",
+    "sizeClass",
+    "scheduledService",
+    "routeCount",
+    "cargoHub",
+    "provenance"
+  ]
+}

@@ -2,6 +2,16 @@
 
 All notable changes to `supply-network-reference` will be documented in this file.
 
+## [1.3.0] - 2026-11-30
+
+- 发布独立的 `catalog-ports` 和 `catalog-airports` 分包，包含 JSON、CSV、编码索引和逐字段来源。港口覆盖 UNECE UN/LOCODE 2025-1 的全部港口功能码条目，并保留 searoute 和人工锚点覆盖。机场首版沿用现行路由器的范围。所有既有锚点 ID 均保留。
+- 港口目录新增 `routable` 布尔字段（规则定义于 `data/catalog-rules.json`），无有效坐标的港口标为 `false`（不删除、不填猜测坐标，仅用于编码查询和名称检索），同步输出至 `records.csv` 的 `routable` 列及 `catalog-ports/by-routable.json` 索引；质量报告 `catalog-quality.json` 新增 `routable` / `nonRoutable` 计数及缺坐标港口按国家分布前 20 位。
+- 海港分级优先用 topology 的显式 1、2 级。其余人工港口为 2 级，公开港口为 3 级。显式分级港口为枢纽，枢纽、`basis=verified` 人工港口和 searoute `t=1` 港口标记为主要港口。
+- 机场公开范围为有定期航班且有 IATA 码的 `large_airport` 和 `medium_airport`。大型机场和人工机场标记为主要机场，货运枢纽取配置中的 IATA 名单。航线字段仅存直连目的地数。
+- 坐标质量校验使用 `data/geo/countries.geojson` 和 35 km 边界容差，同类点间距不超过 1 km 时告警。输出中文名覆盖率、首版差异报告及路由图等价性验证工具。
+- 原始数据可重建性：`scripts/fetch-upstream.mjs` 支持通过 `sources/upstream-datasets.json` 的 `mirrors` 数组或环境变量 `UPSTREAM_MIRROR_BASE_URL` 优先从镜像拉取并在失败时回退官方地址，所有候选源均强制执行 SHA-256 校验。
+- 许可与分发合规治理：在 `sources/upstream-datasets.json`、`LICENSE`、`NOTICE` 及 `README.md` 中明确 UNECE UN/LOCODE 2025-1 署名与非商业范围条款；将 `matching/keywords.json`（AGPL-3.0）从 `core` 发布包中移除；将 `NOASSERTION` 的 `marnet_searoute.geojson`、`ports.geojson`、`airline_routes.json` 与 `unlocode-2025-1.zip` 统一标记为 `publishRaw: false`，`v1.3.0` 的 `geo-raw` 仅包含许可明确的 `airports.csv`、`fir_boundaries.geojson`、`ne_10m_roads.geojson`，所有发布分包均随包附带 `LICENSE` 与 `NOTICE`。
+
 ## [1.2.0] - 2026-11-30
 
 - 在 topology 包新增 `transfer-hubs.json`，记录两级海运枢纽、按优先级排列的港机配对、应急港口角色，以及霍尔木兹海峡、曼德海峡和苏伊士运河的港口侧别。

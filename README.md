@@ -42,6 +42,22 @@ supply-network-reference/
 └── dist/                    # 构建产物（不入库，随 GitHub Release 发布）
 ```
 
+## 全量港口与机场目录
+
+v1.3.0 的港口目录以 UNECE UN/LOCODE 2025-1 全部带港口功能码 `1` 的记录为底，加入锁定的 searoute 港口和人工港口锚点。坐标依次采用人工锚点、searoute 和 UNECE。缺失坐标及未知状态、行政区和中文名用 `null` 表示；`routable` 字段依据 `data/catalog-rules.json` 规则将缺少有效坐标的港口标记为 `false`（不删除记录，也不填入猜测坐标）。**`routable: false` 的港口不能用于路由计算，仅用于 UN/LOCODE 编码查询与名称检索。**官方功能码以数组存储，无法从官方快照获得时用空数组。所有历史锚点 ID 都予以保留，包括指向 `port:EGSUZ` 的废弃别名 `port:EGSUE`。四个 searoute 历史码以显式例外保留，并列入质量报告。
+
+机场首版按现行路由器范围发布，包含具备定期航班和三字 IATA 码的大型及中型机场，以及现有机场锚点。配置放开 IATA 筛选后，符合规模和定期航班规则且只有 ICAO 的记录可使用 `airport:ICAO-<ICAO>`。航线计数按已收录机场之间的不同直连目的地计数，对双向重复航线去重，并计入配置中的货机干线。航线原始文件和 UNECE ZIP 用于本地构建，发行资产仅包含目录和允许分发的地理快照。
+
+`records.json` 按 ID 排序。每个字段用 JSON Pointer 在 `provenance` 中查找来源，例如 `/name/zh`。人工字段标记 `curated: true`，具体核验日期缺失时使用 `verifiedAt: null`。`by-code.json` 按编码体系和代码返回 ID 数组，例如 `iata.PVG`；`catalog-ports/by-routable.json` 按 `true` / `false` 返回可路由与不可路由港口 ID 列表，亦可直接在 `records.csv` 中按 `routable` 列过滤。查到多个 ID 时可据 `deprecated` 及 `replaced_by` 解析。CSV 的数组和对象字段使用 JSON 字符串。
+
+构建前运行 `node scripts/fetch-upstream.mjs`（或 `--catalog`）。针对无官方永久直链的上游文件（如 `unlocode-2025-1.zip`），`scripts/fetch-upstream.mjs` 支持通过 `sources/upstream-datasets.json` 的 `mirrors` 数组或环境变量 `UPSTREAM_MIRROR_BASE_URL` 优先从镜像拉取，失败时回退官方地址，并对所有候选源强制执行 SHA-256 校验。构建要求 Node.js 20+ 和 `unzip`。运行 `npm test` 后，`dist/catalog-quality.json` 列出坐标缺失、`routable` 数量与按国家缺失分布前 20 位、国家边界覆盖不足、边界距离超限和近重复点，以及中文名覆盖率。质量报告使用简化国界，保留岛屿、近海设施等需要人工复核的记录。首版差异报告 `dist/catalog-diff.json` 以 v1.2.0 的空目录为基准。后续版本在规则中设定上一版号，再以 `npm run build -- --previous-dir <解包目录>` 比较经清单校验的上一版数据。
+
+可按指定的路由图执行逐项等价性验证。报告包含港口和机场的 ID、编码、国家和经纬度差异，以及每项归因。退出码为零代表与审定的差异一致。坐标对比容许 `1e-9°` 的浮点误差。
+
+```bash
+node scripts/verify-catalog-equivalence.mjs --graph ../multimodal-router/data/compiled/graph.json
+```
+
 ## 编码规范（ID 契约）
 
 所有地理锚点 ID 统一为 `<kind>:<standard-code-or-slug>` 格式，**ID 一经发布只增不删**（淘汰使用 `deprecated: true` + `replaced_by`）：
@@ -76,15 +92,17 @@ supply-network-reference/
 
 | 分包 | 解压后的内容 |
 |---|---|
-| `core`（默认） | `anchors.json`、`sites.json`、含暴露等级的 `lanes.json`、`regions.json`、`watchlist.json` / `.csv`、`matching/keywords.json`、`port-groups.json`、`schema/`、`manifest.json` |
-| `topology` | `topology/chokepoint-bindings.json`、`topology/land-corridors.json`、`topology/transfer-hubs.json`（v1.2.0 起）、`i18n/zh-names.json`、`geo/countries.geojson` |
-| `geo-raw` | `raw/` 下的六个原始文件与 `sources/upstream-datasets.json` 来源及校验清单 |
+| `core`（默认） | `anchors.json`、`sites.json`、含暴露等级的 `lanes.json`、`regions.json`、`watchlist.json` / `.csv`、`port-groups.json`、`schema/`、`LICENSE`、`NOTICE`、`manifest.json` |
+| `topology` | `topology/chokepoint-bindings.json`、`topology/land-corridors.json`、`topology/transfer-hubs.json`（v1.2.0 起）、`i18n/zh-names.json`、`geo/countries.geojson`、`LICENSE`、`NOTICE` |
+| `geo-raw` | 按版本发布的地理原始快照与 `sources/upstream-datasets.json`、`LICENSE`、`NOTICE`。v1.3.0 仅包含许可明确的三个原始文件（`airports.csv`、`fir_boundaries.geojson`、`ne_10m_roads.geojson`） |
+| `catalog-ports`（v1.3.0 起） | `catalog-ports/` 下的港口 JSON、CSV、`by-code.json`、`by-routable.json`、Schema、规则、来源、`LICENSE`、`NOTICE` 与分包清单 |
+| `catalog-airports`（v1.3.0 起） | `catalog-airports/` 下的机场 JSON、CSV、IATA/ICAO 索引、Schema、规则、来源、`LICENSE`、`NOTICE` 与分包清单 |
 
 港口组按城市锚点 ID 查找，例如 `groups["city:CNSNZ"]` 返回港口锚点 ID 数组。中文名索引按公开代码查找，每项含 `name` 和 `aliases`；相同代码优先使用已有港口或机场锚点的标准中文名，其次采用公开节点词典。索引也保留来源中的城市端点和非标准历史代码。陆铁边的 `from` / `to` 优先指向核心锚点，其余引用本文件 `nodes[].id`；`viaCoords` 按行进顺序存储经纬度。简化地图保留源文件中的空几何和特殊地区代码。
 
 `transfer-hubs.json` 中的 `portTier` 对应海运枢纽分级，`roles` 描述应急备案中的地理角色。每组 `seaAirHubs` 按港口优先级排列，`maxDistanceKm` 校验全组锚点的大圆距离，`seaAirRoutingMaxKm` 记录现行路由的距离门槛。每个咽喉的 `insideBasin` 和 `outsideBasin` 给出侧别口径，`notes` 记录来源。
 
-从 v1.2.0 起，`manifest.json` 的 `files` 用解压后的相对路径记录三个包内容文件的 SHA-256。原始数据哈希来自锁定的上游清单，其余文件同时记录字节数。
+`manifest.json` 的 `files` 记录发布内容文件的 SHA-256。原始数据哈希来自锁定的上游清单，其余文件同时记录字节数。v1.3.0 加入两份 catalog 分包、其压缩包和构建报告的完整性记录。
 
 ### 1. 拉取锁定版本
 
@@ -94,6 +112,7 @@ supply-network-reference/
 ./scripts/fetch.sh v1.1.0 data/supply-network-reference
 ./scripts/fetch.sh v1.1.0 data/supply-network-reference --packs core,topology
 ./scripts/fetch.sh --packs core,topology,geo-raw v1.1.0 data/supply-network-reference
+./scripts/fetch.sh --packs catalog-ports,catalog-airports v1.3.0 data/catalog
 ```
 
 v1.0.0 的位置参数和单包下载仍受支持。新 Release 同时提供旧命名的核心 tar.gz 和 zip。
@@ -145,9 +164,10 @@ const lanes = JSON.parse(readFileSync(join(refDir, 'lanes.json'), 'utf8'));
 npm ci             # 安装锁定版本的 Schema 校验器
 npm run validate   # 校验 JSON 结构、ID 格式、编码规范与跨文件引用完整性
 npm run build      # 生成 core、topology 压缩包及 dist/ 展开数据
-npm test           # 依次执行 validate 与 build，可离线使用已安装的依赖
-node scripts/fetch-upstream.mjs   # 按固定 URL 下载，验证 SHA-256 后写入 raw/
-npm run build -- --packs geo-raw   # 重新验证六个摘要后构建原始包
+node scripts/fetch-upstream.mjs --catalog # 按固定 URL 下载，验证 SHA-256 后写入 raw/
+npm test                                 # 原始快照与依赖就绪后可离线校验和构建
+node scripts/fetch-upstream.mjs --geo-raw  # 获取 geo-raw 分包所需原始文件
+npm run build -- --packs geo-raw          # 验证摘要后构建原始包
 ```
 
 ## 版本策略
@@ -159,4 +179,13 @@ npm run build -- --packs geo-raw   # 重新验证六个摘要后构建原始包
 
 ## 许可
 
-项目许可见 [LICENSE](./LICENSE)。原始数据沿用各自的上游条款，逐项见 [来源清单](./sources/upstream-datasets.json)。其中 `NOASSERTION` 表示上游没有明确给出对应数据文件的独立许可。
+本项目面向**非商业**研究与参考用途，完整许可条款、免责声明与第三方署名见 [LICENSE](./LICENSE) 和 [NOTICE](./NOTICE)。
+
+- **脚本与 Schema**（`scripts/`、`schema/`）：MIT License。
+- **参考数据与衍生目录**（`data/`、`catalog-ports`、`catalog-airports`）：CC BY 4.0（非商业项目范围内使用），纳入以下标准与第三方署名：
+  - **UNECE UN/LOCODE 2025-1**：© United Nations Economic Commission for Europe (UNECE)。UN/CEFACT 页脚声明标准可按 CC BY 4.0 免费使用，UN/LOCODE `/terms` 正文限制网站材料仅用于个人非商业用途且不得再分发；本非商业项目保留 UNECE 署名、记录加工与筛选来源，且不随 Release 分发原始 `unlocode-2025-1.zip`（`publishRaw: false`）。
+  - **Marine Regions (VLIZ)**：`data/anchors/maritime.json` 引用 MRGID（CC BY 4.0）。
+  - **VATSIM / vatspy-data-project**（`fir_boundaries.geojson`）：CC-BY-SA-4.0。
+  - **OurAirports**（`airports.csv`）与 **Natural Earth**（`ne_10m_roads.geojson`、`data/geo/countries.geojson`）：Public Domain / ODC-PDDL-1.0。
+- **可选关键词规则**（`matching/keywords.json`）：源自 WorldMonitor `geo-hubs`（**AGPL-3.0**），自 v1.3.0 起不再打入 `core` 发布包。
+- **仅限本地构建输入**（`publishRaw: false`）：`marnet_searoute.geojson`、`ports.geojson`、`airline_routes.json`（均为 `NOASSERTION`）与 `unlocode-2025-1.zip` 仅在本地构建时由 `scripts/fetch-upstream.mjs` 拉取校验，不包含在 `geo-raw` 或任何 Release 资产中。逐项上游快照与许可详情见 [来源清单](./sources/upstream-datasets.json)。
