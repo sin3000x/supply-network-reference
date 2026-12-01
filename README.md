@@ -8,41 +8,63 @@
 
 ```text
 supply-network-reference/
-├── data/                    # 参考数据编辑源（JSON / GeoJSON）
-│   ├── anchors/
-│   │   ├── countries.json   # 249 个 ISO 3166-1 国家/地区
-│   │   ├── cities.json      # 94 个主要城市（UN/LOCODE）
-│   │   ├── ports.json       # 92 个港口与码头（UN/LOCODE）
-│   │   ├── airports.json    # 53 个机场与货运枢纽群（IATA / ICAO）
-│   │   ├── land.json        # 15 个铁路枢纽、陆路口岸与内陆走廊
-│   │   ├── maritime.json    # 29 个海峡咽喉与海域（Marine Regions MRGID）
-│   │   ├── airspace.json    # 4 个关键空域
-│   │   └── places.json      # 13 个行政区划、重点设施与冲突/战略区域
-│   ├── port-groups.json     # 城市锚点到港口锚点列表
-│   ├── topology/           # 咽喉绑定与陆铁走廊
-│   ├── i18n/zh-names.json   # UN/LOCODE 与 IATA 中文名称索引
-│   ├── geo/countries.geojson # 简化国家边界
-│   ├── regions.json         # 13 个供应链地理走廊大区
-│   ├── sites.json           # 32 个供应网络起运/目的端点（3 起运地 + 29 目的地）
-│   └── lanes.json           # 87 条起运→目的线路及各运力方式候选路径
-├── matching/                # 可选：新闻关键词与上下文别名匹配规则
+├── data/                         # 参考数据编辑源（JSON / GeoJSON）
+│   ├── anchors/                  # 577 个核心人工校准锚点
+│   │   ├── countries.json        # 249 个 ISO 3166-1 国家/地区
+│   │   ├── cities.json           # 94 个主要城市（UN/LOCODE）
+│   │   ├── ports.json            # 116 个核心港口与码头锚点（UN/LOCODE）
+│   │   ├── airports.json         # 57 个核心机场与货运枢纽群锚点（IATA / ICAO）
+│   │   ├── land.json             # 15 个铁路枢纽、陆路口岸与内陆走廊
+│   │   ├── maritime.json         # 29 个海峡咽喉与海域（Marine Regions MRGID）
+│   │   ├── airspace.json         # 4 个关键空域
+│   │   └── places.json           # 13 个行政区划、重点设施与冲突/战略区域
+│   ├── port-groups.json          # 9 组城市锚点到港口锚点列表
+│   ├── catalog-rules.json        # 全量港口/机场目录筛选、分级、routable 与质量规则
+│   ├── topology/                 # 咽喉绑定、陆铁走廊与中转枢纽（transfer-hubs.json）
+│   ├── i18n/zh-names.json        # UN/LOCODE 与 IATA 中文名称索引
+│   ├── geo/countries.geojson     # 简化国家边界
+│   ├── regions.json              # 13 个供应链地理走廊大区
+│   ├── sites.json                # 32 个供应网络起运/目的端点（3 起运地 + 29 目的地）
+│   └── lanes.json                # 87 条起运→目的线路及各运力方式候选路径
+├── matching/                     # 可选（AGPL-3.0，不打入 core 包）：新闻关键词匹配规则
 │   └── keywords.json
-├── schema/                  # JSON Schema (Draft 2020-12) 契约定义
+├── schema/                       # 15 个 JSON Schema (Draft 2020-12) 契约定义
 │   ├── anchor.schema.json
+│   ├── catalog-port.schema.json
+│   ├── catalog-airport.schema.json
 │   ├── region.schema.json
 │   ├── site.schema.json
 │   ├── lane.schema.json
-│   ├── event.schema.json    # 外部风险事件标准输出格式
-│   └── keywords.schema.json
-├── sources/upstream-datasets.json # 上游快照、许可信息、用途和 SHA-256
-├── raw/                     # 已忽略的原始数据缓存
+│   ├── event.schema.json         # 外部风险事件标准输出格式
+│   ├── keywords.schema.json
+│   ├── chokepoint-bindings.schema.json
+│   ├── land-corridors.schema.json
+│   ├── transfer-hubs.schema.json
+│   ├── port-groups.schema.json
+│   ├── zh-names.schema.json
+│   ├── countries-geo.schema.json
+│   └── upstream-datasets.schema.json
+├── sources/upstream-datasets.json # 上游快照、许可信息、用途、镜像与 SHA-256
+├── raw/                          # 已忽略的原始数据缓存
 ├── scripts/
-│   ├── validate.mjs         # 数据结构与跨文件引用校验
-│   └── build.mjs            # 生成 dist/ 数据分包与暴露度清单
-└── dist/                    # 构建产物（不入库，随 GitHub Release 发布）
+│   ├── validate.mjs              # 数据结构、目录质量与跨文件引用校验
+│   ├── build.mjs                 # 生成 dist/ 数据分包与暴露度清单
+│   ├── build-catalog.mjs         # 生成全量港口/机场目录（JSON / CSV / 索引）
+│   ├── catalog-quality.mjs       # 目录 Schema、边界容差、routable 与质量统计
+│   ├── fetch-upstream.mjs        # 上游快照拉取（镜像优先 + 回退 + SHA-256 校验）
+│   ├── verify-catalog-equivalence.mjs # 路由图逐项等价性验证
+│   └── fetch.sh                  # 下游按版本与分包拉取脚本
+├── LICENSE                       # 多组件许可声明（MIT / CC BY 4.0 / AGPL-3.0）
+├── NOTICE                        # 第三方数据集版权与署名声明
+├── LICENSES/AGPL-3.0.txt         # GNU AGPL-3.0 完整协议文本
+└── dist/                         # 构建产物（core / topology / geo-raw / catalog-ports / catalog-airports，随 Release 发布）
 ```
 
 ## 全量港口与机场目录
+
+除 `data/anchors/` 中的 **577 个核心人工校准锚点**外，v1.3.0 起还随 Release 发布两份全量标准目录：
+- `catalog-ports`：**18,611** 个港口（其中 **14,163** 个 `routable: true`，**4,448** 个无坐标 `routable: false`）
+- `catalog-airports`：**3,244** 个机场（100% 含坐标与中文名）
 
 v1.3.0 的港口目录以 UNECE UN/LOCODE 2025-1 全部带港口功能码 `1` 的记录为底，加入锁定的 searoute 港口和人工港口锚点。坐标依次采用人工锚点、searoute 和 UNECE。缺失坐标及未知状态、行政区和中文名用 `null` 表示；`routable` 字段依据 `data/catalog-rules.json` 规则将缺少有效坐标的港口标记为 `false`（不删除记录，也不填入猜测坐标）。**`routable: false` 的港口不能用于路由计算，仅用于 UN/LOCODE 编码查询与名称检索。**官方功能码以数组存储，无法从官方快照获得时用空数组。所有历史锚点 ID 都予以保留，包括指向 `port:EGSUZ` 的废弃别名 `port:EGSUE`。四个 searoute 历史码以显式例外保留，并列入质量报告。
 
