@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "minItems": 1,
+  "uniqueItems": true,
+  "items": {
+    "type": "array",
+    "description": "无向全货机补充航线的两个 IATA 机场代码。",
+    "minItems": 2,
+    "maxItems": 2,
+    "uniqueItems": true,
+    "items": { "type": "string", "pattern": "^[A-Z]{3}$" }
+  }
+}

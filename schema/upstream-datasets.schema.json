@@ -31,6 +31,11 @@
         "type": "string",
         "minLength": 1
       },
+      "dataAsOf": {
+        "type": "string",
+        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+        "description": "上游固定提交的 UTC 日期。"
+      },
       "publishRaw": {
         "type": "boolean"
       },
@@ -47,6 +52,8 @@
       "purpose",
       "sha256"
     ],
+    "if": { "properties": { "name": { "const": "airline_routes.json" } } },
+    "then": { "required": ["dataAsOf"] },
     "additionalProperties": false
   },
   "minItems": 6,

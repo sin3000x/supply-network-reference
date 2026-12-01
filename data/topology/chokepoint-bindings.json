@@ -26,6 +26,7 @@
   },
   "airspaces": {
     "airspace:russia": {
+      "detourFactor": 1.15,
       "firs": [
         "UEEE",
         "UHHH",
@@ -51,6 +52,7 @@
       ]
     },
     "airspace:middle-east": {
+      "detourFactor": 1.10,
       "firs": [
         "OIIX",
         "ORBB",
@@ -75,6 +77,7 @@
       ]
     },
     "airspace:gulf-and-saudi": {
+      "detourFactor": 1.08,
       "firs": [
         "OEJD",
         "OMAE",
@@ -94,6 +97,7 @@
       ]
     },
     "airspace:ukraine": {
+      "detourFactor": 1.05,
       "firs": [
         "UKBV",
         "UKDV",

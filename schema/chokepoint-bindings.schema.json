@@ -41,6 +41,11 @@
       "additionalProperties": {
         "type": "object",
         "properties": {
+          "detourFactor": {
+            "type": "number",
+            "minimum": 1,
+            "description": "可调的空域绕行里程系数，初值为启发式占位值。"
+          },
           "firs": {
             "type": "array",
             "items": {
@@ -89,7 +94,8 @@
           }
         },
         "required": [
-          "firs"
+          "firs",
+          "detourFactor"
         ],
         "additionalProperties": false
       }

@@ -27,6 +27,7 @@
   },
   {
     "name": "airline_routes.json",
+    "dataAsOf": "2026-09-25",
     "url": "https://raw.githubusercontent.com/Jonty/airline-route-data/ff16a0749fd642e469a5f561a984e77ae3740b7f/airline_routes.json",
     "license": "NOASSERTION (no data license specified)",
     "licenseSource": "https://github.com/Jonty/airline-route-data",

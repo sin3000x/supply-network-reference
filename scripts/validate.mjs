@@ -296,7 +296,31 @@ for (const name of ['marnet_searoute.geojson', 'ports.geojson', 'airports.csv', 
   if (!upstream.some(dataset => dataset.name === name)) err(`missing upstream dataset: ${name}`);
 }
 
-const { errors: catalogErrors, quality } = validateCatalog(generateCatalog(), boundaries);
+const catalog = generateCatalog();
+const freighterLinks = checked('data/topology/air-freighter-links.json', 'air-freighter-links');
+const airportCodes = new Set(catalog.airports.records.map(({ codes }) => codes.iata));
+const freighterPairs = new Set();
+for (const link of freighterLinks) {
+  const key = [...link].sort().join(':');
+  if (freighterPairs.has(key)) err(`air-freighter-links: duplicate undirected pair ${key}`);
+  freighterPairs.add(key);
+  for (const iata of link) {
+    if (!airportCodes.has(iata)) err(`air-freighter-links: unknown airport ${iata}`);
+  }
+}
+const airlineRoutes = upstream.find(({ name }) => name === 'airline_routes.json');
+if (airlineRoutes) {
+  const { dataAsOf, url } = airlineRoutes;
+  if (!/^https:\/\/raw\.githubusercontent\.com\/Jonty\/airline-route-data\/[0-9a-f]{40}\/airline_routes\.json$/.test(url)) {
+    err('airline_routes.json: URL must pin the full upstream commit SHA');
+  }
+  const date = new Date(dataAsOf);
+  if (!Number.isFinite(+date) || date.toISOString().slice(0, 10) !== dataAsOf) {
+    err('airline_routes.json: dataAsOf must be a valid UTC date');
+  }
+}
+
+const { errors: catalogErrors, quality } = validateCatalog(catalog, boundaries);
 errors.push(...catalogErrors);
 writeFiles(join(ROOT, 'dist'), { 'catalog-quality.json': json(quality) });
 for (const kind of catalogKinds) {

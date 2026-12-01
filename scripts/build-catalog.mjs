@@ -14,6 +14,7 @@ export const catalogPacks = catalogKinds.map(kind => 'catalog-' + kind);
 const locks = readJson('sources/upstream-datasets.json');
 const topologyPath = 'data/topology/transfer-hubs.json';
 const translationPath = 'data/i18n/zh-names.json';
+const freighterLinksPath = 'data/topology/air-freighter-links.json';
 const rulesPath = 'data/catalog-rules.json';
 const translations = readJson(translationPath);
 const locodePattern = /^[A-Z]{2}[A-Z2-9]{3}$/;
@@ -270,7 +271,7 @@ function buildAirports() {
     if (!neighbors.has(from)) continue;
     for (const route of destinations ?? []) addRoute(from, route.iata?.trim().toUpperCase());
   }
-  for (const [from, to] of config.freighterLinks) addRoute(from, to);
+  for (const [from, to] of readJson(freighterLinksPath)) addRoute(from, to);
 
   return [...new Set([...airports.keys(), ...anchors.keys()])].map(id => {
     const anchor = anchors.get(id);
@@ -285,7 +286,7 @@ function buildAirports() {
     derived(entry, 'isMajor', Boolean((anchor && config.curatedIsMajor) || majorSizes.has(entry.sizeClass)), rulesPath);
     derived(entry, 'cargoHub', cargoHub, rulesPath);
     derived(entry, 'isHub', cargoHub, rulesPath);
-    derived(entry, 'routeCount', neighbors.get(iata)?.size ?? 0, 'airline_routes.json + ' + rulesPath);
+    derived(entry, 'routeCount', neighbors.get(iata)?.size ?? 0, 'airline_routes.json + ' + freighterLinksPath);
     return entry;
   }).sort(byId);
 }

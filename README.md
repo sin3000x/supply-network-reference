@@ -32,7 +32,7 @@ supply-network-reference/
 │   │   └── places.json           # 13 个行政区划、重点设施与冲突/战略区域
 │   ├── port-groups.json          # 9 组城市锚点到港口锚点列表
 │   ├── catalog-rules.json        # 全量港口/机场目录筛选、分级、routable 与质量规则
-│   ├── topology/                 # 咽喉绑定、陆铁走廊与中转枢纽（transfer-hubs.json）
+│   ├── topology/                 # 咽喉绑定、陆铁走廊与中转枢纽与全货机补充航线
 │   ├── i18n/zh-names.json        # UN/LOCODE 与 IATA 中文名称索引
 │   ├── geo/countries.geojson     # 简化国家边界
 │   ├── regions.json              # 13 个供应链地理走廊大区
@@ -52,6 +52,7 @@ supply-network-reference/
 │   ├── chokepoint-bindings.schema.json
 │   ├── land-corridors.schema.json
 │   ├── transfer-hubs.schema.json
+│   ├── air-freighter-links.schema.json
 │   ├── port-groups.schema.json
 │   ├── zh-names.schema.json
 │   ├── countries-geo.schema.json
@@ -127,7 +128,7 @@ node scripts/verify-catalog-equivalence.mjs --graph ../multimodal-router/data/co
 | 分包 | 解压后的内容 |
 |---|---|
 | `core`（默认） | `anchors.json`、`sites.json`、含暴露等级的 `lanes.json`、`regions.json`、`watchlist.json` / `.csv`、`port-groups.json`、`schema/`、`LICENSE`、`NOTICE`、`manifest.json` |
-| `topology` | `topology/chokepoint-bindings.json`、`topology/land-corridors.json`、`topology/transfer-hubs.json`（v1.2.0 起）、`i18n/zh-names.json`、`geo/countries.geojson`、`LICENSE`、`NOTICE` |
+| `topology` | `topology/chokepoint-bindings.json`、`topology/land-corridors.json`、`topology/transfer-hubs.json`（v1.2.0 起）、`topology/air-freighter-links.json`（v1.4.0 起）、`i18n/zh-names.json`、`geo/countries.geojson`、`LICENSE`、`NOTICE` |
 | `geo-raw` | 按版本发布的地理原始快照与 `sources/upstream-datasets.json`、`LICENSE`、`NOTICE`。v1.3.0 仅包含许可明确的三个原始文件（`airports.csv`、`fir_boundaries.geojson`、`ne_10m_roads.geojson`） |
 | `catalog-ports`（v1.3.0 起） | `catalog-ports/` 下的港口 JSON、CSV、`by-code.json`、`by-routable.json`、Schema、规则、来源、`LICENSE`、`NOTICE` 与分包清单 |
 | `catalog-airports`（v1.3.0 起） | `catalog-airports/` 下的机场 JSON、CSV、IATA/ICAO 索引、Schema、规则、来源、`LICENSE`、`NOTICE` 与分包清单 |
@@ -136,6 +137,14 @@ node scripts/verify-catalog-equivalence.mjs --graph ../multimodal-router/data/co
 港口组按城市锚点 ID 查找，例如 `groups["city:CNSNZ"]` 返回港口锚点 ID 数组。中文名索引按公开代码查找，每项含 `name` 和 `aliases`；相同代码优先使用已有港口或机场锚点的标准中文名，其次采用公开节点词典。索引也保留来源中的城市端点和非标准历史代码。陆铁边的 `from` / `to` 优先指向核心锚点，其余引用本文件 `nodes[].id`；`viaCoords` 按行进顺序存储经纬度。简化地图保留源文件中的空几何和特殊地区代码。
 
 `transfer-hubs.json` 中的 `portTier` 对应海运枢纽分级，`roles` 描述应急备案中的地理角色。每组 `seaAirHubs` 按港口优先级排列，`maxDistanceKm` 校验全组锚点的大圆距离，`seaAirRoutingMaxKm` 记录现行路由的距离门槛。每个咽喉的 `insideBasin` 和 `outsideBasin` 给出侧别口径，`notes` 记录来源。
+
+`air-freighter-links.json` 记录定期航线快照之外的补充全货机网络，每对 IATA 代码按无向航线校验。`chokepoint-bindings.json` 的 `defaultClosedAirspaces` 引用同文件的空域定义。各空域的 `detourFactor` 是可调的绕行里程系数，初值是旧模型分布导出的启发式占位值。
+
+### 每季度刷新航线快照
+
+1. 检查 [上游航线文件的提交记录](https://github.com/Jonty/airline-route-data/commits/master/airline_routes.json)。有新版时，将 `sources/upstream-datasets.json` 中 `airline_routes.json` 的 URL 固定到完整提交 SHA，下载原文件计算 SHA-256，并将提交的 UTC 日期写入 `dataAsOf`。
+2. 运行 `node scripts/fetch-upstream.mjs` 与 `npm test`，核对机场目录变化，提交版本更新并推送对应的版本标签触发 Release。
+3. 在 multimodal-router 提升 `DEFAULT_REF_VERSION`，执行 `npm run fetch:data`、`npm run build:graph`、`npm run precompute` 和 `npm test`。记录重建前后的 airnet 边数。
 
 `manifest.json` 的 `files` 记录发布内容文件的 SHA-256。原始数据哈希来自锁定的上游清单，其余文件同时记录字节数。v1.3.0 加入两份 catalog 分包、其压缩包和构建报告的完整性记录。
 

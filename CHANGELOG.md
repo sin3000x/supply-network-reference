@@ -2,6 +2,11 @@
 
 All notable changes to `supply-network-reference` will be documented in this file.
 
+## [1.4.0] - 2026-12-01
+
+- 拓扑包新增全货机补充航线清单，并为各空域及默认关闭空域记录可调绕行系数。
+- 定期航线来源新增上游提交日期 `dataAsOf`，保留已核对的现行 pin 与 SHA-256。
+
 ## [1.3.1] - 2026-11-30
 
 - GitHub Release 新增全量合集包 `supply-network-reference-<tag>-all.zip`，一次性打包全部 5 个分包（`core`、`topology`、`catalog-ports`、`catalog-airports`、`geo-raw`）及质量与差异报告，并在 Release 发布页自动生成逐文件下载说明。

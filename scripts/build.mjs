@@ -213,6 +213,8 @@ function buildCore(catalogManifest) {
   writeFileSync(join(DIST, 'manifest.json'), fmt(manifest), 'utf8');
   mkdirSync(join(DIST, 'schema'), { recursive: true });
   for (const path of schemaPaths) copyFileSync(join(ROOT, path), join(DIST, path));
+  mkdirSync(dirname(join(DIST, upstreamSourcesPath)), { recursive: true });
+  copyFileSync(join(ROOT, upstreamSourcesPath), join(DIST, upstreamSourcesPath));
   archive('core', DIST, [...Object.keys(outputs), ...legalPaths, 'manifest.json', ...schemaPaths]);
 }
 
