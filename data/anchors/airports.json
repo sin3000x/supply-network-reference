@@ -1084,5 +1084,77 @@
       "icao": "EPWA"
     },
     "basis": "reference"
+  },
+  {
+    "id": "airport:JFK",
+    "kind": "airport",
+    "name": {
+      "en": "John F. Kennedy International Airport",
+      "zh": "约翰·肯尼迪国际机场"
+    },
+    "country": "US",
+    "region": "north-america",
+    "lon": -73.7793,
+    "lat": 40.6394,
+    "codes": {
+      "iata": "JFK",
+      "icao": "KJFK"
+    },
+    "basis": "reference",
+    "notes": "Airport coordinates and codes from the OurAirports snapshot pinned in sources/upstream-datasets.json."
+  },
+  {
+    "id": "airport:PVG",
+    "kind": "airport",
+    "name": {
+      "en": "Shanghai Pudong International Airport",
+      "zh": "上海浦东机场"
+    },
+    "country": "CN",
+    "region": "east-asia",
+    "lon": 121.805,
+    "lat": 31.1434,
+    "codes": {
+      "iata": "PVG",
+      "icao": "ZSPD"
+    },
+    "basis": "reference",
+    "notes": "Airport coordinates and codes from the OurAirports snapshot pinned in sources/upstream-datasets.json."
+  },
+  {
+    "id": "airport:ICN",
+    "kind": "airport",
+    "name": {
+      "en": "Incheon International Airport",
+      "zh": "首尔仁川机场"
+    },
+    "country": "KR",
+    "region": "east-asia",
+    "lon": 126.451,
+    "lat": 37.4691,
+    "codes": {
+      "iata": "ICN",
+      "icao": "RKSI"
+    },
+    "basis": "reference",
+    "notes": "Airport coordinates and codes from the OurAirports snapshot pinned in sources/upstream-datasets.json."
+  },
+  {
+    "id": "airport:YVR",
+    "kind": "airport",
+    "name": {
+      "en": "Vancouver International Airport",
+      "zh": "温哥华国际机场"
+    },
+    "country": "CA",
+    "region": "north-america",
+    "lon": -123.184,
+    "lat": 49.1939,
+    "codes": {
+      "iata": "YVR",
+      "icao": "CYVR"
+    },
+    "basis": "reference",
+    "notes": "Airport coordinates and codes from the OurAirports snapshot pinned in sources/upstream-datasets.json."
   }
 ]

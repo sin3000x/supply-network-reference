@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TransferHubs",
+  "type": "object",
+  "required": ["basis", "notes", "ports", "seaAirRoutingMaxKm", "seaAirHubs", "chokepoints"],
+  "additionalProperties": false,
+  "properties": {
+    "basis": { "$ref": "#/$defs/basis" },
+    "notes": { "$ref": "#/$defs/text" },
+    "ports": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["port", "region", "roles"],
+        "additionalProperties": false,
+        "properties": {
+          "port": { "$ref": "#/$defs/portId" },
+          "region": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "roles": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" }
+          },
+          "portTier": { "enum": [1, 2] }
+        }
+      }
+    },
+    "seaAirRoutingMaxKm": {
+      "description": "Existing routing eligibility cutoff, separate from the reference distance bound for the full ordered shortlist.",
+      "$ref": "#/$defs/distanceKm"
+    },
+    "seaAirHubs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["airport", "ports", "maxDistanceKm"],
+        "additionalProperties": false,
+        "properties": {
+          "airport": { "type": "string", "pattern": "^airport:[A-Z]{3}$" },
+          "ports": {
+            "description": "Port anchors in preference order.",
+            "$ref": "#/$defs/portIds"
+          },
+          "maxDistanceKm": {
+            "description": "Maximum great-circle distance for every port in this shortlist.",
+            "$ref": "#/$defs/distanceKm"
+          },
+          "notes": { "$ref": "#/$defs/text" }
+        }
+      }
+    },
+    "chokepoints": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": { "pattern": "^chokepoint:[a-z0-9-]+$" },
+      "additionalProperties": {
+        "type": "object",
+        "required": ["insideBasin", "outsideBasin", "insidePorts", "outsidePorts", "basis", "notes"],
+        "additionalProperties": false,
+        "properties": {
+          "insideBasin": { "$ref": "#/$defs/text" },
+          "outsideBasin": { "$ref": "#/$defs/text" },
+          "insidePorts": { "$ref": "#/$defs/portIds" },
+          "outsidePorts": { "$ref": "#/$defs/portIds" },
+          "basis": { "$ref": "#/$defs/basis" },
+          "notes": { "$ref": "#/$defs/text" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "basis": { "enum": ["verified", "reference"] },
+    "text": { "type": "string", "minLength": 1 },
+    "distanceKm": { "type": "number", "exclusiveMinimum": 0 },
+    "portId": { "type": "string", "pattern": "^port:[A-Z]{2}[A-Z2-9]{3}$" },
+    "portIds": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "$ref": "#/$defs/portId" }
+    }
+  }
+}

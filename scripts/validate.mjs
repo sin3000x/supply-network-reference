@@ -189,6 +189,59 @@ function checkAnchor(id) {
   if (!anchors.has(id)) err(`unknown anchor reference: ${id}`);
 }
 
+function transferDistanceKm(a, b) {
+  const radians = Math.PI / 180;
+  const dLat = (b.lat - a.lat) * radians;
+  const dLon = (b.lon - a.lon) * radians;
+  const h = Math.sin(dLat / 2) ** 2 +
+    Math.cos(a.lat * radians) * Math.cos(b.lat * radians) * Math.sin(dLon / 2) ** 2;
+  return 2 * 6371.0088 * Math.atan2(Math.sqrt(h), Math.sqrt(Math.max(0, 1 - h)));
+}
+
+function checkTransferAnchor(id) {
+  const anchor = anchors.get(id);
+  if (!anchor) {
+    checkAnchor(id);
+    return;
+  }
+  if (!Number.isFinite(anchor.lon) || !Number.isFinite(anchor.lat)) {
+    err(`transfer-hubs: ${id} needs coordinates`);
+    return;
+  }
+  return anchor;
+}
+
+const transferHubs = checked('data/topology/transfer-hubs.json', 'transfer-hubs');
+const transferPorts = new Set();
+for (const { port, region } of transferHubs.ports) {
+  checkTransferAnchor(port);
+  if (transferPorts.has(port)) err(`transfer-hubs: duplicate port ${port}`);
+  transferPorts.add(port);
+  if (!regionIds.has(region)) err(`transfer-hubs: ${port} has unknown region ${region}`);
+}
+const transferAirports = new Set();
+for (const { airport, ports, maxDistanceKm } of transferHubs.seaAirHubs) {
+  const airportAnchor = checkTransferAnchor(airport);
+  if (transferAirports.has(airport)) err(`transfer-hubs: duplicate airport ${airport}`);
+  transferAirports.add(airport);
+  for (const port of ports) {
+    const portAnchor = checkTransferAnchor(port);
+    if (!airportAnchor || !portAnchor) continue;
+    const distanceKm = transferDistanceKm(airportAnchor, portAnchor);
+    if (distanceKm > maxDistanceKm) {
+      err(`transfer-hubs: ${airport} to ${port} is ${distanceKm.toFixed(2)} km, beyond ${maxDistanceKm} km`);
+    }
+  }
+}
+for (const [id, { insidePorts, outsidePorts }] of Object.entries(transferHubs.chokepoints)) {
+  checkAnchor(id);
+  for (const port of [...insidePorts, ...outsidePorts]) checkTransferAnchor(port);
+  const inside = new Set(insidePorts);
+  for (const port of outsidePorts) {
+    if (inside.has(port)) err(`transfer-hubs: ${port} is on both sides of ${id}`);
+  }
+}
+
 const groups = checked('data/port-groups.json', 'port-groups');
 for (const [city, ports] of Object.entries(groups)) [city, ...ports].forEach(checkAnchor);
 const names = checked('data/i18n/zh-names.json', 'zh-names');

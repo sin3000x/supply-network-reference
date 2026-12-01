@@ -76,11 +76,15 @@ supply-network-reference/
 
 | 分包 | 解压后的内容 |
 |---|---|
-| `core`（默认） | `anchors.json`、`sites.json`、含暴露等级的 `lanes.json`、`regions.json`、`watchlist.json` / `.csv`、`matching/keywords.json`、`port-groups.json`、`schema/`、`manifest.json`（核心数据的字节数和 SHA-256） |
-| `topology` | `topology/chokepoint-bindings.json`、`topology/land-corridors.json`、`i18n/zh-names.json`、`geo/countries.geojson` |
+| `core`（默认） | `anchors.json`、`sites.json`、含暴露等级的 `lanes.json`、`regions.json`、`watchlist.json` / `.csv`、`matching/keywords.json`、`port-groups.json`、`schema/`、`manifest.json` |
+| `topology` | `topology/chokepoint-bindings.json`、`topology/land-corridors.json`、`topology/transfer-hubs.json`（v1.2.0 起）、`i18n/zh-names.json`、`geo/countries.geojson` |
 | `geo-raw` | `raw/` 下的六个原始文件与 `sources/upstream-datasets.json` 来源及校验清单 |
 
 港口组按城市锚点 ID 查找，例如 `groups["city:CNSNZ"]` 返回港口锚点 ID 数组。中文名索引按公开代码查找，每项含 `name` 和 `aliases`；相同代码优先使用已有港口或机场锚点的标准中文名，其次采用公开节点词典。索引也保留来源中的城市端点和非标准历史代码。陆铁边的 `from` / `to` 优先指向核心锚点，其余引用本文件 `nodes[].id`；`viaCoords` 按行进顺序存储经纬度。简化地图保留源文件中的空几何和特殊地区代码。
+
+`transfer-hubs.json` 中的 `portTier` 对应海运枢纽分级，`roles` 描述应急备案中的地理角色。每组 `seaAirHubs` 按港口优先级排列，`maxDistanceKm` 校验全组锚点的大圆距离，`seaAirRoutingMaxKm` 记录现行路由的距离门槛。每个咽喉的 `insideBasin` 和 `outsideBasin` 给出侧别口径，`notes` 记录来源。
+
+从 v1.2.0 起，`manifest.json` 的 `files` 用解压后的相对路径记录三个包内容文件的 SHA-256。原始数据哈希来自锁定的上游清单，其余文件同时记录字节数。
 
 ### 1. 拉取锁定版本
 

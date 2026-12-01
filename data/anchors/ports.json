@@ -78,7 +78,13 @@
     "codes": {
       "unlocode": "AEPRA"
     },
-    "basis": "reference"
+    "basis": "reference",
+    "region": "middle-east",
+    "aliases": [
+      "Port of Rashid",
+      "Mina Rashid",
+      "拉希德"
+    ]
   },
   {
     "id": "port:BEANR",
@@ -261,7 +267,13 @@
     "codes": {
       "unlocode": "CNSHA"
     },
-    "basis": "reference"
+    "basis": "reference",
+    "region": "east-asia",
+    "aliases": [
+      "Port of Shanghai",
+      "Shanghai Port",
+      "上海"
+    ]
   },
   {
     "id": "port:CNSHK",
@@ -326,7 +338,15 @@
     "codes": {
       "unlocode": "CNYAN"
     },
-    "basis": "reference"
+    "basis": "reference",
+    "region": "east-asia",
+    "aliases": [
+      "Yangshan Deep-Water Port",
+      "Yangshan Port",
+      "洋山",
+      "洋山深水港",
+      "洋山港区"
+    ]
   },
   {
     "id": "port:CNYTN",
@@ -1741,5 +1761,414 @@
     "parent": "port:HKHKG",
     "basis": "verified",
     "note": "Terminal suffix is a local code; UN/LOCODE is the parent port HKHKG."
+  },
+  {
+    "id": "port:MATNG",
+    "kind": "port",
+    "name": {
+      "en": "Tangier",
+      "zh": "丹吉尔港"
+    },
+    "country": "MA",
+    "region": "africa",
+    "lon": -5.798,
+    "lat": 35.7641,
+    "codes": {
+      "unlocode": "MATNG"
+    },
+    "basis": "reference",
+    "notes": "Port coordinates and code from the searoute-py ports snapshot pinned in sources/upstream-datasets.json."
+  },
+  {
+    "id": "port:AEKLF",
+    "kind": "port",
+    "name": {
+      "en": "Khor Al Fakkan",
+      "zh": "豪尔法坎港"
+    },
+    "country": "AE",
+    "region": "middle-east",
+    "lon": 56.3474,
+    "lat": 25.3617,
+    "codes": {
+      "unlocode": "AEKLF"
+    },
+    "basis": "reference",
+    "notes": "Port coordinates and code from the searoute-py ports snapshot pinned in sources/upstream-datasets.json."
+  },
+  {
+    "id": "port:AEFJR",
+    "kind": "port",
+    "name": {
+      "en": "Fujairah",
+      "zh": "富查伊拉港"
+    },
+    "country": "AE",
+    "region": "middle-east",
+    "lon": 56.3576,
+    "lat": 25.1766,
+    "codes": {
+      "unlocode": "AEFJR"
+    },
+    "basis": "reference",
+    "notes": "Port coordinates and code from the searoute-py ports snapshot pinned in sources/upstream-datasets.json."
+  },
+  {
+    "id": "port:OMSOH",
+    "kind": "port",
+    "name": {
+      "en": "Sohar",
+      "zh": "苏哈尔港"
+    },
+    "country": "OM",
+    "region": "middle-east",
+    "lon": 56.75,
+    "lat": 24.3333,
+    "codes": {
+      "unlocode": "OMSOH"
+    },
+    "basis": "reference",
+    "notes": "Port coordinates and code from the searoute-py ports snapshot pinned in sources/upstream-datasets.json."
+  },
+  {
+    "id": "port:BHBAH",
+    "kind": "port",
+    "name": {
+      "en": "Bahrain",
+      "zh": "巴林港"
+    },
+    "country": "BH",
+    "region": "middle-east",
+    "lon": 50.6167,
+    "lat": 26.2055,
+    "codes": {
+      "unlocode": "BHBAH"
+    },
+    "basis": "reference",
+    "notes": "Port coordinates and code from the searoute-py ports snapshot pinned in sources/upstream-datasets.json."
+  },
+  {
+    "id": "port:SAKAC",
+    "kind": "port",
+    "name": {
+      "en": "King Abdullah Port",
+      "zh": "阿卜杜拉国王港"
+    },
+    "country": "SA",
+    "region": "middle-east",
+    "lon": 39.1044,
+    "lat": 22.3822,
+    "codes": {
+      "unlocode": "SAKAC"
+    },
+    "basis": "reference",
+    "notes": "Port coordinates and code from the searoute-py ports snapshot pinned in sources/upstream-datasets.json."
+  },
+  {
+    "id": "port:EGSUE",
+    "kind": "port",
+    "name": {
+      "en": "Port of Suez",
+      "zh": "苏伊士港"
+    },
+    "country": "EG",
+    "region": "middle-east",
+    "lon": 32.56,
+    "lat": 29.95,
+    "codes": {
+      "unlocode": "EGSUZ"
+    },
+    "basis": "reference",
+    "deprecated": true,
+    "replaced_by": "port:EGSUZ",
+    "notes": "Legacy router identifier for Suez. The Egyptian Maritime Transport and Logistics Sector lists EGSUZ as the official port code (https://www.mts.gov.eg/en/port/498/)."
+  },
+  {
+    "id": "port:EGSOK",
+    "kind": "port",
+    "name": {
+      "en": "Ain Sokhna",
+      "zh": "艾因苏赫纳港"
+    },
+    "country": "EG",
+    "region": "middle-east",
+    "lon": 32.3602,
+    "lat": 29.6522,
+    "codes": {
+      "unlocode": "EGSOK"
+    },
+    "basis": "reference",
+    "notes": "Port coordinates and code from the searoute-py ports snapshot pinned in sources/upstream-datasets.json."
+  },
+  {
+    "id": "port:ILHFA",
+    "kind": "port",
+    "name": {
+      "en": "Haifa",
+      "zh": "海法港"
+    },
+    "country": "IL",
+    "region": "middle-east",
+    "lon": 34.989,
+    "lat": 32.7969,
+    "codes": {
+      "unlocode": "ILHFA"
+    },
+    "basis": "reference",
+    "notes": "Port coordinates and code from the searoute-py ports snapshot pinned in sources/upstream-datasets.json."
+  },
+  {
+    "id": "port:ILASH",
+    "kind": "port",
+    "name": {
+      "en": "Ashdod",
+      "zh": "阿什杜德港"
+    },
+    "country": "IL",
+    "region": "middle-east",
+    "lon": 34.6663,
+    "lat": 31.8167,
+    "codes": {
+      "unlocode": "ILASH"
+    },
+    "basis": "reference",
+    "notes": "Port coordinates and code from the searoute-py ports snapshot pinned in sources/upstream-datasets.json."
+  },
+  {
+    "id": "port:LBBEY",
+    "kind": "port",
+    "name": {
+      "en": "Beirut",
+      "zh": "贝鲁特港"
+    },
+    "country": "LB",
+    "region": "middle-east",
+    "lon": 35.4863,
+    "lat": 33.8909,
+    "codes": {
+      "unlocode": "LBBEY"
+    },
+    "basis": "reference",
+    "notes": "Port coordinates and code from the searoute-py ports snapshot pinned in sources/upstream-datasets.json."
+  },
+  {
+    "id": "port:SDPZU",
+    "kind": "port",
+    "name": {
+      "en": "Port Sudan",
+      "zh": "苏丹港"
+    },
+    "country": "SD",
+    "region": "africa",
+    "lon": 37.2258,
+    "lat": 19.6114,
+    "codes": {
+      "unlocode": "SDPZU"
+    },
+    "basis": "reference",
+    "notes": "Port coordinates and code from the searoute-py ports snapshot pinned in sources/upstream-datasets.json."
+  },
+  {
+    "id": "port:KEMBA",
+    "kind": "port",
+    "name": {
+      "en": "Mombasa",
+      "zh": "蒙巴萨港"
+    },
+    "country": "KE",
+    "region": "africa",
+    "lon": 39.6665,
+    "lat": -4.0678,
+    "codes": {
+      "unlocode": "KEMBA"
+    },
+    "basis": "reference",
+    "notes": "Port coordinates and code from the searoute-py ports snapshot pinned in sources/upstream-datasets.json."
+  },
+  {
+    "id": "port:TZDAR",
+    "kind": "port",
+    "name": {
+      "en": "Dar Es Salaam",
+      "zh": "达累斯萨拉姆港"
+    },
+    "country": "TZ",
+    "region": "africa",
+    "lon": 39.2845,
+    "lat": -6.7826,
+    "codes": {
+      "unlocode": "TZDAR"
+    },
+    "basis": "reference",
+    "notes": "Port coordinates and code from the searoute-py ports snapshot pinned in sources/upstream-datasets.json."
+  },
+  {
+    "id": "port:NAWVB",
+    "kind": "port",
+    "name": {
+      "en": "Walvis Bay",
+      "zh": "鲸湾港"
+    },
+    "country": "NA",
+    "region": "southern-africa",
+    "lon": 14.5006,
+    "lat": -22.9503,
+    "codes": {
+      "unlocode": "NAWVB"
+    },
+    "basis": "reference",
+    "notes": "Port coordinates and code from the searoute-py ports snapshot pinned in sources/upstream-datasets.json."
+  },
+  {
+    "id": "port:MACAS",
+    "kind": "port",
+    "name": {
+      "en": "Casablanca",
+      "zh": "卡萨布兰卡港"
+    },
+    "country": "MA",
+    "region": "africa",
+    "lon": -7.6245,
+    "lat": 33.5785,
+    "codes": {
+      "unlocode": "MACAS"
+    },
+    "basis": "reference",
+    "notes": "Port coordinates and code from the searoute-py ports snapshot pinned in sources/upstream-datasets.json."
+  },
+  {
+    "id": "port:TRIST",
+    "kind": "port",
+    "name": {
+      "en": "Istanbul"
+    },
+    "country": "TR",
+    "region": "middle-east",
+    "lon": 28.9732,
+    "lat": 41.0068,
+    "codes": {
+      "unlocode": "TRIST"
+    },
+    "basis": "reference",
+    "notes": "Port coordinates and code from the searoute-py ports snapshot pinned in sources/upstream-datasets.json."
+  },
+  {
+    "id": "port:TRISK",
+    "kind": "port",
+    "name": {
+      "en": "Iskenderun",
+      "zh": "伊斯肯德伦港"
+    },
+    "country": "TR",
+    "region": "middle-east",
+    "lon": 36.1684,
+    "lat": 36.5894,
+    "codes": {
+      "unlocode": "TRISK"
+    },
+    "basis": "reference",
+    "notes": "Port coordinates and code from the searoute-py ports snapshot pinned in sources/upstream-datasets.json."
+  },
+  {
+    "id": "port:KRINC",
+    "kind": "port",
+    "name": {
+      "en": "Incheon",
+      "zh": "仁川港"
+    },
+    "country": "KR",
+    "region": "east-asia",
+    "lon": 126.6208,
+    "lat": 37.4806,
+    "codes": {
+      "unlocode": "KRINC"
+    },
+    "basis": "reference",
+    "notes": "Port coordinates and code from the searoute-py ports snapshot pinned in sources/upstream-datasets.json."
+  },
+  {
+    "id": "port:CAVAN",
+    "kind": "port",
+    "name": {
+      "en": "Vancouver",
+      "zh": "温哥华中心航站楼"
+    },
+    "country": "CA",
+    "region": "north-america",
+    "lon": -123.1488,
+    "lat": 49.3082,
+    "codes": {
+      "unlocode": "CAVAN"
+    },
+    "basis": "reference",
+    "notes": "Port coordinates and code from the searoute-py ports snapshot pinned in sources/upstream-datasets.json."
+  },
+  {
+    "id": "port:USMIA",
+    "kind": "port",
+    "name": {
+      "en": "Miami",
+      "zh": "迈阿密港"
+    },
+    "country": "US",
+    "region": "north-america",
+    "lon": -80.1897,
+    "lat": 25.7759,
+    "codes": {
+      "unlocode": "USMIA"
+    },
+    "basis": "reference",
+    "notes": "Port coordinates and code from the searoute-py ports snapshot pinned in sources/upstream-datasets.json."
+  },
+  {
+    "id": "port:ERMSW",
+    "kind": "port",
+    "name": {
+      "en": "Massawa",
+      "zh": "马萨瓦港"
+    },
+    "country": "ER",
+    "region": "africa",
+    "lon": 39.4667,
+    "lat": 15.6333,
+    "codes": {
+      "unlocode": "ERMSW"
+    },
+    "basis": "reference",
+    "notes": "Port coordinates and code from the searoute-py ports snapshot pinned in sources/upstream-datasets.json."
+  },
+  {
+    "id": "port:YESAL",
+    "kind": "port",
+    "name": {
+      "en": "Saleef Port",
+      "zh": "萨利夫港"
+    },
+    "country": "YE",
+    "region": "middle-east",
+    "lon": 42.8179,
+    "lat": 15.2621,
+    "codes": {
+      "unlocode": "YESAL"
+    },
+    "basis": "reference",
+    "notes": "Port coordinates and code from the searoute-py ports snapshot pinned in sources/upstream-datasets.json."
+  },
+  {
+    "id": "port:YEADE",
+    "kind": "port",
+    "name": {
+      "en": "Aden",
+      "zh": "亚丁港"
+    },
+    "country": "YE",
+    "region": "middle-east",
+    "lon": 45.0051,
+    "lat": 12.8589,
+    "codes": {
+      "unlocode": "YEADE"
+    },
+    "basis": "reference",
+    "notes": "Port coordinates and code from the searoute-py ports snapshot pinned in sources/upstream-datasets.json."
   }
 ]

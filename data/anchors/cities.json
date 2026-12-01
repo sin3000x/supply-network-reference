@@ -327,7 +327,11 @@
     "basis": "reference",
     "aliases": [
       "Port of Ningbo-Zhoushan"
-    ]
+    ],
+    "region": "east-asia",
+    "lon": 121.55,
+    "lat": 29.88,
+    "notes": "City coordinates from UNGEGN World Geographical Names, China Institute of Toponymy (https://ungegn.un.org/dashboard/cities/details?id=2271)."
   },
   {
     "id": "city:CNSGH",
@@ -384,7 +388,11 @@
     "basis": "reference",
     "aliases": [
       "Port of Tianjin"
-    ]
+    ],
+    "region": "east-asia",
+    "lon": 117.17667,
+    "lat": 39.14222,
+    "notes": "City coordinates from GeoNames populated-place point (https://www.geonames.org/1792947/tianjin.html)."
   },
   {
     "id": "city:COBOG",

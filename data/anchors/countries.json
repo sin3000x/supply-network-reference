@@ -83,7 +83,10 @@
       "m49_subregion": "419",
       "wikidata": "Q781"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": -61.7922,
+    "lat": 17.2837,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:AI",
@@ -289,7 +292,10 @@
       "m49_subregion": "419",
       "wikidata": "Q21203"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": -69.9742,
+    "lat": 12.5169,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:AX",
@@ -308,7 +314,10 @@
       "m49_subregion": "154",
       "wikidata": "Q5689"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": 20.0561,
+    "lat": 60.1865,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:AZ",
@@ -371,7 +380,10 @@
       "m49_subregion": "419",
       "wikidata": "Q244"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": -59.5612,
+    "lat": 13.181,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:BD",
@@ -474,7 +486,10 @@
       "m49_subregion": "145",
       "wikidata": "Q398"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": 50.5636,
+    "lat": 26.0353,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:BI",
@@ -535,7 +550,10 @@
       "m49_subregion": "419",
       "wikidata": "Q25362"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": -62.8326,
+    "lat": 17.9056,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:BM",
@@ -554,7 +572,10 @@
       "m49_subregion": "021",
       "wikidata": "Q23635"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": -64.7635,
+    "lat": 32.3101,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:BN",
@@ -619,7 +640,10 @@
       "m49_subregion": "419",
       "wikidata": "Q27561"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": -67.8344,
+    "lat": 12.6628,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:BR",
@@ -703,7 +727,10 @@
       "m49_subregion": "419",
       "wikidata": "Q23408"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": 3.4132,
+    "lat": -54.4193,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:BW",
@@ -806,7 +833,10 @@
       "m49_subregion": "053",
       "wikidata": "Q36004"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": 96.8673,
+    "lat": -12.1759,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:CD",
@@ -1088,7 +1118,10 @@
       "m49_subregion": "202",
       "wikidata": "Q1011"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": -23.9726,
+    "lat": 15.9432,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:CW",
@@ -1107,7 +1140,10 @@
       "m49_subregion": "419",
       "wikidata": "Q25279"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": -68.9712,
+    "lat": 12.1938,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:CX",
@@ -1252,7 +1288,10 @@
       "m49_subregion": "419",
       "wikidata": "Q784"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": -61.3569,
+    "lat": 15.4364,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:DO",
@@ -1504,7 +1543,10 @@
       "m49_subregion": "419",
       "wikidata": "Q9648"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": -59.3736,
+    "lat": -51.7349,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:FM",
@@ -1525,7 +1567,10 @@
       "m49_subregion": "057",
       "wikidata": "Q702"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": 155.305,
+    "lat": 7.0268,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:FO",
@@ -1632,7 +1677,10 @@
       "m49_subregion": "419",
       "wikidata": "Q769"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": -61.6567,
+    "lat": 12.1533,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:GE",
@@ -1693,7 +1741,10 @@
       "m49_subregion": "154",
       "wikidata": "Q25230"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": -2.5308,
+    "lat": 49.4843,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:GH",
@@ -1733,7 +1784,10 @@
       "m49_subregion": "039",
       "wikidata": "Q1410"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": -5.3467,
+    "lat": 36.1295,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:GL",
@@ -1775,7 +1829,10 @@
       "m49_subregion": "202",
       "wikidata": "Q1005"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": -15.3979,
+    "lat": 13.451,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:GN",
@@ -2004,7 +2061,10 @@
       "m49_subregion": "053",
       "wikidata": "Q131198"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": 73.5051,
+    "lat": -53.0888,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:HN",
@@ -2212,7 +2272,10 @@
       "m49_subregion": "202",
       "wikidata": "Q43448"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": 72.2982,
+    "lat": -7.144,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:IQ",
@@ -2464,7 +2527,10 @@
       "m49_subregion": "057",
       "wikidata": "Q710"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": -167.1783,
+    "lat": 0.6259,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:KM",
@@ -2485,7 +2551,10 @@
       "m49_subregion": "202",
       "wikidata": "Q970"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": 43.6793,
+    "lat": -11.8843,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:KN",
@@ -2506,7 +2575,10 @@
       "m49_subregion": "419",
       "wikidata": "Q763"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": -62.6985,
+    "lat": 17.271,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:KP",
@@ -2592,7 +2664,10 @@
       "m49_subregion": "419",
       "wikidata": "Q5785"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": -80.8783,
+    "lat": 19.4272,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:KZ",
@@ -2888,7 +2963,10 @@
       "m49_subregion": "155",
       "wikidata": "Q235"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": 7.399,
+    "lat": 43.7398,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:MD",
@@ -3100,7 +3178,10 @@
       "m49_subregion": "030",
       "wikidata": "Q14773"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": 113.5502,
+    "lat": 22.1578,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:MP",
@@ -3119,7 +3200,10 @@
       "m49_subregion": "057",
       "wikidata": "Q16644"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": 145.5991,
+    "lat": 16.2333,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:MQ",
@@ -3180,7 +3264,10 @@
       "m49_subregion": "419",
       "wikidata": "Q13353"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": -62.1874,
+    "lat": 16.7375,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:MT",
@@ -3220,7 +3307,10 @@
       "m49_subregion": "202",
       "wikidata": "Q1027"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": 57.8508,
+    "lat": -20.1866,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:MV",
@@ -3408,7 +3498,10 @@
       "m49_subregion": "053",
       "wikidata": "Q31057"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": 167.9552,
+    "lat": -29.035,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:NG",
@@ -3790,7 +3883,10 @@
       "m49_subregion": "061",
       "wikidata": "Q35672"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": -128.4782,
+    "lat": -24.4136,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:PR",
@@ -4067,7 +4163,10 @@
       "m49_subregion": "054",
       "wikidata": "Q685"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": 159.6267,
+    "lat": -8.9115,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:SC",
@@ -4172,7 +4271,10 @@
       "m49_subregion": "202",
       "wikidata": "Q192184"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": -10.0466,
+    "lat": -23.4733,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:SI",
@@ -4275,7 +4377,10 @@
       "m49_subregion": "039",
       "wikidata": "Q238"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": 12.4422,
+    "lat": 43.9365,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:SN",
@@ -4382,7 +4487,10 @@
       "m49_subregion": "202",
       "wikidata": "Q1039"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": 6.7264,
+    "lat": 0.4442,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:SV",
@@ -4487,7 +4595,10 @@
       "m49_subregion": "419",
       "wikidata": "Q18221"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": -71.873,
+    "lat": 21.7802,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:TD",
@@ -4611,7 +4722,10 @@
       "m49_subregion": "061",
       "wikidata": "Q36823"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": -171.8176,
+    "lat": -8.9701,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:TL",
@@ -4739,7 +4853,10 @@
       "m49_subregion": "419",
       "wikidata": "Q754"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": -61.2587,
+    "lat": 10.4686,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:TV",
@@ -4758,7 +4875,10 @@
       "m49_subregion": "061",
       "wikidata": "Q672"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": 178.5159,
+    "lat": -7.7579,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:TW",
@@ -4863,7 +4983,10 @@
       "m49_subregion": "057",
       "wikidata": "Q16645"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": -155.7703,
+    "lat": 16.729,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:US",
@@ -5016,7 +5139,10 @@
       "m49_subregion": "419",
       "wikidata": "Q25305"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": -64.503,
+    "lat": 18.5098,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:VI",
@@ -5035,7 +5161,10 @@
       "m49_subregion": "419",
       "wikidata": "Q11703"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": -64.7975,
+    "lat": 17.9801,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:VN",
@@ -5077,7 +5206,10 @@
       "m49_subregion": "054",
       "wikidata": "Q686"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": 167.6898,
+    "lat": -16.1914,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:WF",
@@ -5096,7 +5228,10 @@
       "m49_subregion": "061",
       "wikidata": "Q35555"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": -177.0548,
+    "lat": -13.739,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:WS",
@@ -5115,7 +5250,10 @@
       "m49_subregion": "061",
       "wikidata": "Q683"
     },
-    "basis": "verified"
+    "basis": "verified",
+    "lon": -172.1617,
+    "lat": -13.7547,
+    "notes": "Area-weighted centroid of Natural Earth 1:10m Admin 0 map units v5.1.2, in a local equal-area projection (https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_10m_admin_0_map_units.geojson)."
   },
   {
     "id": "country:YE",
