@@ -14,6 +14,13 @@ for (const pack of packs) {
 const DIST = join(ROOT, 'dist');
 const readJson = rel => JSON.parse(readFileSync(join(ROOT, rel), 'utf8'));
 const fmt = v => JSON.stringify(v, null, 2) + '\n';
+const fileIntegrity = content => ({
+  bytes: Buffer.byteLength(content),
+  sha256: createHash('sha256').update(content).digest('hex'),
+});
+const topologyPaths = ['i18n/zh-names.json', 'geo/countries.geojson',
+  ...readdirSync(join(ROOT, 'data/topology')).filter(name => name.endsWith('.json')).sort().map(name => 'topology/' + name)];
+const upstreamSourcesPath = 'sources/upstream-datasets.json';
 
 function computeExposure(paths) {
   const primary = paths.filter(p => p.role === 'primary');
@@ -44,6 +51,7 @@ function buildCore() {
   const regions = readJson('data/regions.json');
   const sites = readJson('data/sites.json');
   const lanes = readJson('data/lanes.json');
+  const transferHubs = readJson('data/topology/transfer-hubs.json');
   const keywords = readJson('matching/keywords.json');
 
   const anchorFiles = readdirSync(join(ROOT, 'data/anchors')).filter(f => f.endsWith('.json')).sort();
@@ -159,10 +167,18 @@ function buildCore() {
   const files = {};
   for (const [rel, content] of Object.entries(outputs)) {
     writeFileSync(join(DIST, rel), content, 'utf8');
-    files[rel] = {
-      bytes: Buffer.byteLength(content, 'utf8'),
-      sha256: createHash('sha256').update(content).digest('hex'),
-    };
+    files[rel] = fileIntegrity(content);
+  }
+  const schemaPaths = readdirSync(join(ROOT, 'schema'))
+    .filter(name => name.endsWith('.schema.json')).sort().map(name => 'schema/' + name);
+  for (const path of [...schemaPaths, upstreamSourcesPath]) {
+    files[path] = fileIntegrity(readFileSync(join(ROOT, path)));
+  }
+  for (const path of topologyPaths) {
+    files[path] = fileIntegrity(readFileSync(join(ROOT, 'data', path)));
+  }
+  for (const { name, sha256 } of readJson(upstreamSourcesPath)) {
+    files['raw/' + name] = { sha256 };
   }
 
   const manifest = {
@@ -176,24 +192,26 @@ function buildCore() {
       watchlist_anchors: watchlist.length,
       watchlist_core: watchlist.filter(r => r.tier === 'core').length,
       keyword_rules: keywords.length,
+      transfer_ports: transferHubs.ports.length,
+      sea_hubs: transferHubs.ports.filter(port => port.portTier !== undefined).length,
+      sea_air_hubs: transferHubs.seaAirHubs.length,
+      sea_air_pairs: transferHubs.seaAirHubs.reduce((count, hub) => count + hub.ports.length, 0),
+      chokepoints_with_port_sides: Object.keys(transferHubs.chokepoints).length,
     },
     files,
   };
   writeFileSync(join(DIST, 'manifest.json'), fmt(manifest), 'utf8');
-  const schemas = readdirSync(join(ROOT, 'schema')).filter(name => name.endsWith('.schema.json'));
   mkdirSync(join(DIST, 'schema'), { recursive: true });
-  for (const name of schemas) copyFileSync(join(ROOT, 'schema', name), join(DIST, 'schema', name));
-  archive('core', DIST, [...Object.keys(outputs), 'manifest.json', ...schemas.map(name => 'schema/' + name)]);
+  for (const path of schemaPaths) copyFileSync(join(ROOT, path), join(DIST, path));
+  archive('core', DIST, [...Object.keys(outputs), 'manifest.json', ...schemaPaths]);
 }
 
 function buildTopology() {
-  const paths = ['i18n/zh-names.json', 'geo/countries.geojson',
-    ...readdirSync(join(ROOT, 'data/topology')).filter(name => name.endsWith('.json')).map(name => 'topology/' + name)];
-  for (const path of paths) {
+  for (const path of topologyPaths) {
     mkdirSync(dirname(join(DIST, path)), { recursive: true });
     copyFileSync(join(ROOT, 'data', path), join(DIST, path));
   }
-  archive('topology', DIST, paths);
+  archive('topology', DIST, topologyPaths);
 }
 
 function buildGeoRaw() {
@@ -208,8 +226,8 @@ function buildGeoRaw() {
     for (const fir of airspace.firs) if (!firs.has(fir)) throw new Error(`Unknown upstream FIR: ${fir}`);
   }
   archive('geo-raw', ROOT, [
-    ...readJson('sources/upstream-datasets.json').map(({ name }) => 'raw/' + name),
-    'sources/upstream-datasets.json',
+    ...readJson(upstreamSourcesPath).map(({ name }) => 'raw/' + name),
+    upstreamSourcesPath,
   ]);
 }
 
