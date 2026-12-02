@@ -213,7 +213,11 @@
   },
   "AEFJR": {
     "name": "富查伊拉港",
-    "aliases": []
+    "aliases": [
+      "AEFUJ",
+      "Al Fujayrah",
+      "富查伊拉"
+    ]
   },
   "AEHAM": {
     "name": "哈姆里亚液化石油气终端",
@@ -4245,7 +4249,8 @@
     "name": "宁波港",
     "aliases": [
       "宁波",
-      "宁波舟山港"
+      "宁波舟山港",
+      "CNNBO"
     ]
   },
   "CNNGG": {
@@ -4409,7 +4414,8 @@
   "CNTAO": {
     "name": "青岛港",
     "aliases": [
-      "青岛"
+      "青岛",
+      "CNQDG"
     ]
   },
   "CNTAP": {
@@ -4488,7 +4494,9 @@
     "name": "天津新港",
     "aliases": [
       "新港",
-      "塘沽新港"
+      "塘沽新港",
+      "CNTXG",
+      "CNXGG"
     ]
   },
   "CNXIS": {
@@ -6456,6 +6464,12 @@
     "name": "努韦巴港",
     "aliases": []
   },
+  "EGRAB": {
+    "name": "拉斯布德兰港",
+    "aliases": [
+      "Ras Budran"
+    ]
+  },
   "EGS": {
     "name": "埃伊尔斯塔济机场",
     "aliases": []
@@ -6470,7 +6484,10 @@
   },
   "EGSOK": {
     "name": "艾因苏赫纳港",
-    "aliases": []
+    "aliases": [
+      "Sokhna Port",
+      "苏赫纳港"
+    ]
   },
   "EGX": {
     "name": "伊杰吉克机场",
@@ -13756,7 +13773,8 @@
   "KRPUS": {
     "name": "釜山港",
     "aliases": [
-      "釜山"
+      "釜山",
+      "KRBUS"
     ]
   },
   "KRR": {
@@ -22320,7 +22338,9 @@
   },
   "TWKHH": {
     "name": "高雄港",
-    "aliases": []
+    "aliases": [
+      "TWKAO"
+    ]
   },
   "TWMAL": {
     "name": "麦寮港",
@@ -25045,7 +25065,9 @@
   },
   "VNSGN": {
     "name": "胡志明市港口",
-    "aliases": []
+    "aliases": [
+      "VNHCM"
+    ]
   },
   "VNTCG": {
     "name": "潭沧港",

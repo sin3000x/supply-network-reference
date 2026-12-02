@@ -54,7 +54,8 @@
       "沙迦",
       "哈立德港",
       "Mina Khalid",
-      "沙迦港（哈立德港）"
+      "沙迦港（哈立德港）",
+      "AESHJ"
     ],
     "country": "AE",
     "region": "middle-east",
@@ -323,7 +324,14 @@
     "codes": {
       "unlocode": "CNXIP"
     },
-    "basis": "reference"
+    "basis": "reference",
+    "aliases": [
+      "CNTXG",
+      "CNXGG",
+      "Tianjin Xingang",
+      "新港",
+      "塘沽新港"
+    ]
   },
   {
     "id": "port:CNYAN",
@@ -528,7 +536,9 @@
     "aliases": [
       "Suez Port",
       "Port Tawfik",
-      "Adabiya"
+      "Adabiya",
+      "EGSUE",
+      "As Suways"
     ],
     "country": "EG",
     "region": "middle-east",
@@ -830,7 +840,8 @@
       "Aqaba",
       "Aqaba Port",
       "Aqaba Container Terminal",
-      "亚喀巴"
+      "亚喀巴",
+      "JOAQB"
     ],
     "country": "JO",
     "region": "middle-east",
@@ -869,7 +880,12 @@
       "en": "Port of Busan",
       "zh": "釜山港"
     },
-    "aliases": [],
+    "aliases": [
+      "KRBUS",
+      "Busan",
+      "Busan Port",
+      "釜山"
+    ],
     "country": "KR",
     "region": "east-asia",
     "lon": 129.04,
@@ -984,7 +1000,8 @@
       "zh": "巴生港"
     },
     "aliases": [
-      "Klang"
+      "Klang",
+      "MYPKL"
     ],
     "country": "MY",
     "region": "southeast-asia",
@@ -1084,7 +1101,8 @@
       "Muscat Port",
       "Port of Muscat",
       "苏丹卡布斯港",
-      "马斯喀特港（苏丹卡布斯港）"
+      "马斯喀特港（苏丹卡布斯港）",
+      "OMMNQ"
     ],
     "country": "OM",
     "region": "middle-east",
@@ -1811,7 +1829,14 @@
       "unlocode": "AEFJR"
     },
     "basis": "reference",
-    "notes": "Port coordinates and code from the searoute-py ports snapshot pinned in sources/upstream-datasets.json."
+    "notes": "Port coordinates and code from the searoute-py ports snapshot pinned in sources/upstream-datasets.json.",
+    "aliases": [
+      "AEFUJ",
+      "Al Fujayrah",
+      "Fujairah Port",
+      "Port of Fujairah",
+      "富查伊拉"
+    ]
   },
   {
     "id": "port:OMSOH",
@@ -1898,7 +1923,12 @@
       "unlocode": "EGSOK"
     },
     "basis": "reference",
-    "notes": "Port coordinates and code from the searoute-py ports snapshot pinned in sources/upstream-datasets.json."
+    "notes": "Port coordinates and code from the searoute-py ports snapshot pinned in sources/upstream-datasets.json.",
+    "aliases": [
+      "Sokhna Port",
+      "Sokhna",
+      "苏赫纳港"
+    ]
   },
   {
     "id": "port:ILHFA",
