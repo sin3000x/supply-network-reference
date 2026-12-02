@@ -6,12 +6,13 @@
   "type": "array",
   "items": {
     "type": "object",
-    "required": ["id", "origin", "destination", "modes"],
+    "required": ["id", "origin", "destination", "basis", "modes"],
     "additionalProperties": false,
     "properties": {
       "id": { "type": "string", "pattern": "^[A-Z]{2}[A-Z2-9]{3}-[A-Z]{2}[A-Z2-9]{3}$" },
       "origin": { "type": "string", "pattern": "^origin:[A-Z0-9-]+$" },
       "destination": { "type": "string", "pattern": "^destination:[A-Z0-9-]+$" },
+      "basis": { "enum": ["verified", "reference"] },
       "upstream_country": { "type": "string", "pattern": "^[A-Z]{2}$" },
       "modes": {
         "type": "object",

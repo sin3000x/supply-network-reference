@@ -287,6 +287,27 @@
     "basis": "reference"
   },
   {
+    "id": "rail-terminal:CNDGG",
+    "kind": "rail-terminal",
+    "name": {
+      "en": "Dongguan West Railway Station",
+      "zh": "东莞西站"
+    },
+    "aliases": [
+      "Dongguan West",
+      "中欧班列-东莞西站"
+    ],
+    "country": "CN",
+    "region": "east-asia",
+    "lon": 113.64,
+    "lat": 23.02,
+    "codes": {
+      "unlocode": "CNDGG"
+    },
+    "basis": "verified",
+    "notes": "中欧班列始发枢纽。"
+  },
+  {
     "id": "rail-terminal:CNGGZ",
     "kind": "rail-terminal",
     "name": {
@@ -295,7 +316,9 @@
     },
     "aliases": [
       "Guangzhou (China–Europe rail origin)",
-      "广州（中欧班列始发）"
+      "广州（中欧班列始发）",
+      "广州国际港",
+      "中欧班列-广州国际港"
     ],
     "country": "CN",
     "region": "east-asia",

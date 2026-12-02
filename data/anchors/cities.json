@@ -293,6 +293,23 @@
     "basis": "reference"
   },
   {
+    "id": "city:CNDGG",
+    "kind": "city",
+    "name": {
+      "en": "Dongguan",
+      "zh": "东莞"
+    },
+    "aliases": [],
+    "country": "CN",
+    "region": "east-asia",
+    "lon": 113.75,
+    "lat": 23.02,
+    "codes": {
+      "unlocode": "CNDGG"
+    },
+    "basis": "verified"
+  },
+  {
     "id": "city:CNGGZ",
     "kind": "city",
     "name": {

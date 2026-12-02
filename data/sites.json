@@ -318,5 +318,25 @@
       "en": "Amman"
     },
     "granularity": "city"
+  },
+  {
+    "id": "destination:BHAMH",
+    "role": "destination",
+    "anchor": "city:BHAMH",
+    "name": {
+      "zh": "麦纳麦",
+      "en": "Manama"
+    },
+    "granularity": "city"
+  },
+  {
+    "id": "origin:CNDGG",
+    "role": "origin",
+    "anchor": "city:CNDGG",
+    "name": {
+      "zh": "东莞",
+      "en": "Dongguan"
+    },
+    "granularity": "city"
   }
 ]

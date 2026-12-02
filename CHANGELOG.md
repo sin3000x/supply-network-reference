@@ -2,6 +2,12 @@
 
 All notable changes to `supply-network-reference` will be documented in this file.
 
+## [1.5.0] - 2026-12-02
+
+- 线路新增必填字段 `basis`（`verified` | `reference`），并更新 `schema/lane.schema.json` 与校验器 `scripts/validate.mjs`，明确区分已核实的真实业务线路与参考线路。
+- 将中东/埃及 7 国（阿联酋、沙特、科威特、卡塔尔、巴林、阿曼、埃及）共 **28 条**线路更新为真实主/备选多式联运路径（`basis: "verified"`），其余 23 个目的地（69 条线路）标记为 `basis: "reference"`。
+- 新增巴林目的地站点 `destination:BHAMH`（麦纳麦）、东莞起运地站点 `origin:CNDGG`，以及核心锚点 `city:CNDGG`（东莞）与 `rail-terminal:CNDGG`（东莞西站），并为 `rail-terminal:CNGGZ` 补充「广州国际港」别名。
+
 ## [1.4.1] - 2026-12-01
 
 - 为核心港口锚点及中文名索引补齐高频非标/历史/近邻港口代码别名（如 `AEFUJ -> AEFJR`、`CNTXG/CNXGG -> CNXIP`、`KRBUS -> KRPUS`、`VNHCM -> VNSGN`、`MYPKL -> MYPKG`、`TWKAO -> TWKHH`、`CNQDG -> CNTAO`、`CNNBO -> CNNGB`、`EGSUE -> EGSUZ`、`JOAQB -> JOAQJ`、`AESHJ -> AEMKH`、`OMMNQ -> OMSTQ`）。
