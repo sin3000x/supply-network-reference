@@ -47,10 +47,10 @@ jobs:
 
           | 文件名 | 适用场景 / 包含内容 |
           |---|---|
-          | **\`$base-all.zip\`** | **推荐一键下载（全量合集）**：包含以下全部 5 个分包的 CSV/JSON/拓扑/底图 + 质量与差异报告 + \`LICENSE\`/\`NOTICE\` |
+          | **\`$base-all.zip\`** | **推荐一键下载（全量合集）**：包含以下全部 5 个分包的 CSV/JSON/拓扑/底图 + 质量与差异报告 + \`README.md\`/\`CHANGELOG.md\`/\`LICENSE\`/\`NOTICE\` |
           | \`$base-catalog-ports.tar.gz\` | **18,611 个港口全量目录**：\`catalog-ports/records.csv\` / \`records.json\`、\`by-code.json\`、\`by-routable.json\`（含 14,163 个可路由 + 4,448 个无坐标 \`routable: false\`） |
           | \`$base-catalog-airports.tar.gz\` | **3,244 个机场全量目录**：\`catalog-airports/records.csv\` / \`records.json\`、\`by-code.json\`（100% 含坐标与中文名） |
-          | \`$base-core.tar.gz\` | **核心参考数据**：577 个核心锚点（\`anchors.json\`）、87 条线路（\`lanes.json\`）、站点、\`watchlist.csv\`、\`port-groups.json\`、Schema、\`manifest.json\`（不含 AGPL-3.0 关键词表） |
+          | \`$base-core.tar.gz\` | **核心参考数据**：577 个核心锚点（\`anchors.json\`）、87 条线路（\`lanes.json\`）、站点、\`watchlist.csv\`、\`port-groups.json\`、Schema、\`README.md\`、\`CHANGELOG.md\`、\`manifest.json\`（不含 AGPL-3.0 关键词表） |
           | \`$base-topology.tar.gz\` | **运输拓扑与辅助层**：咽喉绑定、陆铁走廊、中转枢纽（\`transfer-hubs.json\`）、中文名索引（\`i18n/zh-names.json\`）、简化国界（\`geo/countries.geojson\`） |
           | \`$base-geo-raw.tar.gz\` | **许可明确的原始地理底图**：\`airports.csv\`、\`fir_boundaries.geojson\`、\`ne_10m_roads.geojson\` 与 \`sources/upstream-datasets.json\` |
           | \`manifest.json\` | 全部分包与构建产物的字节数及 SHA-256 校验清单 |

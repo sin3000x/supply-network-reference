@@ -127,7 +127,7 @@ node scripts/verify-catalog-equivalence.mjs --graph ../multimodal-router/data/co
 
 | 分包 | 解压后的内容 |
 |---|---|
-| `core`（默认） | `anchors.json`、`sites.json`、含暴露等级的 `lanes.json`、`regions.json`、`watchlist.json` / `.csv`、`port-groups.json`、`schema/`、`LICENSE`、`NOTICE`、`manifest.json` |
+| `core`（默认） | `anchors.json`、`sites.json`、含暴露等级的 `lanes.json`、`regions.json`、`watchlist.json` / `.csv`、`port-groups.json`、`schema/`、`README.md`、`CHANGELOG.md`、`LICENSE`、`NOTICE`、`manifest.json` |
 | `topology` | `topology/chokepoint-bindings.json`、`topology/land-corridors.json`、`topology/transfer-hubs.json`（v1.2.0 起）、`topology/air-freighter-links.json`（v1.4.0 起）、`i18n/zh-names.json`、`geo/countries.geojson`、`LICENSE`、`NOTICE` |
 | `geo-raw` | 按版本发布的地理原始快照与 `sources/upstream-datasets.json`、`LICENSE`、`NOTICE`。v1.3.0 仅包含许可明确的三个原始文件（`airports.csv`、`fir_boundaries.geojson`、`ne_10m_roads.geojson`） |
 | `catalog-ports`（v1.3.0 起） | `catalog-ports/` 下的港口 JSON、CSV、`by-code.json`、`by-routable.json`、Schema、规则、来源、`LICENSE`、`NOTICE` 与分包清单 |

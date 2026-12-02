@@ -174,7 +174,8 @@ function buildCore(catalogManifest) {
     files[rel] = fileIntegrity(content);
   }
   const legalPaths = ['LICENSE', 'NOTICE'];
-  for (const path of legalPaths) {
+  const docPaths = ['README.md', 'CHANGELOG.md'];
+  for (const path of [...legalPaths, ...docPaths]) {
     copyFileSync(join(ROOT, path), join(DIST, path));
     files[path] = fileIntegrity(readFileSync(join(ROOT, path)));
   }
@@ -215,7 +216,7 @@ function buildCore(catalogManifest) {
   for (const path of schemaPaths) copyFileSync(join(ROOT, path), join(DIST, path));
   mkdirSync(dirname(join(DIST, upstreamSourcesPath)), { recursive: true });
   copyFileSync(join(ROOT, upstreamSourcesPath), join(DIST, upstreamSourcesPath));
-  archive('core', DIST, [...Object.keys(outputs), ...legalPaths, 'manifest.json', ...schemaPaths]);
+  archive('core', DIST, [...Object.keys(outputs), ...legalPaths, ...docPaths, 'manifest.json', ...schemaPaths]);
 }
 
 function buildTopology() {
