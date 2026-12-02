@@ -2,6 +2,11 @@
 
 All notable changes to `supply-network-reference` will be documented in this file.
 
+## [1.4.1] - 2026-12-01
+
+- 为核心港口锚点及中文名索引补齐高频非标/历史/近邻港口代码别名（如 `AEFUJ -> AEFJR`、`CNTXG/CNXGG -> CNXIP`、`KRBUS -> KRPUS`、`VNHCM -> VNSGN`、`MYPKL -> MYPKG`、`TWKAO -> TWKHH`、`CNQDG -> CNTAO`、`CNNBO -> CNNGB`、`EGSUE -> EGSUZ`、`JOAQB -> JOAQJ`、`AESHJ -> AEMKH`、`OMMNQ -> OMSTQ`）。
+- 补齐缺失的 UNECE 官方英文拼写别名（`Al Fujayrah`、`As Suways`、`Sokhna Port`）及修正后港口 `EGRAB` 的中文名（`拉斯布德兰港`）。
+
 ## [1.4.0] - 2026-12-01
 
 - 拓扑包新增全货机补充航线清单，并为各空域及默认关闭空域记录可调绕行系数。
