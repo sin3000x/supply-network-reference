@@ -1,6 +1,6 @@
 {
   "name": "supply-network-reference",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "description": "Shared canonical geographic anchors, transport lanes, and event schema for supply-chain risk analysis.",
   "type": "module",
   "engines": {

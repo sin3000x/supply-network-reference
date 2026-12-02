@@ -40,17 +40,30 @@ jobs:
           done
           cp dist/catalog-diff.json dist/catalog-quality.json "$RUNNER_TEMP/all/$base/"
           (cd "$RUNNER_TEMP/all" && zip -qr "$GITHUB_WORKSPACE/dist/$base-all.zip" "$base")
+          read -r ANCHORS LANES PORTS_TOTAL PORTS_ROUTABLE PORTS_NON_ROUTABLE AIRPORTS_TOTAL < <(node -e '
+            const m = require("./dist/manifest.json");
+            const q = require("./dist/catalog-quality.json");
+            console.log([
+              m.counts.anchors,
+              m.counts.lanes,
+              m.catalogPacks["catalog-ports"].records,
+              q.ports.routable,
+              q.ports.nonRoutable,
+              m.catalogPacks["catalog-airports"].records,
+            ].join(" "));
+          ')
+          fmt_num() { node -e "console.log(Number(process.argv[1]).toLocaleString('en-US'))" "$1"; }
           cat > "$RUNNER_TEMP/release-body.md" <<EOF
           ## 文件下载说明（$tag）
 
-          > 提示：GitHub 自动生成的 \`Source code (zip/tar.gz)\` 仅含源码，**不含**构建后的 CSV/JSON 全量目录。人工直接下载全部数据请选 **\`$base-all.zip\`**。
+          > 提示：GitHub 自动生成的 \`Source code (zip/tar.gz)\` 仅含源码，**不含**构建后的 CSV/JSON 全量目录。人工直接下载全部数据请选 **\`$base-all.zip\`**。解压后根目录的 \`README.md\` 包含完整的**解压目录结构与逐文件字段字典**。
 
           | 文件名 | 适用场景 / 包含内容 |
           |---|---|
           | **\`$base-all.zip\`** | **推荐一键下载（全量合集）**：包含以下全部 5 个分包的 CSV/JSON/拓扑/底图 + 质量与差异报告 + \`README.md\`/\`CHANGELOG.md\`/\`LICENSE\`/\`NOTICE\` |
-          | \`$base-catalog-ports.tar.gz\` | **18,611 个港口全量目录**：\`catalog-ports/records.csv\` / \`records.json\`、\`by-code.json\`、\`by-routable.json\`（含 14,163 个可路由 + 4,448 个无坐标 \`routable: false\`） |
-          | \`$base-catalog-airports.tar.gz\` | **3,244 个机场全量目录**：\`catalog-airports/records.csv\` / \`records.json\`、\`by-code.json\`（100% 含坐标与中文名） |
-          | \`$base-core.tar.gz\` | **核心参考数据**：577 个核心锚点（\`anchors.json\`）、87 条线路（\`lanes.json\`）、站点、\`watchlist.csv\`、\`port-groups.json\`、Schema、\`README.md\`、\`CHANGELOG.md\`、\`manifest.json\`（不含 AGPL-3.0 关键词表） |
+          | \`$base-catalog-ports.tar.gz\` | **$(fmt_num "$PORTS_TOTAL") 个港口全量目录**：\`catalog-ports/records.csv\` / \`records.json\`、\`by-code.json\`、\`by-routable.json\`（含 $(fmt_num "$PORTS_ROUTABLE") 个可路由 + $(fmt_num "$PORTS_NON_ROUTABLE") 个无坐标 \`routable: false\`） |
+          | \`$base-catalog-airports.tar.gz\` | **$(fmt_num "$AIRPORTS_TOTAL") 个机场全量目录**：\`catalog-airports/records.csv\` / \`records.json\`、\`by-code.json\`（100% 含坐标与中文名） |
+          | \`$base-core.tar.gz\` | **核心参考数据**：$(fmt_num "$ANCHORS") 个核心锚点（\`anchors.json\`）、$(fmt_num "$LANES") 条线路（\`lanes.json\`）、站点、\`watchlist.csv\`、\`port-groups.json\`、Schema、\`README.md\`（解压目录与字段字典）、\`CHANGELOG.md\`、\`manifest.json\`（不含 AGPL-3.0 关键词表） |
           | \`$base-topology.tar.gz\` | **运输拓扑与辅助层**：咽喉绑定、陆铁走廊、中转枢纽（\`transfer-hubs.json\`）、中文名索引（\`i18n/zh-names.json\`）、简化国界（\`geo/countries.geojson\`） |
           | \`$base-geo-raw.tar.gz\` | **许可明确的原始地理底图**：\`airports.csv\`、\`fir_boundaries.geojson\`、\`ne_10m_roads.geojson\` 与 \`sources/upstream-datasets.json\` |
           | \`manifest.json\` | 全部分包与构建产物的字节数及 SHA-256 校验清单 |

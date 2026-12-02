@@ -2,6 +2,11 @@
 
 All notable changes to `supply-network-reference` will be documented in this file.
 
+## [1.5.1] - 2026-12-02
+
+- 新增面向 Release 解压使用方的专用说明文档 `docs/RELEASE_README.md`，并在构建 `core` / `all.zip` 与 v1.0 兼容包时作为根目录 `README.md` 随包发布，提供与解压结构一致的目录树与全量逐文件字段字典。
+- Release 工作流改为从 `dist/manifest.json` 与 `dist/catalog-quality.json` 动态读取锚点、线路与港口/机场目录统计值，避免发布页说明与实际产物不一致。
+
 ## [1.5.0] - 2026-12-02
 
 - 线路新增必填字段 `basis`（`verified` | `reference`），并更新 `schema/lane.schema.json` 与校验器 `scripts/validate.mjs`，明确区分已核实的真实业务线路与参考线路。

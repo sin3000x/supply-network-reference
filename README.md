@@ -40,7 +40,9 @@ supply-network-reference/
 │   └── lanes.json                # 97 条起运→目的线路及各运力方式候选路径（含 basis 区分真实/参考）
 ├── matching/                     # 可选（AGPL-3.0，不打入 core 包）：新闻关键词匹配规则
 │   └── keywords.json
-├── schema/                       # 15 个 JSON Schema (Draft 2020-12) 契约定义
+├── docs/
+│   └── RELEASE_README.md         # 随 Release 打包为 README.md（含解压目录结构与字段字典）
+├── schema/                       # 16 个 JSON Schema (Draft 2020-12) 契约定义
 │   ├── anchor.schema.json
 │   ├── catalog-port.schema.json
 │   ├── catalog-airport.schema.json
@@ -127,7 +129,7 @@ node scripts/verify-catalog-equivalence.mjs --graph ../multimodal-router/data/co
 
 | 分包 | 解压后的内容 |
 |---|---|
-| `core`（默认） | `anchors.json`、`sites.json`、含暴露等级的 `lanes.json`、`regions.json`、`watchlist.json` / `.csv`、`port-groups.json`、`schema/`、`README.md`、`CHANGELOG.md`、`LICENSE`、`NOTICE`、`manifest.json` |
+| `core`（默认） | `anchors.json`、`sites.json`、含暴露等级的 `lanes.json`、`regions.json`、`watchlist.json` / `.csv`、`port-groups.json`、`schema/`、`README.md`（源自 `docs/RELEASE_README.md`，含解压目录结构与字段字典）、`CHANGELOG.md`、`LICENSE`、`NOTICE`、`manifest.json` |
 | `topology` | `topology/chokepoint-bindings.json`、`topology/land-corridors.json`、`topology/transfer-hubs.json`（v1.2.0 起）、`topology/air-freighter-links.json`（v1.4.0 起）、`i18n/zh-names.json`、`geo/countries.geojson`、`LICENSE`、`NOTICE` |
 | `geo-raw` | 按版本发布的地理原始快照与 `sources/upstream-datasets.json`、`LICENSE`、`NOTICE`。v1.3.0 仅包含许可明确的三个原始文件（`airports.csv`、`fir_boundaries.geojson`、`ne_10m_roads.geojson`） |
 | `catalog-ports`（v1.3.0 起） | `catalog-ports/` 下的港口 JSON、CSV、`by-code.json`、`by-routable.json`、Schema、规则、来源、`LICENSE`、`NOTICE` 与分包清单 |
