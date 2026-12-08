@@ -5426,7 +5426,8 @@
           }
         ]
       }
-    }
+    },
+    "upstream_country": "CN"
   },
   {
     "id": "HKHKG-NLAMS",
@@ -7156,7 +7157,8 @@
           }
         ]
       }
-    }
+    },
+    "upstream_country": "CN"
   },
   {
     "id": "HKHKG-EGCAI",
@@ -7396,7 +7398,8 @@
           }
         ]
       }
-    }
+    },
+    "upstream_country": "CN"
   },
   {
     "id": "HKHKG-KWKWI",
@@ -7637,7 +7640,8 @@
           }
         ]
       }
-    }
+    },
+    "upstream_country": "CN"
   },
   {
     "id": "HKHKG-QADOH",
@@ -7878,7 +7882,8 @@
           }
         ]
       }
-    }
+    },
+    "upstream_country": "CN"
   },
   {
     "id": "HKHKG-MXMEX",
@@ -13419,7 +13424,8 @@
           }
         ]
       }
-    }
+    },
+    "upstream_country": "CN"
   },
   {
     "id": "CNSNZ-ETADD",
@@ -13697,7 +13703,8 @@
           }
         ]
       }
-    }
+    },
+    "upstream_country": "CN"
   },
   {
     "id": "CNSNZ-JOAMM",
@@ -13929,7 +13936,8 @@
           }
         ]
       }
-    }
+    },
+    "upstream_country": "CN"
   },
   {
     "id": "CNSNZ-BHAMH",
@@ -14749,7 +14757,8 @@
           }
         ]
       }
-    }
+    },
+    "upstream_country": "CN"
   },
   {
     "id": "CNDGG-AEDXB",

@@ -152,6 +152,7 @@ for (const l of lanes) {
   if (!siteIds.has(l.origin)) err(`lane ${l.id}: unknown origin ${l.origin}`);
   if (!siteIds.has(l.destination)) err(`lane ${l.id}: unknown destination ${l.destination}`);
   if (!BASIS.has(l.basis)) err(`lane ${l.id}: invalid basis ${l.basis}`);
+  if (l.origin === 'origin:HKHKG' && !l.upstream_country) err(`lane ${l.id}: origin:HKHKG must declare upstream_country`);
   if (l.upstream_country && !countryCodes.has(l.upstream_country)) err(`lane ${l.id}: unknown upstream_country ${l.upstream_country}`);
   const modeEntries = Object.entries(l.modes ?? {});
   if (!modeEntries.length) err(`lane ${l.id}: must define at least one mode`);

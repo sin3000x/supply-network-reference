@@ -2,6 +2,11 @@
 
 All notable changes to `supply-network-reference` will be documented in this file.
 
+## [1.5.2] - 2026-12-08
+
+- 修复 `v1.5.0` 将中东/埃及线路升级为 `verified` 并新增 4 个目的地时，9 条香港起运线路（`HKHKG-AEDXB`、`HKHKG-SARUH`、`HKHKG-EGCAI`、`HKHKG-KWKWI`、`HKHKG-QADOH`、`HKHKG-OMMCT`、`HKHKG-BHAMH`、`HKHKG-ETADD`、`HKHKG-JOAMM`）缺失 `upstream_country: "CN"` 字段的回归问题。
+- 在 `scripts/validate.mjs` 中新增校验规则，强制所有 `origin:HKHKG` 线路必须声明 `upstream_country`，防止后续版本再次遗漏。
+
 ## [1.5.1] - 2026-12-02
 
 - 新增面向 Release 解压使用方的专用说明文档 `docs/RELEASE_README.md`，并在构建 `core` / `all.zip` 与 v1.0 兼容包时作为根目录 `README.md` 随包发布，提供与解压结构一致的目录树与全量逐文件字段字典。
